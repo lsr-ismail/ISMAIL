@@ -55,7 +55,7 @@ Largeurs : 70–99 px (128 boutons), 130–199 px (229), 200+ px (9), < 40 px (2
 ### 2.3 Fenêtres
 
 - 72 écrans redimensionnables, 2 boîtes fixes ; **taille d'ouverture identique pour presque tous : 1082×723 px**, quelle que soit la résolution de l'écran : sur grand écran, l'écran reste dans le coin.
-- Hors les 23 écrans vides, les composants occupent en général la surface disponible ; `Configuration_Automate` (onglets imbriqués) dépasse en largeur.
+- 13 écrans n'occupent que quelques pour cent de leur surface : ce sont les écrans vides ; les autres n'ont pas été jugés sur ce critère.
 
 ## 3. Constats — positionnement et alignement
 
@@ -166,7 +166,7 @@ Synoptique, écran principal, Marche forcée, Assistance PLC : positions liées 
 | Indicateur | Avant | Après (objectif) |
 |---|---|---|
 | Tailles différentes d'un même bouton (ex. EDITE) | 13 | 1 |
-| Boutons de plus de 40 px de haut (hors conduite) | ≈ 215 | 0 |
+| Boutons de plus de 40 px de haut (hors conduite) | 232 | 0 |
 | Libellés centrés sur leur champ | 34 % | 100 % |
 | Emplacements différents de Valider / Annuler / Fermer | 7 | 1 |
 | Composants hors conteneur | 37 | 0 |
