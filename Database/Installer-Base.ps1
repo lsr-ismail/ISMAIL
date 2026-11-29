@@ -1,4 +1,4 @@
-<#
+﻿<#
   Installer-Base.ps1 — cree / met a jour la base CentraleBeton (schema reconstruit + donnees de dev).
   Usage :  powershell -ExecutionPolicy Bypass -File Database\Installer-Base.ps1 [-Serveur ".\SQLEXPRESS"] [-SansDonneesDev]
   Idempotent : peut etre relance. N'efface JAMAIS de donnees existantes.
@@ -10,7 +10,7 @@ param(
 )
 $ErrorActionPreference = "Stop"
 $dir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$fichiers = @("01_Schema.sql", "03_Configuration.sql")
+$fichiers = @("01_Schema.sql", "03_Configuration.sql", "04_Corrections.sql")
 if (-not $SansDonneesDev) { $fichiers += "02_SeedDev.sql" }
 
 function Executer-Fichier([string]$chemin, [string]$base) {
