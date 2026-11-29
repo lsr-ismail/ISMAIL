@@ -1,0 +1,74 @@
+﻿Ajustement_de_stock;Ajustement de stock;1082;723;Sizable;True;37;9;226;37;0.01
+Alarmes_machine;Alarmes machine;904;723;Sizable;True;12;9;974;711;1.03
+Articles;Articles;1082;723;Sizable;True;16;-4;1100;493;0.69
+Assistance___configuration_entrées_sorties;Assistance - configuration entrées sorties;1082;723;Sizable;True;12;9;379;37;0.01
+Assistance___PLC;Assistance PLC;1082;723;Sizable;True;12;-4;1038;649;0.86
+Assistance___registre;Assistance - registre;1082;723;Sizable;True;2147483647;2147483647;0;0;0.00
+Assistance___registre_des_occurrences;Registre des occurrences (3 ligne(s));1082;723;Sizable;True;12;9;1018;711;0.90
+Assistance___simulation;Assistance - simulation;1082;723;Sizable;True;12;9;222;37;0.01
+Autorisations_groupes;Autorisations groupes;1082;723;Sizable;True;12;9;217;37;0.01
+Autorisations_type_machine;Autorisations type machine;1082;723;Sizable;True;12;9;262;37;0.01
+Autorisations_utilisateurs;Autorisations utilisateurs;1082;723;Sizable;True;12;9;239;37;0.01
+beton;beton;1082;723;Sizable;True;12;12;1737;984;2.14
+Bons_de_Pompage;Bons de Pompage;1082;723;Sizable;True;12;9;1014;772;0.98
+camions;camions;1082;723;Sizable;True;27;9;1070;563;0.74
+Chantiers;Chantiers;1238;828;Sizable;True;34;-2;1226;813;0.95
+Chauffeurs;Chauffeurs;1082;723;Sizable;True;26;21;1061;601;0.77
+Clients;Clients;1082;723;Sizable;True;36;-1;1070;690;0.91
+Commentaires;Commentaires;1082;723;Sizable;True;13;9;1058;546;0.72
+Configuration_Automate;Configuration Automate;1052;709;Sizable;True;12;-9;1055;713;1.01
+Configuration_centrale;Configuration centrale;1082;671;Sizable;True;12;12;1070;659;0.94
+Configuration_générale;Configuration générale;1082;723;Sizable;True;12;9;1070;711;0.95
+Configuration_silos;Configuration — Tous les éléments (table unique);1162;683;Sizable;True;0;0;1162;682;1.00
+DBChantiers;DBChantiers;1082;723;Sizable;True;12;9;130;37;0.00
+DBVClients;DBVClients;1082;723;Sizable;True;12;9;119;37;0.00
+DELTABETON;BETONIA;616;622;Sizable;True;12;9;581;610;0.89
+Demandes_de_Dosage_de_Béton;Demandes de Dosage de Béton;1082;723;Sizable;True;12;9;297;37;0.01
+Détails_des_livraisons;Détails des livraisons;1082;723;Sizable;True;12;9;204;37;0.01
+Devis;Devis;1082;723;Sizable;True;13;-4;1732;718;1.59
+Dosage_manuel;MARCHE FORCEE;602;148;FixedDialog;False;10;5;600;145;0.93
+Éléments_à_bétonner;Éléments à bétonner;1082;723;Sizable;True;12;9;1024;624;0.80
+Entrées_de_matières_premières;Entrées de matières premières;674;635;Sizable;True;12;9;662;623;0.93
+Factures;Factures;1082;788;Sizable;True;48;9;1085;776;0.93
+Fiche_planning;Fiche planning;1082;723;Sizable;True;12;9;1047;669;0.87
+Form_ConfirmationBL;Confirmation Bon de Livraison;602;473;FixedDialog;False;15;12;590;455;0.89
+FormGraphiqueTendance;Graphiques de Tendance — Centrale à Béton;1182;673;Sizable;True;0;0;1182;673;1.00
+Formules;Formules;1729;996;Sizable;True;20;9;1702;932;0.90
+Fournisseurs;Fournisseurs;1082;537;Sizable;True;12;9;1044;499;0.87
+FrmLicence;FrmLicence;414;339;Sizable;True;12;9;452;301;0.92
+Historique_Gachees;Historique des gâchées;1362;673;Sizable;True;0;0;1362;673;1.00
+Liste_de_Devis;Liste de Devis;1082;723;Sizable;True;12;9;142;37;0.00
+ListedeBL;ListedeBL;1082;723;Sizable;True;21;64;1073;694;0.85
+ListeDeFactures;ListeDeFactures;1082;723;Sizable;True;21;9;1061;701;0.92
+LoginForm;Connexion — Centrale de test;288;219;Sizable;True;35;26;253;185;0.55
+Maintenance___opérations;Maintenance - opérations;1082;723;Sizable;True;12;9;248;37;0.01
+Maintenance_préventive_des_machines;Maintenance préventive des machines;1082;723;Sizable;True;12;9;354;37;0.01
+Normes;Normes;1082;723;Sizable;True;12;9;1670;696;1.46
+PanelMain;panelmain;1920;1051;Sizable;True;0;0;1920;1051;1.00
+Pièces;Pièces;1082;723;Sizable;True;17;9;1668;936;1.96
+Pistes;Pistes;1082;723;Sizable;True;12;9;1053;674;0.88
+Planification_Demands;Planification Demandes;1082;723;Sizable;True;4;-6;1045;712;0.96
+Planification_Production;Planification Production;1082;723;Sizable;True;-1;7;1074;696;0.95
+Planning_journalier;Planning journalier;1082;723;Sizable;True;11;3;1076;711;0.96
+Postes;Postes;1729;996;Sizable;True;6;9;1442;520;0.43
+Prévisions_de_Matières_Premières;Prévisions de Matières Premières;1069;719;Sizable;True;12;9;1062;606;0.82
+Produits;Produits;1082;653;Sizable;True;12;9;1056;640;0.93
+Raccourcis;Raccourcis;1729;996;Sizable;True;12;9;116;37;0.00
+Raisons;Raisons;1729;996;Sizable;True;12;9;90;37;0.00
+Rapports;Rapports;1729;996;Sizable;True;12;9;104;37;0.00
+Références_commerciales;Références commerciales;1729;996;Sizable;True;16;9;1368;996;0.77
+Sauvegarde;Sauvegarde;1729;996;Sizable;True;12;9;1052;475;0.28
+Sorties_de_matières_premières;Sorties de matières premières;674;635;Sizable;True;12;9;662;623;0.93
+Statistiques___Cartes;Statistiques - Cartes;1729;996;Sizable;True;12;9;196;37;0.00
+Statistiques___Courbe_du_malaxeur;Statistiques - Courbe du malaxeur;1729;996;Sizable;True;12;9;318;37;0.00
+Statistiques___Exportation;Statistiques - Exportation;1729;996;Sizable;True;12;9;244;37;0.00
+Statistiques___Graphiques;Statistiques - Graphiques;1729;996;Sizable;True;12;9;242;37;0.00
+Statistiques___Laboratoire;Statistiques - Laboratoire;1729;996;Sizable;True;12;9;243;37;0.00
+Statistiques___Productions;Statistiques - Productions;1729;996;Sizable;True;12;9;247;37;0.00
+Stocks;Stocks;1082;560;Sizable;True;12;9;1070;548;0.94
+Synoptique;Accueil;1729;996;Sizable;True;2;-3;1685;996;0.98
+Tables;Tables;1729;996;Sizable;True;12;7;1441;459;0.38
+taxes;taxes;987;386;Sizable;True;12;12;980;374;0.92
+Transporteurs;Transporteurs;1099;621;Sizable;True;12;9;1069;591;0.90
+TVA;TVA;985;553;Sizable;True;12;9;973;541;0.94
+Zones;Zones;1082;723;Sizable;True;12;9;1070;593;0.79
