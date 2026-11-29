@@ -131,11 +131,22 @@ Public NotInheritable Class Charte
     ''' <summary>Style commun des boutons. Les boutons à couleur posée par l'écran (états, commandes) gardent leur couleur.</summary>
     Public Shared Sub AppliquerBouton(b As Button)
         If b Is Nothing OrElse b.IsDisposed Then Return
-        Dim couleurFonctionnelle As Boolean = Explicite(b, "BackColor")
+        ' la couleur d'origine est lue une seule fois (après notre passage, BackColor est toujours « posée »)
+        Dim marque As Object = Nothing
+        If Not _boutons.TryGetValue(b, marque) Then
+            marque = Explicite(b, "BackColor")
+            _boutons.Add(b, marque)
+        ElseIf Not CBool(marque) AndAlso b.BackColor.ToArgb() <> BoutonFond.ToArgb() AndAlso b.BackColor.ToArgb() <> Accent.ToArgb() Then
+            ' l'écran a posé lui-même une couleur depuis (état marche/arrêt…) : elle devient fonctionnelle, on n'y touche plus
+            marque = True
+            _boutons.Remove(b) : _boutons.Add(b, marque)
+        End If
+        Dim couleurFonctionnelle As Boolean = CBool(marque)
         b.FlatStyle = FlatStyle.Flat
         b.FlatAppearance.BorderSize = 1
         If Not couleurFonctionnelle Then
-            Dim principal As Boolean = _rxPrincipal.IsMatch(b.Text)
+            ' bouton désactivé : toujours l'apparence secondaire (texte grisé lisible sur fond clair)
+            Dim principal As Boolean = _rxPrincipal.IsMatch(b.Text) AndAlso b.Enabled
             Dim destructif As Boolean = _rxDestructif.IsMatch(b.Text)
             b.UseVisualStyleBackColor = False
             If principal Then
@@ -195,10 +206,10 @@ Public NotInheritable Class Charte
             For Each b As Button In Boutons(f)
                 Dim marque As Object = Nothing
                 If _boutons.TryGetValue(b, marque) Then Continue For
-                _boutons.Add(b, True)
                 AppliquerBouton(b)
                 AddHandler b.SizeChanged, Sub(s, e) ArrondirBouton(DirectCast(s, Button))
                 AddHandler b.TextChanged, Sub(s, e) AppliquerBouton(DirectCast(s, Button))
+                AddHandler b.EnabledChanged, Sub(s, e) AppliquerBouton(DirectCast(s, Button))
             Next
         Catch ex As Exception
             Debug.WriteLine("Charte.Surveiller : " & ex.Message)

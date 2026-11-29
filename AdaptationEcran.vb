@@ -28,6 +28,7 @@ Public NotInheritable Class AdaptationEcran
     Private Const FACTEUR_MIN As Double = 1.0
     Private Const FACTEUR_MAX As Double = 1.8
     Private Const TOLERANCE As Double = 0.04
+    Private Const FACTEUR_MIN_PETIT_ECRAN As Double = 0.85
 
     Private Shared ReadOnly _exclus As String() = {"Synoptique", "PanelMain", "Form_Test_Synoptique", "Assistance___PLC", "Dosage_manuel",
         "Frm_ParamEquipement", "LoginForm", "FrmLicence", "FrmRecherche", "Form_ConfirmationBL", "Form_ChoixImpressionBL",
@@ -81,6 +82,9 @@ Public NotInheritable Class AdaptationEcran
                 Dim nonClient As Size = f.Size - f.ClientSize
                 Dim rb As Size = f.RestoreBounds.Size
                 st.ConceptionClient = New Size(Math.Max(300, rb.Width - nonClient.Width), Math.Max(200, rb.Height - nonClient.Height))
+                ' certains écrans ont du contenu au-delà de leur taille dessinée : on prend l'étendue réelle du contenu
+                Dim ext As Size = Etendue(f)
+                st.ConceptionClient = New Size(Math.Max(st.ConceptionClient.Width, ext.Width + 8), Math.Max(st.ConceptionClient.Height, ext.Height + 8))
                 For Each c As Control In Descendants(f)
                     If TypeOf c Is DataGridView Then
                         st.FontsGrilles(DirectCast(c, DataGridView)) = c.Font
@@ -93,6 +97,7 @@ Public NotInheritable Class AdaptationEcran
             If st.Ignorer Then Return
             If Not st.GrillesAjustees Then st.GrillesAjustees = True : AjusterGrilles(st)
             Appliquer(f, st)
+            VerifierDefilement(f)
         Catch ex As Exception
             Debug.WriteLine("AdaptationEcran.Surveiller : " & ex.Message)
         End Try
@@ -108,6 +113,7 @@ Public NotInheritable Class AdaptationEcran
                 st.EtatFenetre = f.WindowState
                 Appliquer(f, st)
             End If
+            VerifierDefilement(f)
         Catch ex As Exception
             Debug.WriteLine("AdaptationEcran.SurRedimensionnement : " & ex.Message)
         End Try
@@ -126,7 +132,8 @@ Public NotInheritable Class AdaptationEcran
         If f.WindowState = FormWindowState.Maximized Then
             Dim cw As Double = f.ClientSize.Width, ch As Double = f.ClientSize.Height
             fz = Math.Min(cw / st.ConceptionClient.Width, ch / st.ConceptionClient.Height)
-            fz = Math.Max(FACTEUR_MIN, Math.Min(FACTEUR_MAX, fz))
+            ' petit écran (portable, 125 / 150 %) : on réduit légèrement plutôt que de couper ; au-delà, défilement
+            fz = Math.Max(FACTEUR_MIN_PETIT_ECRAN, Math.Min(FACTEUR_MAX, fz))
         End If
         If Math.Abs(fz - st.Facteur) < TOLERANCE Then Return
         f.SuspendLayout()
@@ -175,6 +182,33 @@ Public NotInheritable Class AdaptationEcran
                 Debug.WriteLine("AdaptationEcran.AjusterGrilles : " & ex.Message)
             End Try
         Next
+    End Sub
+
+    ''' <summary>Étendue du contenu : bord droit et bord bas les plus éloignés des contrôles visibles non ancrés au bord (Dock).</summary>
+    Private Shared Function Etendue(f As Form) As Size
+        Dim w As Integer = 0, h As Integer = 0
+        For Each c As Control In f.Controls
+            If Not c.Visible OrElse c.Dock <> DockStyle.None Then Continue For
+            ' un contrôle étiré par ses ancrages (gauche + droite, haut + bas) suit la fenêtre : il ne compte que par son origine
+            Dim etireL As Boolean = (c.Anchor And AnchorStyles.Left) <> 0 AndAlso (c.Anchor And AnchorStyles.Right) <> 0
+            Dim etireH As Boolean = (c.Anchor And AnchorStyles.Top) <> 0 AndAlso (c.Anchor And AnchorStyles.Bottom) <> 0
+            w = Math.Max(w, If(etireL, c.Left + Math.Min(c.Width, 200), c.Right) - f.AutoScrollPosition.X)
+            h = Math.Max(h, If(etireH, c.Top + Math.Min(c.Height, 150), c.Bottom) - f.AutoScrollPosition.Y)
+        Next
+        Return New Size(w, h)
+    End Function
+
+    ''' <summary>Si le contenu ne tient pas dans la fenêtre (petit écran), une barre de défilement apparaît : rien n'est caché.</summary>
+    Private Shared Sub VerifierDefilement(f As Form)
+        Dim ext As Size = Etendue(f)
+        Dim deborde As Boolean = ext.Width > f.ClientSize.Width + 2 OrElse ext.Height > f.ClientSize.Height + 2
+        If deborde AndAlso Not f.AutoScroll Then
+            f.AutoScroll = True
+        ElseIf Not deborde AndAlso f.AutoScroll AndAlso f.AutoScrollPosition = Point.Empty AndAlso
+               ext.Width <= f.ClientSize.Width - SystemInformation.VerticalScrollBarWidth AndAlso
+               ext.Height <= f.ClientSize.Height - SystemInformation.HorizontalScrollBarHeight Then
+            f.AutoScroll = False
+        End If
     End Sub
 
     Private Shared Function Descendants(c As Control) As IEnumerable(Of Control)

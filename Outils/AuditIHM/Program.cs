@@ -38,7 +38,15 @@ internal static class Program
             var t = asm.GetType(nom) ?? asm.GetType("central." + nom);
             var f = (Form)Activator.CreateInstance(t)!;
             f.StartPosition = FormStartPosition.Manual; f.Location = new Point(10, 10); f.ShowInTaskbar = false;
+            // AUDIT_TAILLE=LxH : simule un petit écran (fenêtre restaurée à cette taille)
+            string taille = Environment.GetEnvironmentVariable("AUDIT_TAILLE");
             f.Show();
+            if (!string.IsNullOrEmpty(taille))
+            {
+                var p = taille.Split('x');
+                f.WindowState = FormWindowState.Normal;
+                f.Size = new Size(int.Parse(p[0]), int.Parse(p[1]));
+            }
             for (int i = 0; i < 8; i++) { Application.DoEvents(); Thread.Sleep(60); }
             if (Environment.GetEnvironmentVariable("AUDIT_ADAPTATION") == "1")
             {
