@@ -73,7 +73,7 @@ Public Class Form_ConfirmationBL
     Private pnlSTATUT As New Panel()
 
     Private Sub Form_ConfirmationBL_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        Me.Text = "Confirmation Bon de Livraison"
+        Me.Text = "BETONIA — Confirmation du bon de livraison"
         Me.Size = New Size(620, 520)
         Me.BackColor = Color.FromArgb(245, 247, 250)
         Me.StartPosition = FormStartPosition.CenterParent

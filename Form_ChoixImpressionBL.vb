@@ -20,7 +20,7 @@ Public Class Form_ChoixImpressionBL
     End Function
 
     Private Sub New(numeroBL As String, nbGachees As Integer, volumeM3 As Double)
-        Me.Text = "Fin de chargement — Impression du BL"
+        Me.Text = "BETONIA — Fin de chargement : impression du BL"
         Me.FormBorderStyle = FormBorderStyle.FixedDialog
         Me.StartPosition = FormStartPosition.CenterScreen
         Me.MaximizeBox = False : Me.MinimizeBox = False

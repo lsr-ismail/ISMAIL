@@ -1,4 +1,4 @@
-Imports System.Windows.Forms
+﻿Imports System.Windows.Forms
 Imports Microsoft.Data.SqlClient
 Imports System.Data
 
@@ -52,7 +52,7 @@ Public Class Frm_Config_Automate
     ' ═══════════════════════════════════════════════════════════════════
 
     Private Sub InitialiserFormulaire()
-        Me.Text = "Configuration Automate — Centrale à Béton"
+        Me.Text = "BETONIA — Configuration de l'automate"
         Me.Size = New Size(900, 640)
         Me.StartPosition = FormStartPosition.CenterParent
         Me.FormBorderStyle = FormBorderStyle.Sizable

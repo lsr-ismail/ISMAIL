@@ -42,7 +42,7 @@ Public Class Historique_Gachees
     '  CONSTRUCTEUR
     ' ═══════════════════════════════════════════════════════════
     Public Sub New()
-        Me.Text = "Historique des gâchées"
+        Me.Text = "BETONIA — Historique des gâchées"
         Me.Size = New Size(1380, 720)
         Me.StartPosition = FormStartPosition.CenterScreen
         Me.Font = New Font("Segoe UI", 9)

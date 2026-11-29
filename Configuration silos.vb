@@ -63,7 +63,7 @@ Public Class Configuration_silos
     End Sub
 
     Private Sub CreerInterface()
-        Me.Text = "Configuration — Tous les éléments (table unique)"
+        Me.Text = "BETONIA — Configuration des silos"
         Me.Size = New Size(1180, 730)
         Me.StartPosition = FormStartPosition.CenterScreen
         Me.BackColor = Color.FromArgb(235, 238, 245)

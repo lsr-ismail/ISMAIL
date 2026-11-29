@@ -74,7 +74,7 @@ Public Class Assistance___registre_des_occurrences
 
             DataGridView1.DataSource = dt
             DataGridView1.Columns(0).FillWeight = 170
-            Me.Text = "Registre des occurrences (" & dt.Rows.Count & " ligne(s))"
+            Me.Text = "BETONIA — Registre des occurrences (" & dt.Rows.Count & " ligne(s))"
 
         Catch ex As Exception
             MessageBox.Show("Erreur chargement journal : " & ex.Message)

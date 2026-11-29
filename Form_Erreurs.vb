@@ -1,4 +1,4 @@
-Imports System.Windows.Forms
+﻿Imports System.Windows.Forms
 Imports Microsoft.Data.SqlClient
 
 ' ================================================================
@@ -45,7 +45,7 @@ Public Class Form_Erreurs
     Private lblInfo As New Label()
 
     Private Sub New()
-        Me.Text = "Erreurs du logiciel"
+        Me.Text = "BETONIA — Erreurs du logiciel"
         Me.Size = New Size(1000, 600)
         Me.StartPosition = FormStartPosition.CenterScreen
         Me.Font = New Font("Segoe UI", 9)

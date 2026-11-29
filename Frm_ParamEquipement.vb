@@ -36,7 +36,7 @@ Public Class Frm_ParamEquipement
     End Sub
 
     Private Sub ConstruireInterface(titre As String)
-        Me.Text = "Paramètres " & titre
+        Me.Text = "BETONIA — Paramètres " & titre
         Me.FormBorderStyle = FormBorderStyle.FixedDialog
         Me.MaximizeBox = False : Me.MinimizeBox = False
         Me.StartPosition = FormStartPosition.CenterParent

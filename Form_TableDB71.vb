@@ -36,7 +36,7 @@ Public Class Form_TableDB71
         ("ADJ1", 960, 2240), ("ADJ2", 1120, 2400), ("ADJ3", 1280, 2560), ("ADJ4", 1440, 2720)}
 
     Private Sub New()
-        Me.Text = "Table des gâchées CPU — DB71"
+        Me.Text = "BETONIA — Table des gâchées CPU (DB71)"
         Me.Size = New Size(1180, 760)
         Me.StartPosition = FormStartPosition.CenterScreen
         Me.Font = New Font("Segoe UI", 9)

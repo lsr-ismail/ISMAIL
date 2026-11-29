@@ -43,7 +43,8 @@ internal static class Program
             if (Environment.GetEnvironmentVariable("AUDIT_ADAPTATION") == "1")
             {
                 var ad = asm.GetType("central.AdaptationEcran");
-                for (int k = 0; k < 3; k++) { ad.GetMethod("Surveiller").Invoke(null, new object[] { f }); Application.DoEvents(); Thread.Sleep(120); }
+                var ch = asm.GetType("central.Charte");
+                for (int k = 0; k < 3; k++) { ch.GetMethod("Surveiller").Invoke(null, new object[] { f }); ad.GetMethod("Surveiller").Invoke(null, new object[] { f }); Application.DoEvents(); Thread.Sleep(120); }
             }
 
             var lignes = new List<string>();

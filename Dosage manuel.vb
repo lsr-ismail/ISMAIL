@@ -41,7 +41,7 @@ Public Class Dosage_manuel
 
     ' ═══ LOAD ════════════════════════════════════════════════════════
     Private Sub Dosage_manuel_Load(s As Object, e As EventArgs) Handles MyBase.Load
-        Me.Text = "MARCHE FORCEE"
+        Me.Text = "BETONIA — Marche forcée"
         Me.Size = New Size(620, 195)
         Me.BackColor = Color.FromArgb(240, 242, 245)
         Me.FormBorderStyle = FormBorderStyle.FixedDialog

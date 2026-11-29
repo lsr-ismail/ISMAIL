@@ -58,6 +58,7 @@ Public NotInheritable Class AdaptationEcran
     Private Shared Sub Balayer(sender As Object, e As EventArgs)
         Try
             For Each f As Form In Application.OpenForms.Cast(Of Form).ToList()
+                Charte.Surveiller(f)
                 Surveiller(f)
             Next
         Catch ex As Exception

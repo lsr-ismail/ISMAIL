@@ -40,7 +40,7 @@ Public Class Frm_StockElement
     End Sub
 
     Private Sub ConstruireInterface(titre As String)
-        Me.Text = "Stock — " & titre
+        Me.Text = "BETONIA — Stock : " & titre
         Me.FormBorderStyle = FormBorderStyle.FixedDialog
         Me.MaximizeBox = False : Me.MinimizeBox = False
         Me.StartPosition = FormStartPosition.CenterParent

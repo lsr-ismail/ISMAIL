@@ -45,7 +45,7 @@ Public Class vForm_Test_Synoptique
     '  CONSTRUCTION FORMULAIRE
     ' ═══════════════════════════════════════════════════════════
     Private Sub InitForm()
-        Me.Text = "Lecture CPU — États Équipements Temps Réel"
+        Me.Text = "BETONIA — Lecture CPU : états des équipements"
         Me.Size = New Size(680, 620)
         Me.StartPosition = FormStartPosition.CenterScreen
         Me.FormBorderStyle = FormBorderStyle.FixedDialog

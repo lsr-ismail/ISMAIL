@@ -1,4 +1,4 @@
-Imports System.Windows.Forms
+﻿Imports System.Windows.Forms
 Imports Microsoft.Data.SqlClient
 Imports System.Data
 
@@ -51,7 +51,7 @@ Public Class Frm_Config_Case
     ' ═══════════════════════════════════════════════════════════════════
 
     Private Sub InitialiserFormulaire()
-        Me.Text = "Configuration Case"
+        Me.Text = "BETONIA — Configuration de la case"
         Me.Size = New Size(370, 420)
         Me.StartPosition = FormStartPosition.CenterParent
         Me.FormBorderStyle = FormBorderStyle.FixedDialog

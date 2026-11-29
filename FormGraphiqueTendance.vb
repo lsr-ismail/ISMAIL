@@ -143,7 +143,7 @@ Public Class FormGraphiqueTendance
 
     ' ════════════════════════════════════════════════════════════
     Private Sub InitializeComponent_Manuel()
-        Me.Text = "Graphiques de Tendance — Centrale à Béton"
+        Me.Text = "BETONIA — Graphiques de tendance"
         Me.Size = New Size(1200, 720)
         Me.MinimumSize = New Size(900, 550)
         Me.BackColor = C_FOND
