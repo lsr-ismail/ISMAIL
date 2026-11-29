@@ -35,11 +35,13 @@ Public NotInheritable Class AdaptationEcran
 
     Private NotInheritable Class Etat
         Public Ignorer As Boolean
+        Public GrillesAjustees As Boolean
         Public FontOrigine As Font
         Public ConceptionClient As Size
         Public Facteur As Double = 1.0
         Public EtatFenetre As FormWindowState
         Public FontsExplicites As New Dictionary(Of Control, Font)
+        Public FontsGrilles As New Dictionary(Of DataGridView, Font)
     End Class
 
     Private Shared ReadOnly _etats As New ConditionalWeakTable(Of Form, Etat)()
@@ -79,11 +81,16 @@ Public NotInheritable Class AdaptationEcran
                 Dim rb As Size = f.RestoreBounds.Size
                 st.ConceptionClient = New Size(Math.Max(300, rb.Width - nonClient.Width), Math.Max(200, rb.Height - nonClient.Height))
                 For Each c As Control In Descendants(f)
-                    If PoliceExplicite(c) Then st.FontsExplicites(c) = c.Font
+                    If TypeOf c Is DataGridView Then
+                        st.FontsGrilles(DirectCast(c, DataGridView)) = c.Font
+                    ElseIf PoliceExplicite(c) Then
+                        st.FontsExplicites(c) = c.Font
+                    End If
                 Next
                 AddHandler f.Resize, AddressOf SurRedimensionnement
             End If
             If st.Ignorer Then Return
+            If Not st.GrillesAjustees Then st.GrillesAjustees = True : AjusterGrilles(st)
             Appliquer(f, st)
         Catch ex As Exception
             Debug.WriteLine("AdaptationEcran.Surveiller : " & ex.Message)
@@ -140,10 +147,33 @@ Public NotInheritable Class AdaptationEcran
                 ' police de la fenêtre : AutoScaleMode.Font met alors à l'échelle positions et tailles de tout le contenu
                 f.Font = New Font(st.FontOrigine.FontFamily, CSng(st.FontOrigine.SizeInPoints * fz), st.FontOrigine.Style, GraphicsUnit.Point)
             End If
+            ' tableaux : police d'origine conservée (le tableau grandit, pas le texte) -> colonnes jamais coupées
+            For Each kv In st.FontsGrilles
+                If Not kv.Key.IsDisposed Then kv.Key.Font = kv.Value
+            Next
             st.Facteur = fz
         Finally
             f.ResumeLayout(True)
         End Try
+        AjusterGrilles(st)
+    End Sub
+
+    ''' <summary>Tableaux en mode « Fill » : poids de colonne = largeur du contenu, pour qu'aucune colonne ne soit coupée ni démesurée.</summary>
+    Private Shared Sub AjusterGrilles(st As Etat)
+        For Each kv In st.FontsGrilles
+            Try
+                Dim g As DataGridView = kv.Key
+                If g.IsDisposed OrElse g.AutoSizeColumnsMode <> DataGridViewAutoSizeColumnsMode.Fill Then Continue For
+                For Each col As DataGridViewColumn In g.Columns
+                    If Not col.Visible Then Continue For
+                    Dim w As Integer = col.GetPreferredWidth(DataGridViewAutoSizeColumnMode.AllCells, True)
+                    col.FillWeight = Math.Max(20, w)
+                    col.MinimumWidth = Math.Min(Math.Max(40, w), 160)
+                Next
+            Catch ex As Exception
+                Debug.WriteLine("AdaptationEcran.AjusterGrilles : " & ex.Message)
+            End Try
+        Next
     End Sub
 
     Private Shared Function Descendants(c As Control) As IEnumerable(Of Control)
