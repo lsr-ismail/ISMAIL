@@ -75,7 +75,7 @@ Partial Class Postes
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(41, 497)
+        Label7.Location = New Point(41, 496)
         Label7.Name = "Label7"
         Label7.Size = New Size(151, 20)
         Label7.TabIndex = 177
@@ -97,18 +97,18 @@ Partial Class Postes
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(1153, 50)
+        btnActualiser.Location = New Point(810, 64)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(178, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 174
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(969, 50)
+        btnNouveau.Location = New Point(682, 64)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(178, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 173
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -125,7 +125,7 @@ Partial Class Postes
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(41, 431)
+        Label9.Location = New Point(39, 430)
         Label9.Name = "Label9"
         Label9.Size = New Size(83, 20)
         Label9.TabIndex = 171
@@ -134,7 +134,7 @@ Partial Class Postes
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(44, 398)
+        Label10.Location = New Point(39, 398)
         Label10.Name = "Label10"
         Label10.Size = New Size(87, 20)
         Label10.TabIndex = 170
@@ -143,7 +143,7 @@ Partial Class Postes
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(42, 365)
+        Label11.Location = New Point(39, 364)
         Label11.Name = "Label11"
         Label11.Size = New Size(67, 20)
         Label11.TabIndex = 169
@@ -152,7 +152,7 @@ Partial Class Postes
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(44, 332)
+        Label12.Location = New Point(39, 332)
         Label12.Name = "Label12"
         Label12.Size = New Size(73, 20)
         Label12.TabIndex = 168
@@ -161,7 +161,7 @@ Partial Class Postes
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(42, 299)
+        Label4.Location = New Point(39, 298)
         Label4.Name = "Label4"
         Label4.Size = New Size(89, 20)
         Label4.TabIndex = 167
@@ -170,7 +170,7 @@ Partial Class Postes
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(42, 266)
+        Label5.Location = New Point(39, 266)
         Label5.Name = "Label5"
         Label5.Size = New Size(56, 20)
         Label5.TabIndex = 166
@@ -179,7 +179,7 @@ Partial Class Postes
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(39, 233)
+        Label6.Location = New Point(39, 232)
         Label6.Name = "Label6"
         Label6.Size = New Size(83, 20)
         Label6.TabIndex = 165
@@ -188,7 +188,7 @@ Partial Class Postes
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(42, 200)
+        Label3.Location = New Point(39, 200)
         Label3.Name = "Label3"
         Label3.Size = New Size(98, 20)
         Label3.TabIndex = 164
@@ -197,7 +197,7 @@ Partial Class Postes
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(42, 167)
+        Label2.Location = New Point(41, 168)
         Label2.Name = "Label2"
         Label2.Size = New Size(81, 20)
         Label2.TabIndex = 163
@@ -206,7 +206,7 @@ Partial Class Postes
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(42, 134)
+        Label1.Location = New Point(39, 134)
         Label1.Name = "Label1"
         Label1.Size = New Size(95, 20)
         Label1.TabIndex = 162
@@ -214,9 +214,9 @@ Partial Class Postes
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(785, 50)
+        Imprimer.Location = New Point(554, 64)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(178, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 161
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -315,36 +315,36 @@ Partial Class Postes
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(601, 50)
+        btnModifier.Location = New Point(426, 64)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(178, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 148
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(419, 50)
+        RECHERCHE.Location = New Point(298, 64)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(178, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 147
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(230, 50)
+        btnSupprimer.Location = New Point(170, 64)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(178, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 146
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(42, 50)
+        btnAjouter.Location = New Point(42, 64)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(178, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 145
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -353,6 +353,7 @@ Partial Class Postes
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(6, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(67, 28)
@@ -399,7 +400,9 @@ Partial Class Postes
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Postes"
-        Text = "Postes"
+        Text = "BETONIA — Postes"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

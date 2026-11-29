@@ -29,6 +29,7 @@ Partial Class Configuration_silos
         ' 
         Label13.AutoSize = True
         Label13.Font = New Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label13.Visible = False
         Label13.Location = New Point(12, 9)
         Label13.Name = "Label13"
         Label13.Size = New Size(209, 31)
@@ -42,7 +43,9 @@ Partial Class Configuration_silos
         ClientSize = New Size(1078, 723)
         Controls.Add(Label13)
         Name = "Configuration_silos"
-        Text = "Configuration silos"
+        Text = "BETONIA — Configuration silos"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

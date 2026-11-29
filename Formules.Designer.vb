@@ -211,7 +211,7 @@ Partial Class Formules
         ' DataGridViewFormules
         ' 
         DataGridViewFormules.AllowUserToAddRows = False
-        DataGridViewFormules.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridViewFormules.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         DataGridViewFormules.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridViewFormules.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridViewFormules.Location = New Point(898, 329)
@@ -225,27 +225,27 @@ Partial Class Formules
         ' 
         ' btnModifierComposition
         ' 
-        btnModifierComposition.Location = New Point(393, 59)
+        btnModifierComposition.Location = New Point(285, 60)
         btnModifierComposition.Name = "btnModifierComposition"
-        btnModifierComposition.Size = New Size(136, 35)
+        btnModifierComposition.Size = New Size(120, 32)
         btnModifierComposition.TabIndex = 148
         btnModifierComposition.Text = "EDITE"
         btnModifierComposition.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimerComposition
         ' 
-        btnSupprimerComposition.Location = New Point(217, 59)
+        btnSupprimerComposition.Location = New Point(157, 60)
         btnSupprimerComposition.Name = "btnSupprimerComposition"
-        btnSupprimerComposition.Size = New Size(136, 35)
+        btnSupprimerComposition.Size = New Size(120, 32)
         btnSupprimerComposition.TabIndex = 146
         btnSupprimerComposition.Text = "SUPRIME"
         btnSupprimerComposition.UseVisualStyleBackColor = True
         ' 
         ' btnInsererComposition
         ' 
-        btnInsererComposition.Location = New Point(29, 59)
+        btnInsererComposition.Location = New Point(29, 60)
         btnInsererComposition.Name = "btnInsererComposition"
-        btnInsererComposition.Size = New Size(136, 35)
+        btnInsererComposition.Size = New Size(120, 32)
         btnInsererComposition.TabIndex = 145
         btnInsererComposition.Text = "AJOUTER"
         btnInsererComposition.UseVisualStyleBackColor = True
@@ -253,6 +253,7 @@ Partial Class Formules
         ' Label13
         ' 
         Label13.AutoSize = True
+        Label13.Visible = False
         Label13.Location = New Point(20, 9)
         Label13.Name = "Label13"
         Label13.Size = New Size(69, 20)
@@ -266,10 +267,10 @@ Partial Class Formules
         TabControl1.Controls.Add(TabPage3)
         TabControl1.Controls.Add(TabPage4)
         TabControl1.Controls.Add(TabPage5)
-        TabControl1.Location = New Point(20, 296)
+        TabControl1.Location = New Point(20, 313)
         TabControl1.Name = "TabControl1"
         TabControl1.SelectedIndex = 0
-        TabControl1.Size = New Size(872, 636)
+        TabControl1.Size = New Size(872, 619)
         TabControl1.TabIndex = 179
         ' 
         ' TabPage1
@@ -375,7 +376,7 @@ Partial Class Formules
         ' DataGridViewComposition
         ' 
         DataGridViewComposition.AllowUserToAddRows = False
-        DataGridViewComposition.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridViewComposition.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         DataGridViewComposition.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridViewComposition.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridViewComposition.Location = New Point(29, 128)
@@ -503,6 +504,7 @@ Partial Class Formules
         ' txtRemarqueNorme
         ' 
         txtRemarqueNorme.FormattingEnabled = True
+        txtRemarqueNorme.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Bottom
         txtRemarqueNorme.Location = New Point(297, 489)
         txtRemarqueNorme.Name = "txtRemarqueNorme"
         txtRemarqueNorme.Size = New Size(409, 84)
@@ -510,16 +512,16 @@ Partial Class Formules
         ' 
         ' chkDosageMiniOuReel
         ' 
-        chkDosageMiniOuReel.Location = New Point(204, 367)
+        chkDosageMiniOuReel.Location = New Point(204, 368)
         chkDosageMiniOuReel.Name = "chkDosageMiniOuReel"
-        chkDosageMiniOuReel.Size = New Size(74, 35)
+        chkDosageMiniOuReel.Size = New Size(120, 32)
         chkDosageMiniOuReel.TabIndex = 242
         chkDosageMiniOuReel.UseVisualStyleBackColor = True
         ' 
         ' Label71
         ' 
         Label71.AutoSize = True
-        Label71.Location = New Point(366, 378)
+        Label71.Location = New Point(366, 374)
         Label71.Name = "Label71"
         Label71.Size = New Size(149, 20)
         Label71.TabIndex = 241
@@ -535,7 +537,7 @@ Partial Class Formules
         ' Label70
         ' 
         Label70.AutoSize = True
-        Label70.Location = New Point(364, 162)
+        Label70.Location = New Point(364, 164)
         Label70.Name = "Label70"
         Label70.Size = New Size(82, 20)
         Label70.TabIndex = 238
@@ -544,7 +546,7 @@ Partial Class Formules
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(366, 300)
+        Label11.Location = New Point(366, 302)
         Label11.Name = "Label11"
         Label11.Size = New Size(84, 20)
         Label11.TabIndex = 234
@@ -553,7 +555,7 @@ Partial Class Formules
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(368, 267)
+        Label12.Location = New Point(366, 268)
         Label12.Name = "Label12"
         Label12.Size = New Size(116, 20)
         Label12.TabIndex = 233
@@ -562,7 +564,7 @@ Partial Class Formules
         ' Label17
         ' 
         Label17.AutoSize = True
-        Label17.Location = New Point(366, 234)
+        Label17.Location = New Point(366, 238)
         Label17.Name = "Label17"
         Label17.Size = New Size(125, 20)
         Label17.TabIndex = 232
@@ -612,7 +614,7 @@ Partial Class Formules
         ' txtAd
         ' 
         txtAd.AutoSize = True
-        txtAd.Location = New Point(204, 449)
+        txtAd.Location = New Point(204, 450)
         txtAd.Name = "txtAd"
         txtAd.Size = New Size(74, 20)
         txtAd.TabIndex = 224
@@ -621,7 +623,7 @@ Partial Class Formules
         ' Label18
         ' 
         Label18.AutoSize = True
-        Label18.Location = New Point(25, 297)
+        Label18.Location = New Point(22, 302)
         Label18.Name = "Label18"
         Label18.Size = New Size(110, 20)
         Label18.TabIndex = 221
@@ -630,7 +632,7 @@ Partial Class Formules
         ' Label19
         ' 
         Label19.AutoSize = True
-        Label19.Location = New Point(27, 264)
+        Label19.Location = New Point(25, 268)
         Label19.Name = "Label19"
         Label19.Size = New Size(78, 20)
         Label19.TabIndex = 220
@@ -639,7 +641,7 @@ Partial Class Formules
         ' Label20
         ' 
         Label20.AutoSize = True
-        Label20.Location = New Point(25, 231)
+        Label20.Location = New Point(22, 232)
         Label20.Name = "Label20"
         Label20.Size = New Size(87, 20)
         Label20.TabIndex = 219
@@ -648,7 +650,7 @@ Partial Class Formules
         ' Label21
         ' 
         Label21.AutoSize = True
-        Label21.Location = New Point(25, 198)
+        Label21.Location = New Point(25, 199)
         Label21.Name = "Label21"
         Label21.Size = New Size(105, 20)
         Label21.TabIndex = 218
@@ -657,7 +659,7 @@ Partial Class Formules
         ' Label22
         ' 
         Label22.AutoSize = True
-        Label22.Location = New Point(22, 165)
+        Label22.Location = New Point(22, 164)
         Label22.Name = "Label22"
         Label22.Size = New Size(90, 20)
         Label22.TabIndex = 217
@@ -666,7 +668,7 @@ Partial Class Formules
         ' Label23
         ' 
         Label23.AutoSize = True
-        Label23.Location = New Point(25, 132)
+        Label23.Location = New Point(22, 128)
         Label23.Name = "Label23"
         Label23.Size = New Size(89, 20)
         Label23.TabIndex = 216
@@ -675,7 +677,7 @@ Partial Class Formules
         ' Label24
         ' 
         Label24.AutoSize = True
-        Label24.Location = New Point(25, 99)
+        Label24.Location = New Point(22, 94)
         Label24.Name = "Label24"
         Label24.Size = New Size(81, 20)
         Label24.TabIndex = 215
@@ -684,7 +686,7 @@ Partial Class Formules
         ' Label25
         ' 
         Label25.AutoSize = True
-        Label25.Location = New Point(26, 66)
+        Label25.Location = New Point(26, 61)
         Label25.Name = "Label25"
         Label25.Size = New Size(123, 20)
         Label25.TabIndex = 214
@@ -798,7 +800,7 @@ Partial Class Formules
         ' Label27
         ' 
         Label27.AutoSize = True
-        Label27.Location = New Point(34, 401)
+        Label27.Location = New Point(34, 398)
         Label27.Name = "Label27"
         Label27.Size = New Size(78, 20)
         Label27.TabIndex = 224
@@ -807,7 +809,7 @@ Partial Class Formules
         ' Label28
         ' 
         Label28.AutoSize = True
-        Label28.Location = New Point(36, 368)
+        Label28.Location = New Point(34, 364)
         Label28.Name = "Label28"
         Label28.Size = New Size(167, 20)
         Label28.TabIndex = 223
@@ -816,7 +818,7 @@ Partial Class Formules
         ' Label29
         ' 
         Label29.AutoSize = True
-        Label29.Location = New Point(39, 335)
+        Label29.Location = New Point(34, 332)
         Label29.Name = "Label29"
         Label29.Size = New Size(99, 20)
         Label29.TabIndex = 222
@@ -825,7 +827,7 @@ Partial Class Formules
         ' Label32
         ' 
         Label32.AutoSize = True
-        Label32.Location = New Point(37, 236)
+        Label32.Location = New Point(34, 236)
         Label32.Name = "Label32"
         Label32.Size = New Size(108, 20)
         Label32.TabIndex = 219
@@ -834,7 +836,7 @@ Partial Class Formules
         ' Label33
         ' 
         Label33.AutoSize = True
-        Label33.Location = New Point(37, 203)
+        Label33.Location = New Point(34, 202)
         Label33.Name = "Label33"
         Label33.Size = New Size(108, 20)
         Label33.TabIndex = 218
@@ -852,7 +854,7 @@ Partial Class Formules
         ' Label35
         ' 
         Label35.AutoSize = True
-        Label35.Location = New Point(37, 137)
+        Label35.Location = New Point(37, 136)
         Label35.Name = "Label35"
         Label35.Size = New Size(152, 20)
         Label35.TabIndex = 216
@@ -861,7 +863,7 @@ Partial Class Formules
         ' Label36
         ' 
         Label36.AutoSize = True
-        Label36.Location = New Point(37, 104)
+        Label36.Location = New Point(37, 106)
         Label36.Name = "Label36"
         Label36.Size = New Size(140, 20)
         Label36.TabIndex = 215
@@ -870,7 +872,7 @@ Partial Class Formules
         ' Label37
         ' 
         Label37.AutoSize = True
-        Label37.Location = New Point(40, 70)
+        Label37.Location = New Point(34, 70)
         Label37.Name = "Label37"
         Label37.Size = New Size(154, 20)
         Label37.TabIndex = 214
@@ -995,16 +997,16 @@ Partial Class Formules
         ' ListBox3
         ' 
         ListBox3.FormattingEnabled = True
-        ListBox3.Location = New Point(183, 385)
+        ListBox3.Location = New Point(208, 385)
         ListBox3.Name = "ListBox3"
-        ListBox3.Size = New Size(409, 84)
+        ListBox3.Size = New Size(384, 84)
         ListBox3.TabIndex = 259
         ' 
         ' chkGestionAjoutEauCompte
         ' 
-        chkGestionAjoutEauCompte.Location = New Point(256, 169)
+        chkGestionAjoutEauCompte.Location = New Point(256, 168)
         chkGestionAjoutEauCompte.Name = "chkGestionAjoutEauCompte"
-        chkGestionAjoutEauCompte.Size = New Size(74, 31)
+        chkGestionAjoutEauCompte.Size = New Size(120, 32)
         chkGestionAjoutEauCompte.TabIndex = 258
         chkGestionAjoutEauCompte.UseVisualStyleBackColor = True
         ' 
@@ -1012,7 +1014,7 @@ Partial Class Formules
         ' 
         chkFormuleInactive.Location = New Point(256, 202)
         chkFormuleInactive.Name = "chkFormuleInactive"
-        chkFormuleInactive.Size = New Size(74, 31)
+        chkFormuleInactive.Size = New Size(120, 32)
         chkFormuleInactive.TabIndex = 257
         chkFormuleInactive.UseVisualStyleBackColor = True
         ' 
@@ -1020,7 +1022,7 @@ Partial Class Formules
         ' 
         chkValidationPresenceBenne.Location = New Point(256, 136)
         chkValidationPresenceBenne.Name = "chkValidationPresenceBenne"
-        chkValidationPresenceBenne.Size = New Size(74, 31)
+        chkValidationPresenceBenne.Size = New Size(120, 32)
         chkValidationPresenceBenne.TabIndex = 256
         chkValidationPresenceBenne.UseVisualStyleBackColor = True
         ' 
@@ -1028,21 +1030,22 @@ Partial Class Formules
         ' 
         chkQteLivreeEgaleFabriquee.Location = New Point(256, 70)
         chkQteLivreeEgaleFabriquee.Name = "chkQteLivreeEgaleFabriquee"
-        chkQteLivreeEgaleFabriquee.Size = New Size(74, 31)
+        chkQteLivreeEgaleFabriquee.Size = New Size(120, 32)
         chkQteLivreeEgaleFabriquee.TabIndex = 252
         chkQteLivreeEgaleFabriquee.UseVisualStyleBackColor = True
         ' 
         ' chkImpressionBLPoidsTonnes
         ' 
-        chkImpressionBLPoidsTonnes.Location = New Point(256, 103)
+        chkImpressionBLPoidsTonnes.Location = New Point(256, 102)
         chkImpressionBLPoidsTonnes.Name = "chkImpressionBLPoidsTonnes"
-        chkImpressionBLPoidsTonnes.Size = New Size(74, 31)
+        chkImpressionBLPoidsTonnes.Size = New Size(120, 32)
         chkImpressionBLPoidsTonnes.TabIndex = 251
         chkImpressionBLPoidsTonnes.UseVisualStyleBackColor = True
         ' 
         ' ListBox2
         ' 
         ListBox2.FormattingEnabled = True
+        ListBox2.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Bottom
         ListBox2.Location = New Point(183, 493)
         ListBox2.Name = "ListBox2"
         ListBox2.Size = New Size(409, 84)
@@ -1050,9 +1053,9 @@ Partial Class Formules
         ' 
         ' chkGacheeSeche
         ' 
-        chkGacheeSeche.Location = New Point(256, 37)
+        chkGacheeSeche.Location = New Point(256, 36)
         chkGacheeSeche.Name = "chkGacheeSeche"
-        chkGacheeSeche.Size = New Size(74, 31)
+        chkGacheeSeche.Size = New Size(120, 32)
         chkGacheeSeche.TabIndex = 244
         chkGacheeSeche.UseVisualStyleBackColor = True
         ' 
@@ -1077,7 +1080,7 @@ Partial Class Formules
         ' Label40
         ' 
         Label40.AutoSize = True
-        Label40.Location = New Point(24, 345)
+        Label40.Location = New Point(24, 341)
         Label40.Name = "Label40"
         Label40.Size = New Size(202, 20)
         Label40.TabIndex = 223
@@ -1086,7 +1089,7 @@ Partial Class Formules
         ' Label42
         ' 
         Label42.AutoSize = True
-        Label42.Location = New Point(25, 279)
+        Label42.Location = New Point(25, 276)
         Label42.Name = "Label42"
         Label42.Size = New Size(155, 20)
         Label42.TabIndex = 221
@@ -1197,7 +1200,7 @@ Partial Class Formules
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(465, 294)
+        Label5.Location = New Point(462, 294)
         Label5.Name = "Label5"
         Label5.Size = New Size(158, 20)
         Label5.TabIndex = 274
@@ -1206,7 +1209,7 @@ Partial Class Formules
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(462, 261)
+        Label6.Location = New Point(462, 260)
         Label6.Name = "Label6"
         Label6.Size = New Size(155, 20)
         Label6.TabIndex = 273
@@ -1238,7 +1241,7 @@ Partial Class Formules
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(465, 114)
+        Label8.Location = New Point(462, 114)
         Label8.Name = "Label8"
         Label8.Size = New Size(109, 20)
         Label8.TabIndex = 269
@@ -1261,7 +1264,7 @@ Partial Class Formules
         ' Label59
         ' 
         Label59.AutoSize = True
-        Label59.Location = New Point(66, 395)
+        Label59.Location = New Point(63, 394)
         Label59.Name = "Label59"
         Label59.Size = New Size(149, 20)
         Label59.TabIndex = 266
@@ -1293,7 +1296,7 @@ Partial Class Formules
         ' Label55
         ' 
         Label55.AutoSize = True
-        Label55.Location = New Point(66, 330)
+        Label55.Location = New Point(63, 330)
         Label55.Name = "Label55"
         Label55.Size = New Size(144, 20)
         Label55.TabIndex = 261
@@ -1389,7 +1392,7 @@ Partial Class Formules
         ' Label31
         ' 
         Label31.AutoSize = True
-        Label31.Location = New Point(63, 126)
+        Label31.Location = New Point(60, 126)
         Label31.Name = "Label31"
         Label31.Size = New Size(147, 20)
         Label31.TabIndex = 249
@@ -1407,7 +1410,7 @@ Partial Class Formules
         ' Label50
         ' 
         Label50.AutoSize = True
-        Label50.Location = New Point(63, 93)
+        Label50.Location = New Point(60, 92)
         Label50.Name = "Label50"
         Label50.Size = New Size(106, 20)
         Label50.TabIndex = 248
@@ -1444,7 +1447,7 @@ Partial Class Formules
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(84, 223)
+        Label3.Location = New Point(80, 230)
         Label3.Name = "Label3"
         Label3.Size = New Size(99, 20)
         Label3.TabIndex = 191
@@ -1453,7 +1456,7 @@ Partial Class Formules
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(84, 190)
+        Label2.Location = New Point(80, 198)
         Label2.Name = "Label2"
         Label2.Size = New Size(100, 20)
         Label2.TabIndex = 190
@@ -1462,7 +1465,7 @@ Partial Class Formules
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(80, 157)
+        Label1.Location = New Point(80, 164)
         Label1.Name = "Label1"
         Label1.Size = New Size(102, 20)
         Label1.TabIndex = 189
@@ -1501,7 +1504,7 @@ Partial Class Formules
         ' Label64
         ' 
         Label64.AutoSize = True
-        Label64.Location = New Point(667, 197)
+        Label64.Location = New Point(667, 198)
         Label64.Name = "Label64"
         Label64.Size = New Size(38, 20)
         Label64.TabIndex = 205
@@ -1546,45 +1549,45 @@ Partial Class Formules
         ' 
         ' btnImprimerFormule
         ' 
-        btnImprimerFormule.Location = New Point(684, 32)
+        btnImprimerFormule.Location = New Point(596, 46)
         btnImprimerFormule.Name = "btnImprimerFormule"
-        btnImprimerFormule.Size = New Size(140, 61)
+        btnImprimerFormule.Size = New Size(120, 32)
         btnImprimerFormule.TabIndex = 214
         btnImprimerFormule.Text = "Imprimer"
         btnImprimerFormule.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimerFormule
         ' 
-        btnSupprimerFormule.Location = New Point(538, 32)
+        btnSupprimerFormule.Location = New Point(468, 46)
         btnSupprimerFormule.Name = "btnSupprimerFormule"
-        btnSupprimerFormule.Size = New Size(140, 61)
+        btnSupprimerFormule.Size = New Size(120, 32)
         btnSupprimerFormule.TabIndex = 211
         btnSupprimerFormule.Text = "Supprimer"
         btnSupprimerFormule.UseVisualStyleBackColor = True
         ' 
         ' btnDupliquerFormule
         ' 
-        btnDupliquerFormule.Location = New Point(392, 32)
+        btnDupliquerFormule.Location = New Point(340, 46)
         btnDupliquerFormule.Name = "btnDupliquerFormule"
-        btnDupliquerFormule.Size = New Size(140, 61)
+        btnDupliquerFormule.Size = New Size(120, 32)
         btnDupliquerFormule.TabIndex = 210
         btnDupliquerFormule.Text = "Dupliquer"
         btnDupliquerFormule.UseVisualStyleBackColor = True
         ' 
         ' btnModifierFormule
         ' 
-        btnModifierFormule.Location = New Point(246, 32)
+        btnModifierFormule.Location = New Point(212, 46)
         btnModifierFormule.Name = "btnModifierFormule"
-        btnModifierFormule.Size = New Size(140, 61)
+        btnModifierFormule.Size = New Size(120, 32)
         btnModifierFormule.TabIndex = 209
         btnModifierFormule.Text = "Modifier"
         btnModifierFormule.UseVisualStyleBackColor = True
         ' 
         ' btnAjouterFormule
         ' 
-        btnAjouterFormule.Location = New Point(84, 32)
+        btnAjouterFormule.Location = New Point(84, 46)
         btnAjouterFormule.Name = "btnAjouterFormule"
-        btnAjouterFormule.Size = New Size(140, 61)
+        btnAjouterFormule.Size = New Size(120, 32)
         btnAjouterFormule.TabIndex = 208
         btnAjouterFormule.Text = "Ajouter"
         btnAjouterFormule.UseVisualStyleBackColor = True
@@ -1601,7 +1604,7 @@ Partial Class Formules
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(667, 135)
+        Label10.Location = New Point(667, 132)
         Label10.Name = "Label10"
         Label10.Size = New Size(61, 20)
         Label10.TabIndex = 216
@@ -1610,7 +1613,7 @@ Partial Class Formules
         ' Label41
         ' 
         Label41.AutoSize = True
-        Label41.Location = New Point(919, 267)
+        Label41.Location = New Point(919, 266)
         Label41.Name = "Label41"
         Label41.Size = New Size(130, 20)
         Label41.TabIndex = 277
@@ -1619,7 +1622,7 @@ Partial Class Formules
         ' Label61
         ' 
         Label61.AutoSize = True
-        Label61.Location = New Point(922, 300)
+        Label61.Location = New Point(919, 300)
         Label61.Name = "Label61"
         Label61.Size = New Size(131, 20)
         Label61.TabIndex = 278
@@ -1641,27 +1644,27 @@ Partial Class Formules
         ' 
         ' btnActualiserFormule
         ' 
-        btnActualiserFormule.Location = New Point(1122, 32)
+        btnActualiserFormule.Location = New Point(980, 46)
         btnActualiserFormule.Name = "btnActualiserFormule"
-        btnActualiserFormule.Size = New Size(140, 61)
+        btnActualiserFormule.Size = New Size(120, 32)
         btnActualiserFormule.TabIndex = 281
         btnActualiserFormule.Text = "Actualiser"
         btnActualiserFormule.UseVisualStyleBackColor = True
         ' 
         ' btnAbandonnerFormule
         ' 
-        btnAbandonnerFormule.Location = New Point(976, 32)
+        btnAbandonnerFormule.Location = New Point(852, 46)
         btnAbandonnerFormule.Name = "btnAbandonnerFormule"
-        btnAbandonnerFormule.Size = New Size(140, 61)
+        btnAbandonnerFormule.Size = New Size(120, 32)
         btnAbandonnerFormule.TabIndex = 280
         btnAbandonnerFormule.Text = "Abandonner"
         btnAbandonnerFormule.UseVisualStyleBackColor = True
         ' 
         ' btnValiderFormule
         ' 
-        btnValiderFormule.Location = New Point(830, 32)
+        btnValiderFormule.Location = New Point(724, 46)
         btnValiderFormule.Name = "btnValiderFormule"
-        btnValiderFormule.Size = New Size(140, 61)
+        btnValiderFormule.Size = New Size(120, 32)
         btnValiderFormule.TabIndex = 279
         btnValiderFormule.Text = "Valider"
         btnValiderFormule.UseVisualStyleBackColor = True
@@ -1684,7 +1687,7 @@ Partial Class Formules
         ' Label15
         ' 
         Label15.AutoSize = True
-        Label15.Location = New Point(566, 291)
+        Label15.Location = New Point(566, 287)
         Label15.Name = "Label15"
         Label15.Size = New Size(127, 20)
         Label15.TabIndex = 282
@@ -1692,9 +1695,9 @@ Partial Class Formules
         ' 
         ' btnEnregistrerFormule
         ' 
-        btnEnregistrerFormule.Location = New Point(1268, 32)
+        btnEnregistrerFormule.Location = New Point(1108, 46)
         btnEnregistrerFormule.Name = "btnEnregistrerFormule"
-        btnEnregistrerFormule.Size = New Size(140, 61)
+        btnEnregistrerFormule.Size = New Size(120, 32)
         btnEnregistrerFormule.TabIndex = 283
         btnEnregistrerFormule.Text = "Enregistrer"
         btnEnregistrerFormule.UseVisualStyleBackColor = True
@@ -1740,7 +1743,9 @@ Partial Class Formules
         Controls.Add(txtNomFormule)
         Controls.Add(txtFamilleBeton)
         Name = "Formules"
-        Text = "Formules"
+        Text = "BETONIA — Formules"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridViewFormules, ComponentModel.ISupportInitialize).EndInit()
         TabControl1.ResumeLayout(False)
         TabPage1.ResumeLayout(False)

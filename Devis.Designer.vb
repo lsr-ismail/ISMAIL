@@ -106,7 +106,7 @@ Partial Class Devis
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(47, 477)
+        Label8.Location = New Point(47, 476)
         Label8.Name = "Label8"
         Label8.Size = New Size(78, 20)
         Label8.TabIndex = 304
@@ -115,7 +115,7 @@ Partial Class Devis
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(49, 444)
+        Label9.Location = New Point(47, 444)
         Label9.Name = "Label9"
         Label9.Size = New Size(83, 20)
         Label9.TabIndex = 303
@@ -124,7 +124,7 @@ Partial Class Devis
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(52, 411)
+        Label10.Location = New Point(47, 410)
         Label10.Name = "Label10"
         Label10.Size = New Size(87, 20)
         Label10.TabIndex = 302
@@ -133,7 +133,7 @@ Partial Class Devis
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(50, 378)
+        Label11.Location = New Point(47, 378)
         Label11.Name = "Label11"
         Label11.Size = New Size(67, 20)
         Label11.TabIndex = 301
@@ -142,7 +142,7 @@ Partial Class Devis
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(52, 345)
+        Label12.Location = New Point(47, 344)
         Label12.Name = "Label12"
         Label12.Size = New Size(73, 20)
         Label12.TabIndex = 300
@@ -151,7 +151,7 @@ Partial Class Devis
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(50, 312)
+        Label4.Location = New Point(47, 312)
         Label4.Name = "Label4"
         Label4.Size = New Size(89, 20)
         Label4.TabIndex = 299
@@ -160,7 +160,7 @@ Partial Class Devis
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(50, 279)
+        Label5.Location = New Point(47, 278)
         Label5.Name = "Label5"
         Label5.Size = New Size(56, 20)
         Label5.TabIndex = 298
@@ -178,7 +178,7 @@ Partial Class Devis
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(50, 213)
+        Label3.Location = New Point(47, 212)
         Label3.Name = "Label3"
         Label3.Size = New Size(102, 20)
         Label3.TabIndex = 296
@@ -187,7 +187,7 @@ Partial Class Devis
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(50, 180)
+        Label2.Location = New Point(49, 182)
         Label2.Name = "Label2"
         Label2.Size = New Size(85, 20)
         Label2.TabIndex = 295
@@ -196,7 +196,7 @@ Partial Class Devis
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(50, 147)
+        Label1.Location = New Point(47, 146)
         Label1.Name = "Label1"
         Label1.Size = New Size(99, 20)
         Label1.TabIndex = 294
@@ -204,9 +204,9 @@ Partial Class Devis
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(793, 63)
+        Imprimer.Location = New Point(562, 78)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(178, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 293
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -305,36 +305,36 @@ Partial Class Devis
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(609, 63)
+        btnModifier.Location = New Point(434, 78)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(178, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 280
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(238, 63)
+        btnSupprimer.Location = New Point(178, 78)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(178, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 278
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(50, 63)
+        btnAjouter.Location = New Point(50, 78)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(178, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 277
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(427, 63)
+        RECHERCHE.Location = New Point(306, 78)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(178, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 279
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
@@ -353,6 +353,7 @@ Partial Class Devis
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(13, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(59, 28)
@@ -399,7 +400,9 @@ Partial Class Devis
         Controls.Add(btnAjouter)
         Controls.Add(RECHERCHE)
         Name = "Devis"
-        Text = "Devis"
+        Text = "BETONIA — Devis"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

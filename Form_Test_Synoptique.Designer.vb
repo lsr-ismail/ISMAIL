@@ -30,7 +30,8 @@ Partial Class vForm_Test_Synoptique
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(1040, 648)
         Name = "vForm_Test_Synoptique"
-        Text = " Form_Synoptique"
+        Text = "BETONIA — Form Synoptique"
+        Icon = My.Resources.LogoBetonia
         ResumeLayout(False)
     End Sub
 End Class

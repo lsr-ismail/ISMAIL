@@ -29,6 +29,7 @@ Partial Class Détails_des_livraisons
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(198, 28)
@@ -42,7 +43,9 @@ Partial Class Détails_des_livraisons
         ClientSize = New Size(1082, 723)
         Controls.Add(Label21)
         Name = "Détails_des_livraisons"
-        Text = "Détails des livraisons"
+        Text = "BETONIA — Détails des livraisons"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

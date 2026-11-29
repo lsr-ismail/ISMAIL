@@ -186,7 +186,7 @@ Partial Class Planification_Demands
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(607, 23)
+        Label11.Location = New Point(607, 22)
         Label11.Name = "Label11"
         Label11.Size = New Size(88, 20)
         Label11.TabIndex = 252
@@ -195,7 +195,7 @@ Partial Class Planification_Demands
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(242, 25)
+        Label2.Location = New Point(242, 24)
         Label2.Name = "Label2"
         Label2.Size = New Size(86, 20)
         Label2.TabIndex = 251
@@ -204,7 +204,7 @@ Partial Class Planification_Demands
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(20, 25)
+        Label1.Location = New Point(20, 26)
         Label1.Name = "Label1"
         Label1.Size = New Size(64, 20)
         Label1.TabIndex = 250
@@ -220,7 +220,7 @@ Partial Class Planification_Demands
         GroupBox2.Controls.Add(Label8)
         GroupBox2.Location = New Point(4, 68)
         GroupBox2.Name = "GroupBox2"
-        GroupBox2.Size = New Size(1041, 57)
+        GroupBox2.Size = New Size(1046, 57)
         GroupBox2.TabIndex = 234
         GroupBox2.TabStop = False
         GroupBox2.Text = "Chantier"
@@ -235,7 +235,7 @@ Partial Class Planification_Demands
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(607, 19)
+        Label5.Location = New Point(607, 20)
         Label5.Name = "Label5"
         Label5.Size = New Size(101, 20)
         Label5.TabIndex = 255
@@ -258,7 +258,7 @@ Partial Class Planification_Demands
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(225, 19)
+        Label6.Location = New Point(225, 20)
         Label6.Name = "Label6"
         Label6.Size = New Size(103, 20)
         Label6.TabIndex = 254
@@ -267,7 +267,7 @@ Partial Class Planification_Demands
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(14, 23)
+        Label8.Location = New Point(14, 20)
         Label8.Name = "Label8"
         Label8.Size = New Size(81, 20)
         Label8.TabIndex = 253
@@ -292,6 +292,7 @@ Partial Class Planification_Demands
         GroupBox3.Controls.Add(Label9)
         GroupBox3.Controls.Add(Label12)
         GroupBox3.Controls.Add(Label13)
+        GroupBox3.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         GroupBox3.Location = New Point(4, 125)
         GroupBox3.Name = "GroupBox3"
         GroupBox3.Size = New Size(1041, 164)
@@ -316,6 +317,7 @@ Partial Class Planification_Demands
         ' DataGridViewCompositionPlanning
         ' 
         DataGridViewCompositionPlanning.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        DataGridViewCompositionPlanning.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right Or AnchorStyles.Bottom
         DataGridViewCompositionPlanning.Location = New Point(637, 19)
         DataGridViewCompositionPlanning.Name = "DataGridViewCompositionPlanning"
         DataGridViewCompositionPlanning.RowHeadersWidth = 51
@@ -325,7 +327,7 @@ Partial Class Planification_Demands
         ' Label21
         ' 
         Label21.AutoSize = True
-        Label21.Location = New Point(14, 54)
+        Label21.Location = New Point(12, 54)
         Label21.Name = "Label21"
         Label21.Size = New Size(42, 20)
         Label21.TabIndex = 266
@@ -334,7 +336,7 @@ Partial Class Planification_Demands
         ' Label20
         ' 
         Label20.AutoSize = True
-        Label20.Location = New Point(14, 87)
+        Label20.Location = New Point(12, 88)
         Label20.Name = "Label20"
         Label20.Size = New Size(86, 20)
         Label20.TabIndex = 265
@@ -352,7 +354,7 @@ Partial Class Planification_Demands
         ' Label18
         ' 
         Label18.AutoSize = True
-        Label18.Location = New Point(252, 120)
+        Label18.Location = New Point(243, 120)
         Label18.Name = "Label18"
         Label18.Size = New Size(135, 20)
         Label18.TabIndex = 263
@@ -361,7 +363,7 @@ Partial Class Planification_Demands
         ' Label17
         ' 
         Label17.AutoSize = True
-        Label17.Location = New Point(243, 87)
+        Label17.Location = New Point(243, 88)
         Label17.Name = "Label17"
         Label17.Size = New Size(125, 20)
         Label17.TabIndex = 262
@@ -412,7 +414,7 @@ Partial Class Planification_Demands
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(20, 120)
+        Label9.Location = New Point(12, 120)
         Label9.Name = "Label9"
         Label9.Size = New Size(61, 20)
         Label9.TabIndex = 255
@@ -451,7 +453,7 @@ Partial Class Planification_Demands
         GroupBox5.Controls.Add(Label28)
         GroupBox5.Location = New Point(4, 394)
         GroupBox5.Name = "GroupBox5"
-        GroupBox5.Size = New Size(1041, 64)
+        GroupBox5.Size = New Size(1046, 64)
         GroupBox5.TabIndex = 253
         GroupBox5.TabStop = False
         GroupBox5.Text = "Famille camion"
@@ -514,7 +516,7 @@ Partial Class Planification_Demands
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(640, 29)
+        Label7.Location = New Point(640, 30)
         Label7.Name = "Label7"
         Label7.Size = New Size(34, 20)
         Label7.TabIndex = 285
@@ -539,7 +541,7 @@ Partial Class Planification_Demands
         ' Label28
         ' 
         Label28.AutoSize = True
-        Label28.Location = New Point(6, 28)
+        Label28.Location = New Point(6, 26)
         Label28.Name = "Label28"
         Label28.Size = New Size(97, 20)
         Label28.TabIndex = 251
@@ -557,7 +559,7 @@ Partial Class Planification_Demands
         ' Label24
         ' 
         Label24.AutoSize = True
-        Label24.Location = New Point(20, 65)
+        Label24.Location = New Point(20, 66)
         Label24.Name = "Label24"
         Label24.Size = New Size(99, 20)
         Label24.TabIndex = 255
@@ -580,7 +582,7 @@ Partial Class Planification_Demands
         ' Label16
         ' 
         Label16.AutoSize = True
-        Label16.Location = New Point(281, 22)
+        Label16.Location = New Point(281, 20)
         Label16.Name = "Label16"
         Label16.Size = New Size(152, 20)
         Label16.TabIndex = 264
@@ -598,7 +600,7 @@ Partial Class Planification_Demands
         ' Label14
         ' 
         Label14.AutoSize = True
-        Label14.Location = New Point(120, 23)
+        Label14.Location = New Point(120, 24)
         Label14.Name = "Label14"
         Label14.Size = New Size(34, 20)
         Label14.TabIndex = 266
@@ -693,9 +695,9 @@ Partial Class Planification_Demands
         ' 
         ' Button2
         ' 
-        Button2.Location = New Point(370, 61)
+        Button2.Location = New Point(366, 62)
         Button2.Name = "Button2"
-        Button2.Size = New Size(25, 34)
+        Button2.Size = New Size(32, 32)
         Button2.TabIndex = 274
         Button2.Text = "-"
         Button2.UseVisualStyleBackColor = True
@@ -723,6 +725,7 @@ Partial Class Planification_Demands
         ' btnMoinsMinuteFabrication
         ' 
         btnMoinsMinuteFabrication.Font = New Font("Segoe UI", 7.20000029F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnMoinsMinuteFabrication.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         btnMoinsMinuteFabrication.Location = New Point(980, 81)
         btnMoinsMinuteFabrication.Name = "btnMoinsMinuteFabrication"
         btnMoinsMinuteFabrication.Size = New Size(26, 20)
@@ -734,6 +737,7 @@ Partial Class Planification_Demands
         ' btnPlusMinuteFabrication
         ' 
         btnPlusMinuteFabrication.Font = New Font("Segoe UI", 7.20000029F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnPlusMinuteFabrication.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         btnPlusMinuteFabrication.Location = New Point(980, 58)
         btnPlusMinuteFabrication.Name = "btnPlusMinuteFabrication"
         btnPlusMinuteFabrication.Size = New Size(26, 20)
@@ -796,7 +800,7 @@ Partial Class Planification_Demands
         ' Label23
         ' 
         Label23.AutoSize = True
-        Label23.Location = New Point(709, 65)
+        Label23.Location = New Point(709, 68)
         Label23.Name = "Label23"
         Label23.Size = New Size(126, 20)
         Label23.TabIndex = 262
@@ -812,7 +816,7 @@ Partial Class Planification_Demands
         ' Label22
         ' 
         Label22.AutoSize = True
-        Label22.Location = New Point(406, 65)
+        Label22.Location = New Point(406, 68)
         Label22.Name = "Label22"
         Label22.Size = New Size(111, 20)
         Label22.TabIndex = 263
@@ -853,6 +857,7 @@ Partial Class Planification_Demands
         GroupBox7.Controls.Add(cmbUnitePS1)
         GroupBox7.Controls.Add(txtQtePS1)
         GroupBox7.Controls.Add(Label30)
+        GroupBox7.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Bottom
         GroupBox7.Location = New Point(4, 458)
         GroupBox7.Name = "GroupBox7"
         GroupBox7.Size = New Size(649, 254)
@@ -961,9 +966,10 @@ Partial Class Planification_Demands
         ' Abandonner
         ' 
         Abandonner.Font = New Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Abandonner.Location = New Point(752, 572)
+        Abandonner.Anchor = AnchorStyles.Bottom Or AnchorStyles.Right
+        Abandonner.Location = New Point(758, 664)
         Abandonner.Name = "Abandonner"
-        Abandonner.Size = New Size(180, 100)
+        Abandonner.Size = New Size(180, 43)
         Abandonner.TabIndex = 302
         Abandonner.Text = "Abandonner"
         Abandonner.UseVisualStyleBackColor = True
@@ -971,9 +977,10 @@ Partial Class Planification_Demands
         ' Valider
         ' 
         Valider.Font = New Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Valider.Location = New Point(752, 464)
+        Valider.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+        Valider.Location = New Point(946, 664)
         Valider.Name = "Valider"
-        Valider.Size = New Size(180, 100)
+        Valider.Size = New Size(120, 43)
         Valider.TabIndex = 301
         Valider.Text = "Valider"
         Valider.UseVisualStyleBackColor = True
@@ -1137,6 +1144,7 @@ Partial Class Planification_Demands
         ' 
         Label35.AutoSize = True
         Label35.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label35.Visible = False
         Label35.Location = New Point(113, -6)
         Label35.Name = "Label35"
         Label35.Size = New Size(209, 28)
@@ -1232,7 +1240,9 @@ Partial Class Planification_Demands
         Controls.Add(Abandonner)
         Name = "Planification_Demands"
         StartPosition = FormStartPosition.CenterScreen
-        Text = "Planification Demandes"
+        Text = "BETONIA — Planification Demandes"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         GroupBox1.ResumeLayout(False)
         GroupBox1.PerformLayout()
         GroupBox2.ResumeLayout(False)

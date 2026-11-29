@@ -30,7 +30,9 @@ Partial Class Assistance___registre
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(1082, 723)
         Name = "Assistance___registre"
-        Text = "Assistance - registre"
+        Text = "BETONIA — Assistance - registre"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
     End Sub
 End Class

@@ -66,36 +66,36 @@ Partial Class Clients
         ' 
         ' SUPRIME
         ' 
-        SUPRIME.Location = New Point(714, 38)
+        SUPRIME.Location = New Point(548, 52)
         SUPRIME.Name = "SUPRIME"
-        SUPRIME.Size = New Size(160, 61)
+        SUPRIME.Size = New Size(120, 32)
         SUPRIME.TabIndex = 1
         SUPRIME.Text = "SUPRIME"
         SUPRIME.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(540, 38)
+        RECHERCHE.Location = New Point(420, 52)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(160, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 2
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' AJOUTE
         ' 
-        AJOUTE.Location = New Point(36, 38)
+        AJOUTE.Location = New Point(36, 52)
         AJOUTE.Name = "AJOUTE"
-        AJOUTE.Size = New Size(160, 61)
+        AJOUTE.Size = New Size(120, 32)
         AJOUTE.TabIndex = 0
         AJOUTE.Text = "AJOUTER"
         AJOUTE.UseVisualStyleBackColor = True
         ' 
         ' EDITE
         ' 
-        EDITE.Location = New Point(204, 38)
+        EDITE.Location = New Point(164, 52)
         EDITE.Name = "EDITE"
-        EDITE.Size = New Size(160, 61)
+        EDITE.Size = New Size(120, 32)
         EDITE.TabIndex = 3
         EDITE.Text = "EDITE"
         EDITE.UseVisualStyleBackColor = True
@@ -238,9 +238,9 @@ Partial Class Clients
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(884, 38)
+        Imprimer.Location = New Point(676, 52)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(160, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 26
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -248,7 +248,7 @@ Partial Class Clients
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(50, 171)
+        Label1.Location = New Point(47, 170)
         Label1.Name = "Label1"
         Label1.Size = New Size(44, 20)
         Label1.TabIndex = 27
@@ -257,7 +257,7 @@ Partial Class Clients
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(50, 204)
+        Label2.Location = New Point(47, 204)
         Label2.Name = "Label2"
         Label2.Size = New Size(42, 20)
         Label2.TabIndex = 28
@@ -266,7 +266,7 @@ Partial Class Clients
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(50, 237)
+        Label3.Location = New Point(47, 236)
         Label3.Name = "Label3"
         Label3.Size = New Size(61, 20)
         Label3.TabIndex = 29
@@ -275,7 +275,7 @@ Partial Class Clients
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(50, 336)
+        Label4.Location = New Point(47, 336)
         Label4.Name = "Label4"
         Label4.Size = New Size(30, 20)
         Label4.TabIndex = 32
@@ -284,7 +284,7 @@ Partial Class Clients
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(50, 303)
+        Label5.Location = New Point(47, 302)
         Label5.Name = "Label5"
         Label5.Size = New Size(37, 20)
         Label5.TabIndex = 31
@@ -302,7 +302,7 @@ Partial Class Clients
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(47, 538)
+        Label7.Location = New Point(47, 534)
         Label7.Name = "Label7"
         Label7.Size = New Size(66, 20)
         Label7.TabIndex = 38
@@ -311,7 +311,7 @@ Partial Class Clients
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(47, 501)
+        Label8.Location = New Point(47, 500)
         Label8.Name = "Label8"
         Label8.Size = New Size(51, 20)
         Label8.TabIndex = 37
@@ -320,7 +320,7 @@ Partial Class Clients
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(49, 468)
+        Label9.Location = New Point(47, 468)
         Label9.Name = "Label9"
         Label9.Size = New Size(43, 20)
         Label9.TabIndex = 36
@@ -329,7 +329,7 @@ Partial Class Clients
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(52, 435)
+        Label10.Location = New Point(47, 434)
         Label10.Name = "Label10"
         Label10.Size = New Size(46, 20)
         Label10.TabIndex = 35
@@ -338,7 +338,7 @@ Partial Class Clients
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(50, 402)
+        Label11.Location = New Point(47, 402)
         Label11.Name = "Label11"
         Label11.Size = New Size(30, 20)
         Label11.TabIndex = 34
@@ -347,7 +347,7 @@ Partial Class Clients
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(52, 369)
+        Label12.Location = New Point(47, 368)
         Label12.Name = "Label12"
         Label12.Size = New Size(78, 20)
         Label12.TabIndex = 33
@@ -356,7 +356,7 @@ Partial Class Clients
         ' Label18
         ' 
         Label18.AutoSize = True
-        Label18.Location = New Point(47, 570)
+        Label18.Location = New Point(47, 566)
         Label18.Name = "Label18"
         Label18.Size = New Size(83, 20)
         Label18.TabIndex = 39
@@ -366,6 +366,7 @@ Partial Class Clients
         ' 
         Label13.AutoSize = True
         Label13.Font = New Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label13.Visible = False
         Label13.Location = New Point(58, -1)
         Label13.Name = "Label13"
         Label13.Size = New Size(73, 31)
@@ -374,9 +375,9 @@ Partial Class Clients
         ' 
         ' BTN_CHANTIER
         ' 
-        BTN_CHANTIER.Location = New Point(370, 38)
+        BTN_CHANTIER.Location = New Point(292, 52)
         BTN_CHANTIER.Name = "BTN_CHANTIER"
-        BTN_CHANTIER.Size = New Size(160, 61)
+        BTN_CHANTIER.Size = New Size(120, 32)
         BTN_CHANTIER.TabIndex = 252
         BTN_CHANTIER.Text = "CHANTIERS"
         BTN_CHANTIER.UseVisualStyleBackColor = True
@@ -384,7 +385,7 @@ Partial Class Clients
         ' code
         ' 
         code.AutoSize = True
-        code.Location = New Point(50, 138)
+        code.Location = New Point(47, 138)
         code.Name = "code"
         code.Size = New Size(24, 20)
         code.TabIndex = 254
@@ -443,7 +444,9 @@ Partial Class Clients
         Controls.Add(SUPRIME)
         Controls.Add(AJOUTE)
         Name = "Clients"
-        Text = "Clients"
+        Text = "BETONIA — Clients"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

@@ -73,6 +73,7 @@ Partial Class Produits
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(85, 28)
@@ -107,18 +108,18 @@ Partial Class Produits
         ' 
         ' btnActualiserTable
         ' 
-        btnActualiserTable.Location = New Point(770, 50)
+        btnActualiserTable.Location = New Point(680, 64)
         btnActualiserTable.Name = "btnActualiserTable"
-        btnActualiserTable.Size = New Size(140, 61)
+        btnActualiserTable.Size = New Size(120, 32)
         btnActualiserTable.TabIndex = 276
         btnActualiserTable.Text = "Actualiser"
         btnActualiserTable.UseVisualStyleBackColor = True
         ' 
         ' btnNouveauTable
         ' 
-        btnNouveauTable.Location = New Point(624, 50)
+        btnNouveauTable.Location = New Point(552, 64)
         btnNouveauTable.Name = "btnNouveauTable"
-        btnNouveauTable.Size = New Size(140, 61)
+        btnNouveauTable.Size = New Size(120, 32)
         btnNouveauTable.TabIndex = 275
         btnNouveauTable.Text = "Nouveau"
         btnNouveauTable.UseVisualStyleBackColor = True
@@ -126,7 +127,7 @@ Partial Class Produits
         ' lblCodeExport
         ' 
         lblCodeExport.AutoSize = True
-        lblCodeExport.Location = New Point(63, 385)
+        lblCodeExport.Location = New Point(58, 384)
         lblCodeExport.Name = "lblCodeExport"
         lblCodeExport.Size = New Size(105, 20)
         lblCodeExport.TabIndex = 273
@@ -135,7 +136,7 @@ Partial Class Produits
         ' lblServiceAssocie3
         ' 
         lblServiceAssocie3.AutoSize = True
-        lblServiceAssocie3.Location = New Point(61, 352)
+        lblServiceAssocie3.Location = New Point(58, 352)
         lblServiceAssocie3.Name = "lblServiceAssocie3"
         lblServiceAssocie3.Size = New Size(35, 20)
         lblServiceAssocie3.TabIndex = 272
@@ -144,7 +145,7 @@ Partial Class Produits
         ' lblServiceAssocie2
         ' 
         lblServiceAssocie2.AutoSize = True
-        lblServiceAssocie2.Location = New Point(61, 319)
+        lblServiceAssocie2.Location = New Point(58, 318)
         lblServiceAssocie2.Name = "lblServiceAssocie2"
         lblServiceAssocie2.Size = New Size(121, 20)
         lblServiceAssocie2.TabIndex = 271
@@ -153,7 +154,7 @@ Partial Class Produits
         ' lblServiceAssocie1
         ' 
         lblServiceAssocie1.AutoSize = True
-        lblServiceAssocie1.Location = New Point(58, 286)
+        lblServiceAssocie1.Location = New Point(58, 285)
         lblServiceAssocie1.Name = "lblServiceAssocie1"
         lblServiceAssocie1.Size = New Size(92, 20)
         lblServiceAssocie1.TabIndex = 270
@@ -162,7 +163,7 @@ Partial Class Produits
         ' lblNomElement
         ' 
         lblNomElement.AutoSize = True
-        lblNomElement.Location = New Point(61, 253)
+        lblNomElement.Location = New Point(58, 252)
         lblNomElement.Name = "lblNomElement"
         lblNomElement.Size = New Size(94, 20)
         lblNomElement.TabIndex = 269
@@ -171,7 +172,7 @@ Partial Class Produits
         ' lblCodeElement
         ' 
         lblCodeElement.AutoSize = True
-        lblCodeElement.Location = New Point(61, 220)
+        lblCodeElement.Location = New Point(58, 218)
         lblCodeElement.Name = "lblCodeElement"
         lblCodeElement.Size = New Size(82, 20)
         lblCodeElement.TabIndex = 268
@@ -179,9 +180,9 @@ Partial Class Produits
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(478, 50)
+        Imprimer.Location = New Point(424, 64)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(140, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 266
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -238,27 +239,27 @@ Partial Class Produits
         ' 
         ' btnEditeTable
         ' 
-        btnEditeTable.Location = New Point(332, 50)
+        btnEditeTable.Location = New Point(296, 64)
         btnEditeTable.Name = "btnEditeTable"
-        btnEditeTable.Size = New Size(140, 61)
+        btnEditeTable.Size = New Size(120, 32)
         btnEditeTable.TabIndex = 258
         btnEditeTable.Text = "EDITE"
         btnEditeTable.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimeTable
         ' 
-        btnSupprimeTable.Location = New Point(186, 50)
+        btnSupprimeTable.Location = New Point(168, 64)
         btnSupprimeTable.Name = "btnSupprimeTable"
-        btnSupprimeTable.Size = New Size(140, 61)
+        btnSupprimeTable.Size = New Size(120, 32)
         btnSupprimeTable.TabIndex = 256
         btnSupprimeTable.Text = "SUPRIME"
         btnSupprimeTable.UseVisualStyleBackColor = True
         ' 
         ' btnAjouteTable
         ' 
-        btnAjouteTable.Location = New Point(40, 50)
+        btnAjouteTable.Location = New Point(40, 64)
         btnAjouteTable.Name = "btnAjouteTable"
-        btnAjouteTable.Size = New Size(140, 61)
+        btnAjouteTable.Size = New Size(120, 32)
         btnAjouteTable.TabIndex = 255
         btnAjouteTable.Text = "AJOUTER"
         btnAjouteTable.UseVisualStyleBackColor = True
@@ -275,7 +276,7 @@ Partial Class Produits
         ' v
         ' 
         v.AutoSize = True
-        v.Location = New Point(63, 578)
+        v.Location = New Point(58, 579)
         v.Name = "v"
         v.Size = New Size(56, 20)
         v.TabIndex = 295
@@ -284,7 +285,7 @@ Partial Class Produits
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(61, 546)
+        Label4.Location = New Point(58, 546)
         Label4.Name = "Label4"
         Label4.Size = New Size(133, 20)
         Label4.TabIndex = 292
@@ -302,7 +303,7 @@ Partial Class Produits
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(61, 447)
+        Label7.Location = New Point(58, 446)
         Label7.Name = "Label7"
         Label7.Size = New Size(99, 20)
         Label7.TabIndex = 289
@@ -326,7 +327,7 @@ Partial Class Produits
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(61, 514)
+        Label5.Location = New Point(58, 513)
         Label5.Name = "Label5"
         Label5.Size = New Size(56, 20)
         Label5.TabIndex = 296
@@ -343,7 +344,7 @@ Partial Class Produits
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(58, 159)
+        Label3.Location = New Point(58, 156)
         Label3.Name = "Label3"
         Label3.Size = New Size(74, 20)
         Label3.TabIndex = 300
@@ -414,7 +415,7 @@ Partial Class Produits
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(66, 184)
+        Label9.Location = New Point(66, 188)
         Label9.Name = "Label9"
         Label9.Size = New Size(96, 20)
         Label9.TabIndex = 310
@@ -423,7 +424,7 @@ Partial Class Produits
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(64, 618)
+        Label10.Location = New Point(58, 616)
         Label10.Name = "Label10"
         Label10.Size = New Size(99, 20)
         Label10.TabIndex = 312
@@ -476,7 +477,9 @@ Partial Class Produits
         Controls.Add(btnAjouteTable)
         Controls.Add(Label21)
         Name = "Produits"
-        Text = "Produits"
+        Text = "BETONIA — Produits"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridViewTables, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

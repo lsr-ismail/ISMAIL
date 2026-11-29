@@ -40,6 +40,11 @@ internal static class Program
             f.StartPosition = FormStartPosition.Manual; f.Location = new Point(10, 10); f.ShowInTaskbar = false;
             f.Show();
             for (int i = 0; i < 8; i++) { Application.DoEvents(); Thread.Sleep(60); }
+            if (Environment.GetEnvironmentVariable("AUDIT_ADAPTATION") == "1")
+            {
+                var ad = asm.GetType("central.AdaptationEcran");
+                for (int k = 0; k < 3; k++) { ad.GetMethod("Surveiller").Invoke(null, new object[] { f }); Application.DoEvents(); Thread.Sleep(120); }
+            }
 
             var lignes = new List<string>();
             lignes.Add("Form;Chemin;Type;Nom;Texte;X;Y;L;H;ParentL;ParentH;Dock;Ancrage;AutoSize;Police;Alertes");

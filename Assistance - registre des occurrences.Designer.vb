@@ -39,7 +39,8 @@ Partial Class Assistance___registre_des_occurrences
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0)
-        Label21.Location = New Point(12, 9)
+        Label21.Visible = False
+        Label21.Location = New Point(12, 12)
         Label21.Name = "Label21"
         Label21.Size = New Size(353, 28)
         Label21.TabIndex = 149
@@ -47,9 +48,9 @@ Partial Class Assistance___registre_des_occurrences
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(677, 9)
+        RECHERCHE.Location = New Point(677, 16)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(123, 45)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 150
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
@@ -64,7 +65,7 @@ Partial Class Assistance___registre_des_occurrences
         ' DataGridView1
         ' 
         DataGridView1.AllowUserToAddRows = False
-        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Bottom
         DataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridView1.Location = New Point(95, 104)
@@ -78,18 +79,18 @@ Partial Class Assistance___registre_des_occurrences
         ' 
         ' btnFinMoins
         ' 
-        btnFinMoins.Location = New Point(415, 57)
+        btnFinMoins.Location = New Point(412, 58)
         btnFinMoins.Name = "btnFinMoins"
-        btnFinMoins.Size = New Size(25, 34)
+        btnFinMoins.Size = New Size(32, 32)
         btnFinMoins.TabIndex = 336
         btnFinMoins.Text = "-"
         btnFinMoins.UseVisualStyleBackColor = True
         ' 
         ' btnfinPlus
         ' 
-        btnfinPlus.Location = New Point(164, 55)
+        btnfinPlus.Location = New Point(160, 56)
         btnfinPlus.Name = "btnfinPlus"
-        btnfinPlus.Size = New Size(25, 34)
+        btnfinPlus.Size = New Size(32, 32)
         btnfinPlus.TabIndex = 335
         btnfinPlus.Text = "+"
         btnfinPlus.UseVisualStyleBackColor = True
@@ -103,18 +104,18 @@ Partial Class Assistance___registre_des_occurrences
         ' 
         ' btnDebutMoins
         ' 
-        btnDebutMoins.Location = New Point(702, 59)
+        btnDebutMoins.Location = New Point(698, 60)
         btnDebutMoins.Name = "btnDebutMoins"
-        btnDebutMoins.Size = New Size(25, 34)
+        btnDebutMoins.Size = New Size(32, 32)
         btnDebutMoins.TabIndex = 339
         btnDebutMoins.Text = "-"
         btnDebutMoins.UseVisualStyleBackColor = True
         ' 
         ' btnDebutPlus
         ' 
-        btnDebutPlus.Location = New Point(451, 57)
+        btnDebutPlus.Location = New Point(448, 58)
         btnDebutPlus.Name = "btnDebutPlus"
-        btnDebutPlus.Size = New Size(25, 34)
+        btnDebutPlus.Size = New Size(32, 32)
         btnDebutPlus.TabIndex = 338
         btnDebutPlus.Text = "+"
         btnDebutPlus.UseVisualStyleBackColor = True
@@ -142,7 +143,9 @@ Partial Class Assistance___registre_des_occurrences
         Controls.Add(RECHERCHE)
         Controls.Add(Label21)
         Name = "Assistance___registre_des_occurrences"
-        Text = "Assistance - registre des occurrences"
+        Text = "BETONIA — Assistance - registre des occurrences"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

@@ -65,18 +65,18 @@ Partial Class TVA
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(765, 38)
+        btnActualiser.Location = New Point(541, 52)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(169, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 207
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(581, 38)
+        btnNouveau.Location = New Point(413, 52)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(178, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 206
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -93,7 +93,7 @@ Partial Class TVA
         ' dtpDateTarif2
         ' 
         dtpDateTarif2.AutoSize = True
-        dtpDateTarif2.Location = New Point(50, 401)
+        dtpDateTarif2.Location = New Point(47, 404)
         dtpDateTarif2.Name = "dtpDateTarif2"
         dtpDateTarif2.Size = New Size(85, 20)
         dtpDateTarif2.TabIndex = 202
@@ -102,7 +102,7 @@ Partial Class TVA
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(50, 335)
+        Label4.Location = New Point(47, 334)
         Label4.Name = "Label4"
         Label4.Size = New Size(107, 20)
         Label4.TabIndex = 200
@@ -111,7 +111,7 @@ Partial Class TVA
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(50, 302)
+        Label5.Location = New Point(47, 302)
         Label5.Name = "Label5"
         Label5.Size = New Size(107, 20)
         Label5.TabIndex = 199
@@ -120,7 +120,7 @@ Partial Class TVA
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(47, 269)
+        Label6.Location = New Point(47, 268)
         Label6.Name = "Label6"
         Label6.Size = New Size(72, 20)
         Label6.TabIndex = 198
@@ -129,7 +129,7 @@ Partial Class TVA
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(50, 236)
+        Label3.Location = New Point(47, 236)
         Label3.Name = "Label3"
         Label3.Size = New Size(60, 20)
         Label3.TabIndex = 197
@@ -138,7 +138,7 @@ Partial Class TVA
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(50, 203)
+        Label2.Location = New Point(50, 204)
         Label2.Name = "Label2"
         Label2.Size = New Size(74, 20)
         Label2.TabIndex = 196
@@ -147,7 +147,7 @@ Partial Class TVA
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(50, 170)
+        Label1.Location = New Point(47, 170)
         Label1.Name = "Label1"
         Label1.Size = New Size(54, 20)
         Label1.TabIndex = 195
@@ -222,27 +222,27 @@ Partial Class TVA
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(213, 38)
+        btnModifier.Location = New Point(157, 52)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(178, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 181
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(397, 38)
+        btnSupprimer.Location = New Point(285, 52)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(178, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 179
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(29, 38)
+        btnAjouter.Location = New Point(29, 52)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(178, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 178
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -260,7 +260,7 @@ Partial Class TVA
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(52, 372)
+        Label12.Location = New Point(47, 368)
         Label12.Name = "Label12"
         Label12.Size = New Size(85, 20)
         Label12.TabIndex = 212
@@ -331,7 +331,9 @@ Partial Class TVA
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "TVA"
-        Text = "TVA"
+        Text = "BETONIA — TVA"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

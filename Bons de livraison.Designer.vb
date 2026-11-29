@@ -62,6 +62,7 @@ Partial Class Bons_de_livraison
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(165, 28)
@@ -70,27 +71,27 @@ Partial Class Bons_de_livraison
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(855, 45)
+        btnActualiser.Location = New Point(710, 58)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(138, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 336
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnJourMoins
         ' 
-        btnJourMoins.Location = New Point(567, 5)
+        btnJourMoins.Location = New Point(564, 6)
         btnJourMoins.Name = "btnJourMoins"
-        btnJourMoins.Size = New Size(25, 34)
+        btnJourMoins.Size = New Size(32, 32)
         btnJourMoins.TabIndex = 333
         btnJourMoins.Text = "-"
         btnJourMoins.UseVisualStyleBackColor = True
         ' 
         ' btnJourPlus
         ' 
-        btnJourPlus.Location = New Point(316, 3)
+        btnJourPlus.Location = New Point(312, 4)
         btnJourPlus.Name = "btnJourPlus"
-        btnJourPlus.Size = New Size(25, 34)
+        btnJourPlus.Size = New Size(32, 32)
         btnJourPlus.TabIndex = 332
         btnJourPlus.Text = "+"
         btnJourPlus.UseVisualStyleBackColor = True
@@ -121,27 +122,27 @@ Partial Class Bons_de_livraison
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(212, 43)
+        btnModifier.Location = New Point(178, 58)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(138, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 326
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(377, 43)
+        btnSupprimer.Location = New Point(306, 58)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(138, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 325
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(50, 43)
+        btnAjouter.Location = New Point(50, 58)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(138, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 324
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -149,7 +150,7 @@ Partial Class Bons_de_livraison
         ' Label19
         ' 
         Label19.AutoSize = True
-        Label19.Location = New Point(24, 317)
+        Label19.Location = New Point(19, 314)
         Label19.Name = "Label19"
         Label19.Size = New Size(76, 20)
         Label19.TabIndex = 367
@@ -174,7 +175,7 @@ Partial Class Bons_de_livraison
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(22, 413)
+        Label11.Location = New Point(19, 412)
         Label11.Name = "Label11"
         Label11.Size = New Size(91, 20)
         Label11.TabIndex = 357
@@ -183,7 +184,7 @@ Partial Class Bons_de_livraison
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(24, 370)
+        Label12.Location = New Point(19, 370)
         Label12.Name = "Label12"
         Label12.Size = New Size(86, 40)
         Label12.TabIndex = 356
@@ -192,7 +193,7 @@ Partial Class Bons_de_livraison
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(22, 347)
+        Label4.Location = New Point(19, 346)
         Label4.Name = "Label4"
         Label4.Size = New Size(89, 20)
         Label4.TabIndex = 355
@@ -201,7 +202,7 @@ Partial Class Bons_de_livraison
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(22, 284)
+        Label5.Location = New Point(19, 284)
         Label5.Name = "Label5"
         Label5.Size = New Size(76, 20)
         Label5.TabIndex = 354
@@ -210,7 +211,7 @@ Partial Class Bons_de_livraison
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(19, 251)
+        Label6.Location = New Point(19, 250)
         Label6.Name = "Label6"
         Label6.Size = New Size(91, 20)
         Label6.TabIndex = 353
@@ -219,7 +220,7 @@ Partial Class Bons_de_livraison
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(22, 218)
+        Label3.Location = New Point(19, 218)
         Label3.Name = "Label3"
         Label3.Size = New Size(64, 20)
         Label3.TabIndex = 352
@@ -228,7 +229,7 @@ Partial Class Bons_de_livraison
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(22, 185)
+        Label2.Location = New Point(19, 184)
         Label2.Name = "Label2"
         Label2.Size = New Size(96, 20)
         Label2.TabIndex = 351
@@ -237,7 +238,7 @@ Partial Class Bons_de_livraison
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(22, 152)
+        Label1.Location = New Point(19, 152)
         Label1.Name = "Label1"
         Label1.Size = New Size(83, 20)
         Label1.TabIndex = 350
@@ -301,18 +302,18 @@ Partial Class Bons_de_livraison
         ' 
         ' btnImprimer
         ' 
-        btnImprimer.Location = New Point(538, 45)
+        btnImprimer.Location = New Point(434, 58)
         btnImprimer.Name = "btnImprimer"
-        btnImprimer.Size = New Size(138, 61)
+        btnImprimer.Size = New Size(120, 32)
         btnImprimer.TabIndex = 369
         btnImprimer.Text = "Imprimer"
         btnImprimer.UseVisualStyleBackColor = True
         ' 
         ' btnChoisirPlanning
         ' 
-        btnChoisirPlanning.Location = New Point(695, 45)
+        btnChoisirPlanning.Location = New Point(562, 58)
         btnChoisirPlanning.Name = "btnChoisirPlanning"
-        btnChoisirPlanning.Size = New Size(138, 61)
+        btnChoisirPlanning.Size = New Size(140, 32)
         btnChoisirPlanning.TabIndex = 368
         btnChoisirPlanning.Text = "Choisir Planning"
         btnChoisirPlanning.UseVisualStyleBackColor = True
@@ -383,7 +384,9 @@ Partial Class Bons_de_livraison
         Controls.Add(btnAjouter)
         Controls.Add(Label21)
         Name = "Bons_de_livraison"
-        Text = "Bons de livraison"
+        Text = "BETONIA — Bons de livraison"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

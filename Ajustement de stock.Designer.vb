@@ -29,6 +29,7 @@ Partial Class Ajustement_de_stock
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(37, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(195, 28)
@@ -42,7 +43,9 @@ Partial Class Ajustement_de_stock
         ClientSize = New Size(1082, 723)
         Controls.Add(Label21)
         Name = "Ajustement_de_stock"
-        Text = "Ajustement de stock"
+        Text = "BETONIA — Ajustement de stock"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

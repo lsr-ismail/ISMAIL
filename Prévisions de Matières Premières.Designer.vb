@@ -64,6 +64,7 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(305, 28)
@@ -92,9 +93,9 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         ' btnEnregPesees
         ' 
-        btnEnregPesees.Location = New Point(412, 81)
+        btnEnregPesees.Location = New Point(412, 80)
         btnEnregPesees.Name = "btnEnregPesees"
-        btnEnregPesees.Size = New Size(94, 29)
+        btnEnregPesees.Size = New Size(120, 32)
         btnEnregPesees.TabIndex = 719
         btnEnregPesees.Text = "NON"
         btnEnregPesees.UseVisualStyleBackColor = True
@@ -130,9 +131,9 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         ' btnHygroMoyenne
         ' 
-        btnHygroMoyenne.Location = New Point(482, 454)
+        btnHygroMoyenne.Location = New Point(482, 452)
         btnHygroMoyenne.Name = "btnHygroMoyenne"
-        btnHygroMoyenne.Size = New Size(94, 29)
+        btnHygroMoyenne.Size = New Size(120, 32)
         btnHygroMoyenne.TabIndex = 733
         btnHygroMoyenne.Text = "NON"
         btnHygroMoyenne.UseVisualStyleBackColor = True
@@ -219,7 +220,7 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         Label351.AutoSize = True
         Label351.Font = New Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label351.Location = New Point(45, 543)
+        Label351.Location = New Point(45, 546)
         Label351.Name = "Label351"
         Label351.Size = New Size(278, 23)
         Label351.TabIndex = 794
@@ -278,6 +279,7 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         ' btnDeuxiemeCourbe
         ' 
+        btnDeuxiemeCourbe.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         btnDeuxiemeCourbe.Location = New Point(966, 116)
         btnDeuxiemeCourbe.Name = "btnDeuxiemeCourbe"
         btnDeuxiemeCourbe.Size = New Size(94, 29)
@@ -289,7 +291,7 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         Label4.AutoSize = True
         Label4.Font = New Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label4.Location = New Point(599, 87)
+        Label4.Location = New Point(599, 89)
         Label4.Name = "Label4"
         Label4.Size = New Size(266, 23)
         Label4.TabIndex = 804
@@ -307,6 +309,7 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         ' btnManuelAutomate
         ' 
+        btnManuelAutomate.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         btnManuelAutomate.Location = New Point(966, 52)
         btnManuelAutomate.Name = "btnManuelAutomate"
         btnManuelAutomate.Size = New Size(94, 29)
@@ -316,9 +319,9 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         ' btnVoyants3
         ' 
-        btnVoyants3.Location = New Point(480, 508)
+        btnVoyants3.Location = New Point(480, 506)
         btnVoyants3.Name = "btnVoyants3"
-        btnVoyants3.Size = New Size(94, 29)
+        btnVoyants3.Size = New Size(120, 32)
         btnVoyants3.TabIndex = 808
         btnVoyants3.Text = "NON"
         btnVoyants3.UseVisualStyleBackColor = True
@@ -335,9 +338,9 @@ Partial Class Prévisions_de_Matières_Premières
         ' 
         ' btnRapportEC
         ' 
-        btnRapportEC.Location = New Point(480, 577)
+        btnRapportEC.Location = New Point(480, 576)
         btnRapportEC.Name = "btnRapportEC"
-        btnRapportEC.Size = New Size(94, 29)
+        btnRapportEC.Size = New Size(120, 32)
         btnRapportEC.TabIndex = 810
         btnRapportEC.Text = "NON"
         btnRapportEC.UseVisualStyleBackColor = True
@@ -433,7 +436,9 @@ Partial Class Prévisions_de_Matières_Premières
         Controls.Add(Label518)
         Controls.Add(Label21)
         Name = "Prévisions_de_Matières_Premières"
-        Text = "Prévisions de Matières Premières"
+        Text = "BETONIA — Prévisions de Matières Premières"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

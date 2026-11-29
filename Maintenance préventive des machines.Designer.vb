@@ -29,6 +29,7 @@ Partial Class Maintenance_préventive_des_machines
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(351, 28)
@@ -42,7 +43,9 @@ Partial Class Maintenance_préventive_des_machines
         ClientSize = New Size(1082, 723)
         Controls.Add(Label21)
         Name = "Maintenance_préventive_des_machines"
-        Text = "Maintenance préventive des machines"
+        Text = "BETONIA — Maintenance préventive des machines"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

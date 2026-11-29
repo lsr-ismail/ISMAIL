@@ -587,7 +587,8 @@ Partial Class PanelMain
         MainMenuStrip = MenuStrip1
         Name = "PanelMain"
         StartPosition = FormStartPosition.CenterParent
-        Text = "panelmain"
+        Text = "BETONIA"
+        Icon = My.Resources.LogoBetonia
         WindowState = FormWindowState.Maximized
         MenuStrip1.ResumeLayout(False)
         MenuStrip1.PerformLayout()

@@ -43,7 +43,8 @@ Partial Class Planning_journalier
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label21.Location = New Point(12, 3)
+        Label21.Visible = False
+        Label21.Location = New Point(12, 6)
         Label21.Name = "Label21"
         Label21.Size = New Size(179, 28)
         Label21.TabIndex = 154
@@ -51,9 +52,9 @@ Partial Class Planning_journalier
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(470, 38)
+        Imprimer.Location = New Point(395, 52)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(147, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 312
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -77,63 +78,63 @@ Partial Class Planning_journalier
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(164, 38)
+        btnModifier.Location = New Point(139, 52)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(147, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 310
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(317, 38)
+        btnSupprimer.Location = New Point(267, 52)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(147, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 308
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(11, 38)
+        btnAjouter.Location = New Point(11, 52)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(147, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 307
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
         ' 
         ' Duplique
         ' 
-        Duplique.Location = New Point(776, 38)
+        Duplique.Location = New Point(651, 52)
         Duplique.Name = "Duplique"
-        Duplique.Size = New Size(147, 61)
+        Duplique.Size = New Size(120, 32)
         Duplique.TabIndex = 315
         Duplique.Text = "Dupliquer"
         Duplique.UseVisualStyleBackColor = True
         ' 
         ' Exécute
         ' 
-        Exécute.Location = New Point(623, 38)
+        Exécute.Location = New Point(523, 52)
         Exécute.Name = "Exécute"
-        Exécute.Size = New Size(147, 61)
+        Exécute.Size = New Size(120, 32)
         Exécute.TabIndex = 316
         Exécute.Text = "Exécute"
         Exécute.UseVisualStyleBackColor = True
         ' 
         ' btnJourMoins
         ' 
-        btnJourMoins.Location = New Point(485, 3)
+        btnJourMoins.Location = New Point(486, 4)
         btnJourMoins.Name = "btnJourMoins"
-        btnJourMoins.Size = New Size(34, 34)
+        btnJourMoins.Size = New Size(32, 32)
         btnJourMoins.TabIndex = 319
         btnJourMoins.Text = "-"
         btnJourMoins.UseVisualStyleBackColor = True
         ' 
         ' btnJourPlus
         ' 
-        btnJourPlus.Location = New Point(234, 3)
+        btnJourPlus.Location = New Point(235, 4)
         btnJourPlus.Name = "btnJourPlus"
-        btnJourPlus.Size = New Size(34, 34)
+        btnJourPlus.Size = New Size(32, 32)
         btnJourPlus.TabIndex = 318
         btnJourPlus.Text = "+"
         btnJourPlus.UseVisualStyleBackColor = True
@@ -161,9 +162,9 @@ Partial Class Planning_journalier
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(929, 38)
+        btnActualiser.Location = New Point(779, 52)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(147, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 322
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
@@ -188,7 +189,9 @@ Partial Class Planning_journalier
         Controls.Add(btnAjouter)
         Controls.Add(Label21)
         Name = "Planning_journalier"
-        Text = "Planning journalier"
+        Text = "BETONIA — Planning journalier"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridViewPlanning, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

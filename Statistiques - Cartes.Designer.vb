@@ -29,6 +29,7 @@ Partial Class Statistiques___Cartes
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(190, 28)
@@ -42,7 +43,9 @@ Partial Class Statistiques___Cartes
         ClientSize = New Size(1729, 996)
         Controls.Add(Label21)
         Name = "Statistiques___Cartes"
-        Text = "Statistiques - Cartes"
+        Text = "BETONIA — Statistiques - Cartes"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

@@ -30,9 +30,9 @@ Partial Class LoginForm
         ' connecter
         ' 
         connecter.Font = New Font("Segoe UI Historic", 16.2F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        connecter.Location = New Point(35, 92)
+        connecter.Location = New Point(64, 116)
         connecter.Name = "connecter"
-        connecter.Size = New Size(217, 93)
+        connecter.Size = New Size(160, 43)
         connecter.TabIndex = 0
         connecter.Text = "Connecter"
         connecter.UseVisualStyleBackColor = True
@@ -62,7 +62,8 @@ Partial Class LoginForm
         Controls.Add(motdepasse)
         Controls.Add(connecter)
         Name = "LoginForm"
-        Text = "LoginForm"
+        Text = "BETONIA — LoginForm"
+        Icon = My.Resources.LogoBetonia
         ResumeLayout(False)
         PerformLayout()
     End Sub

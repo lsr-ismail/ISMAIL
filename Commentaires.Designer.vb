@@ -63,18 +63,18 @@ Partial Class Commentaires
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(906, 52)
+        btnActualiser.Location = New Point(795, 66)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(141, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 141
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(759, 52)
+        btnNouveau.Location = New Point(667, 66)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(141, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 140
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -91,7 +91,7 @@ Partial Class Commentaires
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(14, 229)
+        Label2.Location = New Point(13, 232)
         Label2.Name = "Label2"
         Label2.Size = New Size(138, 20)
         Label2.TabIndex = 130
@@ -108,9 +108,9 @@ Partial Class Commentaires
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(612, 52)
+        Imprimer.Location = New Point(539, 66)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(141, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 128
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -132,7 +132,7 @@ Partial Class Commentaires
         ' DataGridView1
         ' 
         DataGridView1.AllowUserToAddRows = False
-        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         DataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridView1.Location = New Point(597, 127)
@@ -153,36 +153,36 @@ Partial Class Commentaires
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(465, 52)
+        btnModifier.Location = New Point(411, 66)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(141, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 115
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(318, 52)
+        RECHERCHE.Location = New Point(283, 66)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(141, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 114
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(171, 52)
+        btnSupprimer.Location = New Point(155, 66)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(141, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 113
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(27, 52)
+        btnAjouter.Location = New Point(27, 66)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(141, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 112
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -190,7 +190,7 @@ Partial Class Commentaires
         ' Label13
         ' 
         Label13.AutoSize = True
-        Label13.Location = New Point(13, 295)
+        Label13.Location = New Point(13, 296)
         Label13.Name = "Label13"
         Label13.Size = New Size(155, 20)
         Label13.TabIndex = 146
@@ -217,6 +217,7 @@ Partial Class Commentaires
         ' 
         Label4.AutoSize = True
         Label4.Font = New Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label4.Visible = False
         Label4.Location = New Point(27, 9)
         Label4.Name = "Label4"
         Label4.Size = New Size(162, 31)
@@ -247,7 +248,9 @@ Partial Class Commentaires
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Commentaires"
-        Text = "Commentaires"
+        Text = "BETONIA — Commentaires"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

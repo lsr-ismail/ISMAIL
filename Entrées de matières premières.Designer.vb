@@ -46,6 +46,7 @@ Partial Class Entrées_de_matières_premières
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(281, 28)
@@ -54,9 +55,10 @@ Partial Class Entrées_de_matières_premières
         ' 
         ' btnEnregistrer
         ' 
-        btnEnregistrer.Location = New Point(477, 89)
+        btnEnregistrer.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+        btnEnregistrer.Location = New Point(506, 114)
         btnEnregistrer.Name = "btnEnregistrer"
-        btnEnregistrer.Size = New Size(178, 82)
+        btnEnregistrer.Size = New Size(120, 32)
         btnEnregistrer.TabIndex = 393
         btnEnregistrer.Text = "Enregistrer"
         btnEnregistrer.UseVisualStyleBackColor = True
@@ -74,7 +76,7 @@ Partial Class Entrées_de_matières_premières
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(42, 129)
+        Label6.Location = New Point(42, 126)
         Label6.Name = "Label6"
         Label6.Size = New Size(74, 20)
         Label6.TabIndex = 388
@@ -105,9 +107,10 @@ Partial Class Entrées_de_matières_premières
         ' 
         ' Actualiser
         ' 
-        Actualiser.Location = New Point(477, 199)
+        Actualiser.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+        Actualiser.Location = New Point(506, 224)
         Actualiser.Name = "Actualiser"
-        Actualiser.Size = New Size(178, 82)
+        Actualiser.Size = New Size(120, 32)
         Actualiser.TabIndex = 394
         Actualiser.Text = "Actualiser"
         Actualiser.UseVisualStyleBackColor = True
@@ -115,7 +118,7 @@ Partial Class Entrées_de_matières_premières
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(42, 228)
+        Label1.Location = New Point(42, 224)
         Label1.Name = "Label1"
         Label1.Size = New Size(91, 20)
         Label1.TabIndex = 396
@@ -132,7 +135,7 @@ Partial Class Entrées_de_matières_premières
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(42, 195)
+        Label2.Location = New Point(42, 192)
         Label2.Name = "Label2"
         Label2.Size = New Size(44, 20)
         Label2.TabIndex = 398
@@ -149,7 +152,7 @@ Partial Class Entrées_de_matières_premières
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(42, 162)
+        Label3.Location = New Point(42, 158)
         Label3.Name = "Label3"
         Label3.Size = New Size(72, 20)
         Label3.TabIndex = 400
@@ -166,7 +169,7 @@ Partial Class Entrées_de_matières_premières
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(42, 261)
+        Label4.Location = New Point(42, 258)
         Label4.Name = "Label4"
         Label4.Size = New Size(66, 20)
         Label4.TabIndex = 402
@@ -182,7 +185,7 @@ Partial Class Entrées_de_matières_premières
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(42, 96)
+        Label5.Location = New Point(42, 92)
         Label5.Name = "Label5"
         Label5.Size = New Size(91, 20)
         Label5.TabIndex = 404
@@ -218,7 +221,9 @@ Partial Class Entrées_de_matières_premières
         Controls.Add(DataGridView1)
         Controls.Add(Label21)
         Name = "Entrées_de_matières_premières"
-        Text = "Entrées de matières premières"
+        Text = "BETONIA — Entrées de matières premières"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

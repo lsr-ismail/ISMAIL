@@ -63,18 +63,18 @@ Partial Class Zones
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(923, 54)
+        btnActualiser.Location = New Point(789, 68)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(145, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 141
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(772, 54)
+        btnNouveau.Location = New Point(661, 68)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(145, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 140
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -82,7 +82,7 @@ Partial Class Zones
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(71, 405)
+        Label11.Location = New Point(68, 404)
         Label11.Name = "Label11"
         Label11.Size = New Size(155, 20)
         Label11.TabIndex = 136
@@ -91,7 +91,7 @@ Partial Class Zones
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(73, 372)
+        Label12.Location = New Point(68, 372)
         Label12.Name = "Label12"
         Label12.Size = New Size(101, 20)
         Label12.TabIndex = 135
@@ -100,7 +100,7 @@ Partial Class Zones
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(71, 339)
+        Label4.Location = New Point(68, 338)
         Label4.Name = "Label4"
         Label4.Size = New Size(87, 20)
         Label4.TabIndex = 134
@@ -109,7 +109,7 @@ Partial Class Zones
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(71, 306)
+        Label5.Location = New Point(68, 306)
         Label5.Name = "Label5"
         Label5.Size = New Size(78, 20)
         Label5.TabIndex = 133
@@ -118,7 +118,7 @@ Partial Class Zones
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(68, 273)
+        Label6.Location = New Point(68, 272)
         Label6.Name = "Label6"
         Label6.Size = New Size(80, 20)
         Label6.TabIndex = 132
@@ -127,7 +127,7 @@ Partial Class Zones
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(71, 240)
+        Label3.Location = New Point(68, 240)
         Label3.Name = "Label3"
         Label3.Size = New Size(68, 20)
         Label3.TabIndex = 131
@@ -136,7 +136,7 @@ Partial Class Zones
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(71, 207)
+        Label2.Location = New Point(71, 208)
         Label2.Name = "Label2"
         Label2.Size = New Size(82, 20)
         Label2.TabIndex = 130
@@ -145,7 +145,7 @@ Partial Class Zones
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(71, 174)
+        Label1.Location = New Point(68, 174)
         Label1.Name = "Label1"
         Label1.Size = New Size(60, 20)
         Label1.TabIndex = 129
@@ -153,9 +153,9 @@ Partial Class Zones
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(622, 54)
+        Imprimer.Location = New Point(533, 68)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(145, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 128
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -213,7 +213,7 @@ Partial Class Zones
         ' DataGridView1
         ' 
         DataGridView1.AllowUserToAddRows = False
-        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         DataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridView1.Location = New Point(524, 138)
@@ -235,36 +235,36 @@ Partial Class Zones
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(472, 54)
+        btnModifier.Location = New Point(405, 68)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(145, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 115
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(321, 54)
+        RECHERCHE.Location = New Point(277, 68)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(145, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 114
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(171, 54)
+        btnSupprimer.Location = New Point(149, 68)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(145, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 113
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(21, 54)
+        btnAjouter.Location = New Point(21, 68)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(145, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 112
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -286,6 +286,7 @@ Partial Class Zones
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(64, 28)
@@ -324,7 +325,9 @@ Partial Class Zones
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Zones"
-        Text = "Zones"
+        Text = "BETONIA — Zones"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

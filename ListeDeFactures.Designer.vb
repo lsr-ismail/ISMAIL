@@ -65,7 +65,7 @@ Partial Class ListeDeFactures
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(31, 521)
+        Label7.Location = New Point(31, 520)
         Label7.Name = "Label7"
         Label7.Size = New Size(151, 20)
         Label7.TabIndex = 309
@@ -87,18 +87,18 @@ Partial Class ListeDeFactures
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(648, 271)
+        btnActualiser.Location = New Point(677, 286)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(178, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 306
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(648, 204)
+        btnNouveau.Location = New Point(677, 218)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(178, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 305
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -115,7 +115,7 @@ Partial Class ListeDeFactures
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(31, 455)
+        Label9.Location = New Point(29, 454)
         Label9.Name = "Label9"
         Label9.Size = New Size(83, 20)
         Label9.TabIndex = 303
@@ -124,7 +124,7 @@ Partial Class ListeDeFactures
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(34, 422)
+        Label10.Location = New Point(29, 422)
         Label10.Name = "Label10"
         Label10.Size = New Size(87, 20)
         Label10.TabIndex = 302
@@ -133,7 +133,7 @@ Partial Class ListeDeFactures
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(32, 389)
+        Label11.Location = New Point(29, 388)
         Label11.Name = "Label11"
         Label11.Size = New Size(67, 20)
         Label11.TabIndex = 301
@@ -142,7 +142,7 @@ Partial Class ListeDeFactures
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(34, 356)
+        Label12.Location = New Point(29, 356)
         Label12.Name = "Label12"
         Label12.Size = New Size(73, 20)
         Label12.TabIndex = 300
@@ -151,7 +151,7 @@ Partial Class ListeDeFactures
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(32, 323)
+        Label4.Location = New Point(29, 322)
         Label4.Name = "Label4"
         Label4.Size = New Size(89, 20)
         Label4.TabIndex = 299
@@ -160,7 +160,7 @@ Partial Class ListeDeFactures
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(32, 290)
+        Label5.Location = New Point(29, 290)
         Label5.Name = "Label5"
         Label5.Size = New Size(56, 20)
         Label5.TabIndex = 298
@@ -169,7 +169,7 @@ Partial Class ListeDeFactures
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(29, 257)
+        Label6.Location = New Point(29, 256)
         Label6.Name = "Label6"
         Label6.Size = New Size(83, 20)
         Label6.TabIndex = 297
@@ -178,7 +178,7 @@ Partial Class ListeDeFactures
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(32, 224)
+        Label3.Location = New Point(29, 224)
         Label3.Name = "Label3"
         Label3.Size = New Size(98, 20)
         Label3.TabIndex = 296
@@ -187,7 +187,7 @@ Partial Class ListeDeFactures
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(32, 191)
+        Label2.Location = New Point(31, 192)
         Label2.Name = "Label2"
         Label2.Size = New Size(81, 20)
         Label2.TabIndex = 295
@@ -196,7 +196,7 @@ Partial Class ListeDeFactures
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(32, 158)
+        Label1.Location = New Point(29, 158)
         Label1.Name = "Label1"
         Label1.Size = New Size(95, 20)
         Label1.TabIndex = 294
@@ -204,9 +204,9 @@ Partial Class ListeDeFactures
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(648, 137)
+        Imprimer.Location = New Point(677, 152)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(178, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 293
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -305,36 +305,36 @@ Partial Class ListeDeFactures
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(591, 74)
+        btnModifier.Location = New Point(416, 88)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(178, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 280
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(220, 74)
+        btnSupprimer.Location = New Point(160, 88)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(178, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 278
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(32, 74)
+        btnAjouter.Location = New Point(32, 88)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(178, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 277
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(409, 74)
+        RECHERCHE.Location = New Point(288, 88)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(178, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 279
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
@@ -353,6 +353,7 @@ Partial Class ListeDeFactures
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(21, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(146, 28)
@@ -399,7 +400,9 @@ Partial Class ListeDeFactures
         Controls.Add(btnAjouter)
         Controls.Add(RECHERCHE)
         Name = "ListeDeFactures"
-        Text = "ListeDeFactures"
+        Text = "BETONIA — ListeDeFactures"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

@@ -60,18 +60,18 @@ Partial Class Chauffeurs
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(857, 21)
+        btnActualiser.Location = New Point(797, 36)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(132, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 141
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(719, 21)
+        btnNouveau.Location = New Point(669, 36)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(132, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 140
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -79,7 +79,7 @@ Partial Class Chauffeurs
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(28, 457)
+        Label9.Location = New Point(26, 456)
         Label9.Name = "Label9"
         Label9.Size = New Size(155, 20)
         Label9.TabIndex = 138
@@ -97,7 +97,7 @@ Partial Class Chauffeurs
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(29, 391)
+        Label11.Location = New Point(26, 390)
         Label11.Name = "Label11"
         Label11.Size = New Size(83, 20)
         Label11.TabIndex = 136
@@ -106,7 +106,7 @@ Partial Class Chauffeurs
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(31, 358)
+        Label12.Location = New Point(26, 358)
         Label12.Name = "Label12"
         Label12.Size = New Size(46, 20)
         Label12.TabIndex = 135
@@ -115,7 +115,7 @@ Partial Class Chauffeurs
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(29, 325)
+        Label4.Location = New Point(26, 324)
         Label4.Name = "Label4"
         Label4.Size = New Size(78, 20)
         Label4.TabIndex = 134
@@ -124,7 +124,7 @@ Partial Class Chauffeurs
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(29, 292)
+        Label5.Location = New Point(26, 292)
         Label5.Name = "Label5"
         Label5.Size = New Size(87, 20)
         Label5.TabIndex = 133
@@ -133,7 +133,7 @@ Partial Class Chauffeurs
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(26, 259)
+        Label6.Location = New Point(26, 258)
         Label6.Name = "Label6"
         Label6.Size = New Size(61, 20)
         Label6.TabIndex = 132
@@ -142,7 +142,7 @@ Partial Class Chauffeurs
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(29, 226)
+        Label3.Location = New Point(26, 226)
         Label3.Name = "Label3"
         Label3.Size = New Size(110, 20)
         Label3.TabIndex = 131
@@ -151,7 +151,7 @@ Partial Class Chauffeurs
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(29, 193)
+        Label2.Location = New Point(29, 194)
         Label2.Name = "Label2"
         Label2.Size = New Size(112, 20)
         Label2.TabIndex = 130
@@ -160,7 +160,7 @@ Partial Class Chauffeurs
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(29, 160)
+        Label1.Location = New Point(29, 162)
         Label1.Name = "Label1"
         Label1.Size = New Size(88, 20)
         Label1.TabIndex = 129
@@ -168,9 +168,9 @@ Partial Class Chauffeurs
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(581, 21)
+        Imprimer.Location = New Point(541, 36)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(132, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 128
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -227,7 +227,7 @@ Partial Class Chauffeurs
         ' DataGridView1
         ' 
         DataGridView1.AllowUserToAddRows = False
-        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         DataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridView1.Location = New Point(534, 105)
@@ -250,36 +250,36 @@ Partial Class Chauffeurs
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(443, 21)
+        btnModifier.Location = New Point(413, 36)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(132, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 115
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(305, 21)
+        RECHERCHE.Location = New Point(285, 36)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(132, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 114
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(167, 21)
+        btnSupprimer.Location = New Point(157, 36)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(132, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 113
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(29, 21)
+        btnAjouter.Location = New Point(29, 36)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(132, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 112
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -365,7 +365,9 @@ Partial Class Chauffeurs
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Chauffeurs"
-        Text = "Chauffeurs"
+        Text = "BETONIA — Chauffeurs"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

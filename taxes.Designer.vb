@@ -62,18 +62,18 @@ Partial Class taxes
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(822, 43)
+        btnActualiser.Location = New Point(780, 58)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(129, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 174
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(687, 43)
+        btnNouveau.Location = New Point(652, 58)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(129, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 173
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -90,7 +90,7 @@ Partial Class taxes
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(28, 257)
+        Label6.Location = New Point(28, 254)
         Label6.Name = "Label6"
         Label6.Size = New Size(140, 20)
         Label6.TabIndex = 165
@@ -99,7 +99,7 @@ Partial Class taxes
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(31, 224)
+        Label3.Location = New Point(28, 220)
         Label3.Name = "Label3"
         Label3.Size = New Size(38, 20)
         Label3.TabIndex = 164
@@ -108,7 +108,7 @@ Partial Class taxes
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(31, 191)
+        Label2.Location = New Point(30, 190)
         Label2.Name = "Label2"
         Label2.Size = New Size(75, 20)
         Label2.TabIndex = 163
@@ -117,7 +117,7 @@ Partial Class taxes
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(31, 158)
+        Label1.Location = New Point(28, 154)
         Label1.Name = "Label1"
         Label1.Size = New Size(77, 20)
         Label1.TabIndex = 162
@@ -125,9 +125,9 @@ Partial Class taxes
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(552, 43)
+        Imprimer.Location = New Point(524, 58)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(129, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 161
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -178,36 +178,36 @@ Partial Class taxes
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(417, 43)
+        btnModifier.Location = New Point(396, 58)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(129, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 148
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(282, 43)
+        RECHERCHE.Location = New Point(268, 58)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(129, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 147
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(147, 43)
+        btnSupprimer.Location = New Point(140, 58)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(129, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 146
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(12, 43)
+        btnAjouter.Location = New Point(12, 58)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(129, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 145
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -216,6 +216,7 @@ Partial Class taxes
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 12)
         Label21.Name = "Label21"
         Label21.Size = New Size(56, 28)
@@ -234,7 +235,7 @@ Partial Class taxes
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(30, 316)
+        Label4.Location = New Point(30, 312)
         Label4.Name = "Label4"
         Label4.Size = New Size(155, 20)
         Label4.TabIndex = 181
@@ -282,7 +283,9 @@ Partial Class taxes
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "taxes"
-        Text = "taxes"
+        Text = "BETONIA — taxes"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

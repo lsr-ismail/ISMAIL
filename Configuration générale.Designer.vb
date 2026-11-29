@@ -100,6 +100,7 @@ Partial Class Configuration_générale
         ' 
         Label13.AutoSize = True
         Label13.Font = New Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label13.Visible = False
         Label13.Location = New Point(12, 9)
         Label13.Name = "Label13"
         Label13.Size = New Size(253, 31)
@@ -110,6 +111,7 @@ Partial Class Configuration_générale
         ' 
         TabControl1.Controls.Add(TabPage1)
         TabControl1.Controls.Add(TabPage2)
+        TabControl1.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right Or AnchorStyles.Bottom
         TabControl1.Location = New Point(12, 43)
         TabControl1.Name = "TabControl1"
         TabControl1.SelectedIndex = 0
@@ -195,7 +197,7 @@ Partial Class Configuration_générale
         ' Label21
         ' 
         Label21.AutoSize = True
-        Label21.Location = New Point(129, 148)
+        Label21.Location = New Point(129, 144)
         Label21.Name = "Label21"
         Label21.Size = New Size(93, 20)
         Label21.TabIndex = 76
@@ -283,18 +285,18 @@ Partial Class Configuration_générale
         ' 
         ' btnAbandonner
         ' 
-        btnAbandonner.Location = New Point(731, 569)
+        btnAbandonner.Location = New Point(731, 568)
         btnAbandonner.Name = "btnAbandonner"
-        btnAbandonner.Size = New Size(83, 31)
+        btnAbandonner.Size = New Size(120, 32)
         btnAbandonner.TabIndex = 65
         btnAbandonner.Text = "Button5"
         btnAbandonner.UseVisualStyleBackColor = True
         ' 
         ' btnValider
         ' 
-        btnValider.Location = New Point(731, 531)
+        btnValider.Location = New Point(731, 530)
         btnValider.Name = "btnValider"
-        btnValider.Size = New Size(83, 31)
+        btnValider.Size = New Size(120, 32)
         btnValider.TabIndex = 64
         btnValider.Text = "Button6"
         btnValider.UseVisualStyleBackColor = True
@@ -303,7 +305,7 @@ Partial Class Configuration_générale
         ' 
         btnPapierFacture.Location = New Point(731, 494)
         btnPapierFacture.Name = "btnPapierFacture"
-        btnPapierFacture.Size = New Size(83, 31)
+        btnPapierFacture.Size = New Size(120, 32)
         btnPapierFacture.TabIndex = 63
         btnPapierFacture.Text = "Button7"
         btnPapierFacture.UseVisualStyleBackColor = True
@@ -312,25 +314,25 @@ Partial Class Configuration_générale
         ' 
         btnPapierBL.Location = New Point(731, 456)
         btnPapierBL.Name = "btnPapierBL"
-        btnPapierBL.Size = New Size(83, 31)
+        btnPapierBL.Size = New Size(120, 32)
         btnPapierBL.TabIndex = 62
         btnPapierBL.Text = "Button8"
         btnPapierBL.UseVisualStyleBackColor = True
         ' 
         ' btnTemperature
         ' 
-        btnTemperature.Location = New Point(731, 419)
+        btnTemperature.Location = New Point(731, 418)
         btnTemperature.Name = "btnTemperature"
-        btnTemperature.Size = New Size(83, 31)
+        btnTemperature.Size = New Size(120, 32)
         btnTemperature.TabIndex = 61
         btnTemperature.Text = "Button3"
         btnTemperature.UseVisualStyleBackColor = True
         ' 
         ' btnDraft
         ' 
-        btnDraft.Location = New Point(731, 381)
+        btnDraft.Location = New Point(731, 380)
         btnDraft.Name = "btnDraft"
-        btnDraft.Size = New Size(83, 31)
+        btnDraft.Size = New Size(120, 32)
         btnDraft.TabIndex = 60
         btnDraft.Text = "Button4"
         btnDraft.UseVisualStyleBackColor = True
@@ -339,7 +341,7 @@ Partial Class Configuration_générale
         ' 
         btnSansNorme.Location = New Point(731, 344)
         btnSansNorme.Name = "btnSansNorme"
-        btnSansNorme.Size = New Size(83, 31)
+        btnSansNorme.Size = New Size(120, 32)
         btnSansNorme.TabIndex = 59
         btnSansNorme.Text = "Button2"
         btnSansNorme.UseVisualStyleBackColor = True
@@ -348,7 +350,7 @@ Partial Class Configuration_générale
         ' 
         btnSansEntete.Location = New Point(731, 306)
         btnSansEntete.Name = "btnSansEntete"
-        btnSansEntete.Size = New Size(83, 31)
+        btnSansEntete.Size = New Size(120, 32)
         btnSansEntete.TabIndex = 58
         btnSansEntete.Text = "Button1"
         btnSansEntete.UseVisualStyleBackColor = True
@@ -398,7 +400,7 @@ Partial Class Configuration_générale
         ' Label22
         ' 
         Label22.AutoSize = True
-        Label22.Location = New Point(129, 582)
+        Label22.Location = New Point(129, 589)
         Label22.Name = "Label22"
         Label22.Size = New Size(137, 20)
         Label22.TabIndex = 52
@@ -408,7 +410,7 @@ Partial Class Configuration_générale
         ' Label23
         ' 
         Label23.AutoSize = True
-        Label23.Location = New Point(129, 549)
+        Label23.Location = New Point(129, 555)
         Label23.Name = "Label23"
         Label23.Size = New Size(171, 20)
         Label23.TabIndex = 51
@@ -417,7 +419,7 @@ Partial Class Configuration_générale
         ' Label24
         ' 
         Label24.AutoSize = True
-        Label24.Location = New Point(129, 516)
+        Label24.Location = New Point(129, 521)
         Label24.Name = "Label24"
         Label24.Size = New Size(162, 20)
         Label24.TabIndex = 50
@@ -426,7 +428,7 @@ Partial Class Configuration_générale
         ' Label25
         ' 
         Label25.AutoSize = True
-        Label25.Location = New Point(129, 483)
+        Label25.Location = New Point(129, 487)
         Label25.Name = "Label25"
         Label25.Size = New Size(106, 20)
         Label25.TabIndex = 49
@@ -435,7 +437,7 @@ Partial Class Configuration_générale
         ' Label14
         ' 
         Label14.AutoSize = True
-        Label14.Location = New Point(584, 185)
+        Label14.Location = New Point(584, 182)
         Label14.Name = "Label14"
         Label14.Size = New Size(155, 20)
         Label14.TabIndex = 48
@@ -444,7 +446,7 @@ Partial Class Configuration_générale
         ' Label15
         ' 
         Label15.AutoSize = True
-        Label15.Location = New Point(584, 152)
+        Label15.Location = New Point(584, 148)
         Label15.Name = "Label15"
         Label15.Size = New Size(125, 20)
         Label15.TabIndex = 47
@@ -453,7 +455,7 @@ Partial Class Configuration_générale
         ' Label16
         ' 
         Label16.AutoSize = True
-        Label16.Location = New Point(584, 119)
+        Label16.Location = New Point(584, 116)
         Label16.Name = "Label16"
         Label16.Size = New Size(113, 20)
         Label16.TabIndex = 46
@@ -463,7 +465,7 @@ Partial Class Configuration_générale
         ' Label17
         ' 
         Label17.AutoSize = True
-        Label17.Location = New Point(584, 86)
+        Label17.Location = New Point(584, 82)
         Label17.Name = "Label17"
         Label17.Size = New Size(110, 20)
         Label17.TabIndex = 45
@@ -472,7 +474,7 @@ Partial Class Configuration_générale
         ' Label18
         ' 
         Label18.AutoSize = True
-        Label18.Location = New Point(584, 53)
+        Label18.Location = New Point(584, 50)
         Label18.Name = "Label18"
         Label18.Size = New Size(82, 20)
         Label18.TabIndex = 44
@@ -481,7 +483,7 @@ Partial Class Configuration_générale
         ' Label19
         ' 
         Label19.AutoSize = True
-        Label19.Location = New Point(584, 20)
+        Label19.Location = New Point(584, 16)
         Label19.Name = "Label19"
         Label19.Size = New Size(79, 20)
         Label19.TabIndex = 43
@@ -532,7 +534,7 @@ Partial Class Configuration_générale
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(129, 410)
+        Label7.Location = New Point(129, 406)
         Label7.Name = "Label7"
         Label7.Size = New Size(148, 20)
         Label7.TabIndex = 35
@@ -541,7 +543,7 @@ Partial Class Configuration_générale
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(129, 377)
+        Label8.Location = New Point(129, 374)
         Label8.Name = "Label8"
         Label8.Size = New Size(111, 20)
         Label8.TabIndex = 34
@@ -550,7 +552,7 @@ Partial Class Configuration_générale
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(129, 344)
+        Label9.Location = New Point(129, 340)
         Label9.Name = "Label9"
         Label9.Size = New Size(98, 20)
         Label9.TabIndex = 33
@@ -559,7 +561,7 @@ Partial Class Configuration_générale
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(129, 311)
+        Label10.Location = New Point(129, 308)
         Label10.Name = "Label10"
         Label10.Size = New Size(102, 20)
         Label10.TabIndex = 32
@@ -568,7 +570,7 @@ Partial Class Configuration_générale
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(129, 278)
+        Label11.Location = New Point(129, 274)
         Label11.Name = "Label11"
         Label11.Size = New Size(94, 20)
         Label11.TabIndex = 31
@@ -577,7 +579,7 @@ Partial Class Configuration_générale
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(129, 245)
+        Label12.Location = New Point(129, 242)
         Label12.Name = "Label12"
         Label12.Size = New Size(67, 20)
         Label12.TabIndex = 30
@@ -586,7 +588,7 @@ Partial Class Configuration_générale
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(129, 212)
+        Label4.Location = New Point(129, 208)
         Label4.Name = "Label4"
         Label4.Size = New Size(76, 20)
         Label4.TabIndex = 29
@@ -595,7 +597,7 @@ Partial Class Configuration_générale
         ' FDGFDDF
         ' 
         FDGFDDF.AutoSize = True
-        FDGFDDF.Location = New Point(129, 179)
+        FDGFDDF.Location = New Point(129, 176)
         FDGFDDF.Name = "FDGFDDF"
         FDGFDDF.Size = New Size(30, 20)
         FDGFDDF.TabIndex = 28
@@ -604,7 +606,7 @@ Partial Class Configuration_générale
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(129, 115)
+        Label6.Location = New Point(129, 112)
         Label6.Name = "Label6"
         Label6.Size = New Size(59, 20)
         Label6.TabIndex = 27
@@ -614,7 +616,7 @@ Partial Class Configuration_générale
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(129, 82)
+        Label3.Location = New Point(129, 78)
         Label3.Name = "Label3"
         Label3.Size = New Size(59, 20)
         Label3.TabIndex = 26
@@ -623,7 +625,7 @@ Partial Class Configuration_générale
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(129, 49)
+        Label2.Location = New Point(129, 46)
         Label2.Name = "Label2"
         Label2.Size = New Size(59, 20)
         Label2.TabIndex = 25
@@ -632,7 +634,7 @@ Partial Class Configuration_générale
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(129, 16)
+        Label1.Location = New Point(129, 12)
         Label1.Name = "Label1"
         Label1.Size = New Size(59, 20)
         Label1.TabIndex = 24
@@ -772,7 +774,9 @@ Partial Class Configuration_générale
         Controls.Add(TabControl1)
         Controls.Add(Label13)
         Name = "Configuration_générale"
-        Text = "Configuration générale"
+        Text = "BETONIA — Configuration générale"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         TabControl1.ResumeLayout(False)
         TabPage1.ResumeLayout(False)
         TabPage1.PerformLayout()

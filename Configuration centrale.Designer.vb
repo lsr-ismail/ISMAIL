@@ -202,6 +202,7 @@ Partial Class Configuration_centrale
         TabControl1.Controls.Add(TabPage3)
         TabControl1.Controls.Add(TabPage4)
         TabControl1.Font = New Font("Segoe UI", 15F, FontStyle.Bold)
+        TabControl1.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         TabControl1.Location = New Point(12, 12)
         TabControl1.Name = "TabControl1"
         TabControl1.SelectedIndex = 0
@@ -335,7 +336,7 @@ Partial Class Configuration_centrale
         ' 
         Label4.AutoSize = True
         Label4.Font = New Font("Segoe UI", 13F)
-        Label4.Location = New Point(32, 325)
+        Label4.Location = New Point(32, 324)
         Label4.Name = "Label4"
         Label4.Size = New Size(274, 30)
         Label4.TabIndex = 80
@@ -387,7 +388,7 @@ Partial Class Configuration_centrale
         ' 
         Label3.AutoSize = True
         Label3.Font = New Font("Segoe UI", 13F)
-        Label3.Location = New Point(532, 279)
+        Label3.Location = New Point(532, 280)
         Label3.Name = "Label3"
         Label3.Size = New Size(272, 30)
         Label3.TabIndex = 26
@@ -397,7 +398,7 @@ Partial Class Configuration_centrale
         ' 
         Label2.AutoSize = True
         Label2.Font = New Font("Segoe UI", 13F)
-        Label2.Location = New Point(272, 135)
+        Label2.Location = New Point(272, 136)
         Label2.Name = "Label2"
         Label2.Size = New Size(261, 30)
         Label2.TabIndex = 25
@@ -407,7 +408,7 @@ Partial Class Configuration_centrale
         ' 
         Label1.AutoSize = True
         Label1.Font = New Font("Segoe UI", 13F)
-        Label1.Location = New Point(273, 90)
+        Label1.Location = New Point(272, 90)
         Label1.Name = "Label1"
         Label1.Size = New Size(263, 30)
         Label1.TabIndex = 24
@@ -679,7 +680,7 @@ Partial Class Configuration_centrale
         ' 
         Label35.AutoSize = True
         Label35.Font = New Font("Segoe UI", 13F)
-        Label35.Location = New Point(597, 480)
+        Label35.Location = New Point(597, 476)
         Label35.Name = "Label35"
         Label35.Size = New Size(184, 30)
         Label35.TabIndex = 141
@@ -689,7 +690,7 @@ Partial Class Configuration_centrale
         ' 
         Label36.AutoSize = True
         Label36.Font = New Font("Segoe UI", 13F)
-        Label36.Location = New Point(599, 435)
+        Label36.Location = New Point(597, 430)
         Label36.Name = "Label36"
         Label36.Size = New Size(182, 30)
         Label36.TabIndex = 140
@@ -699,7 +700,7 @@ Partial Class Configuration_centrale
         ' 
         Label37.AutoSize = True
         Label37.Font = New Font("Segoe UI", 13F)
-        Label37.Location = New Point(605, 390)
+        Label37.Location = New Point(597, 386)
         Label37.Name = "Label37"
         Label37.Size = New Size(177, 30)
         Label37.TabIndex = 139
@@ -709,7 +710,7 @@ Partial Class Configuration_centrale
         ' 
         Label38.AutoSize = True
         Label38.Font = New Font("Segoe UI", 13F)
-        Label38.Location = New Point(605, 345)
+        Label38.Location = New Point(597, 340)
         Label38.Name = "Label38"
         Label38.Size = New Size(179, 30)
         Label38.TabIndex = 138
@@ -719,7 +720,7 @@ Partial Class Configuration_centrale
         ' 
         Label30.AutoSize = True
         Label30.Font = New Font("Segoe UI", 13F)
-        Label30.Location = New Point(114, 475)
+        Label30.Location = New Point(114, 476)
         Label30.Name = "Label30"
         Label30.Size = New Size(184, 30)
         Label30.TabIndex = 137
@@ -729,7 +730,7 @@ Partial Class Configuration_centrale
         ' 
         Label31.AutoSize = True
         Label31.Font = New Font("Segoe UI", 13F)
-        Label31.Location = New Point(116, 430)
+        Label31.Location = New Point(114, 430)
         Label31.Name = "Label31"
         Label31.Size = New Size(182, 30)
         Label31.TabIndex = 136
@@ -739,7 +740,7 @@ Partial Class Configuration_centrale
         ' 
         Label32.AutoSize = True
         Label32.Font = New Font("Segoe UI", 13F)
-        Label32.Location = New Point(122, 385)
+        Label32.Location = New Point(114, 386)
         Label32.Name = "Label32"
         Label32.Size = New Size(177, 30)
         Label32.TabIndex = 135
@@ -749,7 +750,7 @@ Partial Class Configuration_centrale
         ' 
         Label33.AutoSize = True
         Label33.Font = New Font("Segoe UI", 13F)
-        Label33.Location = New Point(122, 340)
+        Label33.Location = New Point(114, 340)
         Label33.Name = "Label33"
         Label33.Size = New Size(179, 30)
         Label33.TabIndex = 134
@@ -759,7 +760,7 @@ Partial Class Configuration_centrale
         ' 
         Label22.AutoSize = True
         Label22.Font = New Font("Segoe UI", 13F)
-        Label22.Location = New Point(597, 219)
+        Label22.Location = New Point(597, 220)
         Label22.Name = "Label22"
         Label22.Size = New Size(184, 30)
         Label22.TabIndex = 133
@@ -769,7 +770,7 @@ Partial Class Configuration_centrale
         ' 
         Label23.AutoSize = True
         Label23.Font = New Font("Segoe UI", 13F)
-        Label23.Location = New Point(599, 174)
+        Label23.Location = New Point(597, 174)
         Label23.Name = "Label23"
         Label23.Size = New Size(182, 30)
         Label23.TabIndex = 132
@@ -779,7 +780,7 @@ Partial Class Configuration_centrale
         ' 
         Label24.AutoSize = True
         Label24.Font = New Font("Segoe UI", 13F)
-        Label24.Location = New Point(605, 129)
+        Label24.Location = New Point(597, 130)
         Label24.Name = "Label24"
         Label24.Size = New Size(177, 30)
         Label24.TabIndex = 131
@@ -789,7 +790,7 @@ Partial Class Configuration_centrale
         ' 
         Label25.AutoSize = True
         Label25.Font = New Font("Segoe UI", 13F)
-        Label25.Location = New Point(605, 84)
+        Label25.Location = New Point(597, 84)
         Label25.Name = "Label25"
         Label25.Size = New Size(179, 30)
         Label25.TabIndex = 130
@@ -939,7 +940,7 @@ Partial Class Configuration_centrale
         ' 
         Label34.AutoSize = True
         Label34.Font = New Font("Segoe UI", 13F)
-        Label34.Location = New Point(115, 215)
+        Label34.Location = New Point(114, 220)
         Label34.Name = "Label34"
         Label34.Size = New Size(184, 30)
         Label34.TabIndex = 99
@@ -957,7 +958,7 @@ Partial Class Configuration_centrale
         ' 
         Label7.AutoSize = True
         Label7.Font = New Font("Segoe UI", 13F)
-        Label7.Location = New Point(117, 170)
+        Label7.Location = New Point(114, 174)
         Label7.Name = "Label7"
         Label7.Size = New Size(182, 30)
         Label7.TabIndex = 97
@@ -967,7 +968,7 @@ Partial Class Configuration_centrale
         ' 
         Label8.AutoSize = True
         Label8.Font = New Font("Segoe UI", 13F)
-        Label8.Location = New Point(123, 125)
+        Label8.Location = New Point(114, 130)
         Label8.Name = "Label8"
         Label8.Size = New Size(177, 30)
         Label8.TabIndex = 96
@@ -977,7 +978,7 @@ Partial Class Configuration_centrale
         ' 
         Label9.AutoSize = True
         Label9.Font = New Font("Segoe UI", 13F)
-        Label9.Location = New Point(123, 80)
+        Label9.Location = New Point(114, 84)
         Label9.Name = "Label9"
         Label9.Size = New Size(179, 30)
         Label9.TabIndex = 95
@@ -1080,6 +1081,7 @@ Partial Class Configuration_centrale
         ' 
         ' btnModeDemarrage
         ' 
+        btnModeDemarrage.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         btnModeDemarrage.Location = New Point(815, 415)
         btnModeDemarrage.Name = "btnModeDemarrage"
         btnModeDemarrage.Size = New Size(203, 54)
@@ -1101,7 +1103,7 @@ Partial Class Configuration_centrale
         ' 
         Label73.AutoSize = True
         Label73.Font = New Font("Segoe UI", 13F)
-        Label73.Location = New Point(34, 226)
+        Label73.Location = New Point(34, 224)
         Label73.Name = "Label73"
         Label73.Size = New Size(291, 30)
         Label73.TabIndex = 384
@@ -1285,7 +1287,7 @@ Partial Class Configuration_centrale
         ' 
         Label18.AutoSize = True
         Label18.Font = New Font("Segoe UI", 13F)
-        Label18.Location = New Point(114, 417)
+        Label18.Location = New Point(34, 418)
         Label18.Name = "Label18"
         Label18.Size = New Size(197, 30)
         Label18.TabIndex = 167
@@ -1303,7 +1305,7 @@ Partial Class Configuration_centrale
         ' 
         Label29.AutoSize = True
         Label29.Font = New Font("Segoe UI", 13F)
-        Label29.Location = New Point(117, 372)
+        Label29.Location = New Point(34, 372)
         Label29.Name = "Label29"
         Label29.Size = New Size(194, 30)
         Label29.TabIndex = 165
@@ -1313,7 +1315,7 @@ Partial Class Configuration_centrale
         ' 
         Label41.AutoSize = True
         Label41.Font = New Font("Segoe UI", 13F)
-        Label41.Location = New Point(117, 327)
+        Label41.Location = New Point(34, 328)
         Label41.Name = "Label41"
         Label41.Size = New Size(194, 30)
         Label41.TabIndex = 164
@@ -1323,7 +1325,7 @@ Partial Class Configuration_centrale
         ' 
         Label44.AutoSize = True
         Label44.Font = New Font("Segoe UI", 13F)
-        Label44.Location = New Point(117, 282)
+        Label44.Location = New Point(34, 282)
         Label44.Name = "Label44"
         Label44.Size = New Size(196, 30)
         Label44.TabIndex = 163
@@ -1375,7 +1377,7 @@ Partial Class Configuration_centrale
         ' 
         Label19.AutoSize = True
         Label19.Font = New Font("Segoe UI", 13F)
-        Label19.Location = New Point(555, 181)
+        Label19.Location = New Point(555, 176)
         Label19.Name = "Label19"
         Label19.Size = New Size(188, 30)
         Label19.TabIndex = 150
@@ -1393,7 +1395,7 @@ Partial Class Configuration_centrale
         ' 
         Label26.AutoSize = True
         Label26.Font = New Font("Segoe UI", 13F)
-        Label26.Location = New Point(555, 136)
+        Label26.Location = New Point(555, 132)
         Label26.Name = "Label26"
         Label26.Size = New Size(188, 30)
         Label26.TabIndex = 148
@@ -1403,7 +1405,7 @@ Partial Class Configuration_centrale
         ' 
         Label27.AutoSize = True
         Label27.Font = New Font("Segoe UI", 13F)
-        Label27.Location = New Point(555, 91)
+        Label27.Location = New Point(555, 86)
         Label27.Name = "Label27"
         Label27.Size = New Size(188, 30)
         Label27.TabIndex = 147
@@ -1413,7 +1415,7 @@ Partial Class Configuration_centrale
         ' 
         Label28.AutoSize = True
         Label28.Font = New Font("Segoe UI", 13F)
-        Label28.Location = New Point(555, 46)
+        Label28.Location = New Point(555, 42)
         Label28.Name = "Label28"
         Label28.Size = New Size(188, 30)
         Label28.TabIndex = 146
@@ -1447,7 +1449,7 @@ Partial Class Configuration_centrale
         ' 
         Label42.AutoSize = True
         Label42.Font = New Font("Segoe UI", 13F)
-        Label42.Location = New Point(574, 359)
+        Label42.Location = New Point(555, 354)
         Label42.Name = "Label42"
         Label42.Size = New Size(235, 30)
         Label42.TabIndex = 139
@@ -1457,7 +1459,7 @@ Partial Class Configuration_centrale
         ' 
         Label43.AutoSize = True
         Label43.Font = New Font("Segoe UI", 13F)
-        Label43.Location = New Point(577, 313)
+        Label43.Location = New Point(555, 308)
         Label43.Name = "Label43"
         Label43.Size = New Size(232, 30)
         Label43.TabIndex = 138
@@ -1483,7 +1485,7 @@ Partial Class Configuration_centrale
         ' 
         Label45.AutoSize = True
         Label45.Font = New Font("Segoe UI", 13F)
-        Label45.Location = New Point(34, 181)
+        Label45.Location = New Point(34, 178)
         Label45.Name = "Label45"
         Label45.Size = New Size(294, 30)
         Label45.TabIndex = 133
@@ -1501,7 +1503,7 @@ Partial Class Configuration_centrale
         ' 
         Label46.AutoSize = True
         Label46.Font = New Font("Segoe UI", 13F)
-        Label46.Location = New Point(36, 138)
+        Label46.Location = New Point(34, 134)
         Label46.Name = "Label46"
         Label46.Size = New Size(292, 30)
         Label46.TabIndex = 131
@@ -1511,7 +1513,7 @@ Partial Class Configuration_centrale
         ' 
         Label47.AutoSize = True
         Label47.Font = New Font("Segoe UI", 13F)
-        Label47.Location = New Point(41, 93)
+        Label47.Location = New Point(34, 88)
         Label47.Name = "Label47"
         Label47.Size = New Size(287, 30)
         Label47.TabIndex = 130
@@ -1521,7 +1523,7 @@ Partial Class Configuration_centrale
         ' 
         Label48.AutoSize = True
         Label48.Font = New Font("Segoe UI", 13F)
-        Label48.Location = New Point(41, 43)
+        Label48.Location = New Point(34, 44)
         Label48.Name = "Label48"
         Label48.Size = New Size(281, 30)
         Label48.TabIndex = 129
@@ -1695,7 +1697,7 @@ Partial Class Configuration_centrale
         ' 
         Label58.AutoSize = True
         Label58.Font = New Font("Segoe UI", 13F)
-        Label58.Location = New Point(165, 472)
+        Label58.Location = New Point(165, 468)
         Label58.Name = "Label58"
         Label58.Size = New Size(317, 30)
         Label58.TabIndex = 183
@@ -1713,7 +1715,7 @@ Partial Class Configuration_centrale
         ' 
         Label59.AutoSize = True
         Label59.Font = New Font("Segoe UI", 13F)
-        Label59.Location = New Point(164, 427)
+        Label59.Location = New Point(164, 422)
         Label59.Name = "Label59"
         Label59.Size = New Size(317, 30)
         Label59.TabIndex = 181
@@ -1723,7 +1725,7 @@ Partial Class Configuration_centrale
         ' 
         Label60.AutoSize = True
         Label60.Font = New Font("Segoe UI", 13F)
-        Label60.Location = New Point(164, 382)
+        Label60.Location = New Point(164, 378)
         Label60.Name = "Label60"
         Label60.Size = New Size(317, 30)
         Label60.TabIndex = 180
@@ -1733,7 +1735,7 @@ Partial Class Configuration_centrale
         ' 
         Label61.AutoSize = True
         Label61.Font = New Font("Segoe UI", 13F)
-        Label61.Location = New Point(165, 333)
+        Label61.Location = New Point(164, 328)
         Label61.Name = "Label61"
         Label61.Size = New Size(317, 30)
         Label61.TabIndex = 179
@@ -1767,7 +1769,7 @@ Partial Class Configuration_centrale
         ' 
         Label52.AutoSize = True
         Label52.Font = New Font("Segoe UI", 13F)
-        Label52.Location = New Point(165, 272)
+        Label52.Location = New Point(165, 268)
         Label52.Name = "Label52"
         Label52.Size = New Size(319, 30)
         Label52.TabIndex = 172
@@ -1777,7 +1779,7 @@ Partial Class Configuration_centrale
         ' 
         Label53.AutoSize = True
         Label53.Font = New Font("Segoe UI", 13F)
-        Label53.Location = New Point(165, 227)
+        Label53.Location = New Point(165, 222)
         Label53.Name = "Label53"
         Label53.Size = New Size(319, 30)
         Label53.TabIndex = 171
@@ -1803,7 +1805,7 @@ Partial Class Configuration_centrale
         ' 
         Label54.AutoSize = True
         Label54.Font = New Font("Segoe UI", 13F)
-        Label54.Location = New Point(165, 169)
+        Label54.Location = New Point(165, 164)
         Label54.Name = "Label54"
         Label54.Size = New Size(318, 30)
         Label54.TabIndex = 167
@@ -1821,7 +1823,7 @@ Partial Class Configuration_centrale
         ' 
         Label55.AutoSize = True
         Label55.Font = New Font("Segoe UI", 13F)
-        Label55.Location = New Point(165, 121)
+        Label55.Location = New Point(165, 116)
         Label55.Name = "Label55"
         Label55.Size = New Size(318, 30)
         Label55.TabIndex = 165
@@ -1831,7 +1833,7 @@ Partial Class Configuration_centrale
         ' 
         Label56.AutoSize = True
         Label56.Font = New Font("Segoe UI", 13F)
-        Label56.Location = New Point(165, 76)
+        Label56.Location = New Point(165, 72)
         Label56.Name = "Label56"
         Label56.Size = New Size(322, 30)
         Label56.TabIndex = 164
@@ -1841,7 +1843,7 @@ Partial Class Configuration_centrale
         ' 
         Label57.AutoSize = True
         Label57.Font = New Font("Segoe UI", 13F)
-        Label57.Location = New Point(165, 31)
+        Label57.Location = New Point(165, 26)
         Label57.Name = "Label57"
         Label57.Size = New Size(318, 30)
         Label57.TabIndex = 163
@@ -1874,9 +1876,9 @@ Partial Class Configuration_centrale
         ' btnLire
         ' 
         btnLire.Font = New Font("Segoe UI", 13F)
-        btnLire.Location = New Point(297, 603)
+        btnLire.Location = New Point(297, 612)
         btnLire.Name = "btnLire"
-        btnLire.Size = New Size(123, 56)
+        btnLire.Size = New Size(120, 38)
         btnLire.TabIndex = 354
         btnLire.Text = "Lire"
         btnLire.UseVisualStyleBackColor = True
@@ -1884,9 +1886,9 @@ Partial Class Configuration_centrale
         ' btnEnregistrer
         ' 
         btnEnregistrer.Font = New Font("Segoe UI", 13F)
-        btnEnregistrer.Location = New Point(426, 603)
+        btnEnregistrer.Location = New Point(425, 612)
         btnEnregistrer.Name = "btnEnregistrer"
-        btnEnregistrer.Size = New Size(148, 56)
+        btnEnregistrer.Size = New Size(140, 38)
         btnEnregistrer.TabIndex = 355
         btnEnregistrer.Text = "Enregistrer"
         btnEnregistrer.UseVisualStyleBackColor = True
@@ -1894,9 +1896,9 @@ Partial Class Configuration_centrale
         ' btnFermer
         ' 
         btnFermer.Font = New Font("Segoe UI", 13F)
-        btnFermer.Location = New Point(581, 603)
+        btnFermer.Location = New Point(573, 612)
         btnFermer.Name = "btnFermer"
-        btnFermer.Size = New Size(123, 56)
+        btnFermer.Size = New Size(120, 38)
         btnFermer.TabIndex = 356
         btnFermer.Text = "Fermer"
         btnFermer.UseVisualStyleBackColor = True
@@ -1922,7 +1924,9 @@ Partial Class Configuration_centrale
         Controls.Add(btnLire)
         Controls.Add(TabControl1)
         Name = "Configuration_centrale"
-        Text = "Configuration centrale"
+        Text = "BETONIA — Configuration centrale"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         TabControl1.ResumeLayout(False)
         TabPage1.ResumeLayout(False)
         TabPage1.PerformLayout()

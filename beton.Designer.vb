@@ -32,15 +32,16 @@ Partial Class beton
         ' 
         ' Button1
         ' 
-        Button1.Location = New Point(12, 57)
+        Button1.Location = New Point(154, 72)
         Button1.Name = "Button1"
-        Button1.Size = New Size(403, 63)
+        Button1.Size = New Size(120, 32)
         Button1.TabIndex = 0
         Button1.Text = "Button1"
         Button1.UseVisualStyleBackColor = True
         ' 
         ' Button2
         ' 
+        Button2.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         Button2.Location = New Point(1334, 722)
         Button2.Name = "Button2"
         Button2.Size = New Size(403, 63)
@@ -50,15 +51,16 @@ Partial Class beton
         ' 
         ' Button3
         ' 
-        Button3.Location = New Point(30, 921)
+        Button3.Location = New Point(172, 936)
         Button3.Name = "Button3"
-        Button3.Size = New Size(403, 63)
+        Button3.Size = New Size(120, 32)
         Button3.TabIndex = 2
         Button3.Text = "Button3"
         Button3.UseVisualStyleBackColor = True
         ' 
         ' Button4
         ' 
+        Button4.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         Button4.Location = New Point(1324, 12)
         Button4.Name = "Button4"
         Button4.Size = New Size(403, 63)
@@ -68,6 +70,7 @@ Partial Class beton
         ' 
         ' Button5
         ' 
+        Button5.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         Button5.Location = New Point(1334, 820)
         Button5.Name = "Button5"
         Button5.Size = New Size(403, 63)
@@ -79,6 +82,7 @@ Partial Class beton
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(30, 12)
         Label21.Name = "Label21"
         Label21.Size = New Size(64, 28)
@@ -97,7 +101,9 @@ Partial Class beton
         Controls.Add(Button2)
         Controls.Add(Button1)
         Name = "beton"
-        Text = "beton"
+        Text = "BETONIA — beton"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

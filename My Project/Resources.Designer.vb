@@ -81,6 +81,16 @@ Namespace My.Resources
         End Property
         
         '''<summary>
+        '''  Recherche une ressource localisée de type System.Drawing.Icon (logo BETONIA).
+        '''</summary>
+        Friend ReadOnly Property LogoBetonia() As System.Drawing.Icon
+            Get
+                Dim obj As Object = ResourceManager.GetObject("LogoBetonia", resourceCulture)
+                Return CType(obj,System.Drawing.Icon)
+            End Get
+        End Property
+
+        '''<summary>
         '''  Recherche une ressource localisée de type System.Drawing.Bitmap.
         '''</summary>
         Friend ReadOnly Property malaxeur_marche() As System.Drawing.Bitmap

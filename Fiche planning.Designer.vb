@@ -53,6 +53,7 @@ Partial Class Fiche_planning
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(142, 28)
@@ -61,18 +62,18 @@ Partial Class Fiche_planning
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(767, 85)
+        btnActualiser.Location = New Point(692, 100)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(137, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 329
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnExportCSV
         ' 
-        btnExportCSV.Location = New Point(910, 85)
+        btnExportCSV.Location = New Point(820, 100)
         btnExportCSV.Name = "btnExportCSV"
-        btnExportCSV.Size = New Size(137, 61)
+        btnExportCSV.Size = New Size(140, 32)
         btnExportCSV.TabIndex = 328
         btnExportCSV.Text = "💾 Export CSV"
         btnExportCSV.UseVisualStyleBackColor = True
@@ -88,9 +89,9 @@ Partial Class Fiche_planning
         ' 
         ' btnImprimer
         ' 
-        btnImprimer.Location = New Point(624, 85)
+        btnImprimer.Location = New Point(564, 100)
         btnImprimer.Name = "btnImprimer"
-        btnImprimer.Size = New Size(137, 61)
+        btnImprimer.Size = New Size(120, 32)
         btnImprimer.TabIndex = 322
         btnImprimer.Text = "Imprimer"
         btnImprimer.UseVisualStyleBackColor = True
@@ -128,36 +129,36 @@ Partial Class Fiche_planning
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(481, 85)
+        btnModifier.Location = New Point(436, 100)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(137, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 315
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(338, 85)
+        RECHERCHE.Location = New Point(308, 100)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(137, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 314
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(195, 85)
+        btnSupprimer.Location = New Point(180, 100)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(137, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 313
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAujourdhui
         ' 
-        btnAujourdhui.Location = New Point(52, 85)
+        btnAujourdhui.Location = New Point(52, 100)
         btnAujourdhui.Name = "btnAujourdhui"
-        btnAujourdhui.Size = New Size(137, 61)
+        btnAujourdhui.Size = New Size(120, 32)
         btnAujourdhui.TabIndex = 312
         btnAujourdhui.Text = " Aujourd'hui"
         btnAujourdhui.UseVisualStyleBackColor = True
@@ -173,7 +174,7 @@ Partial Class Fiche_planning
         ' 
         lblTitreFiche.AutoSize = True
         lblTitreFiche.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        lblTitreFiche.Location = New Point(190, 9)
+        lblTitreFiche.Location = New Point(190, 12)
         lblTitreFiche.Name = "lblTitreFiche"
         lblTitreFiche.Size = New Size(93, 28)
         lblTitreFiche.TabIndex = 334
@@ -181,18 +182,18 @@ Partial Class Fiche_planning
         ' 
         ' btnJourMoins
         ' 
-        btnJourMoins.Location = New Point(277, 12)
+        btnJourMoins.Location = New Point(288, 16)
         btnJourMoins.Name = "btnJourMoins"
-        btnJourMoins.Size = New Size(55, 41)
+        btnJourMoins.Size = New Size(32, 32)
         btnJourMoins.TabIndex = 335
         btnJourMoins.Text = "◀"
         btnJourMoins.UseVisualStyleBackColor = True
         ' 
         ' btnJourPlus
         ' 
-        btnJourPlus.Location = New Point(594, 12)
+        btnJourPlus.Location = New Point(606, 16)
         btnJourPlus.Name = "btnJourPlus"
-        btnJourPlus.Size = New Size(55, 41)
+        btnJourPlus.Size = New Size(32, 32)
         btnJourPlus.TabIndex = 336
         btnJourPlus.Text = "▶"
         btnJourPlus.UseVisualStyleBackColor = True
@@ -295,7 +296,9 @@ Partial Class Fiche_planning
         Controls.Add(btnAujourdhui)
         Controls.Add(Label21)
         Name = "Fiche_planning"
-        Text = "Fiche planning"
+        Text = "BETONIA — Fiche planning"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

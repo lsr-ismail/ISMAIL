@@ -29,6 +29,7 @@ Partial Class Demandes_de_Dosage_de_Béton
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(297, 28)
@@ -42,7 +43,9 @@ Partial Class Demandes_de_Dosage_de_Béton
         ClientSize = New Size(1082, 723)
         Controls.Add(Label21)
         Name = "Demandes_de_Dosage_de_Béton"
-        Text = "Demandes de Dosage de Béton"
+        Text = "BETONIA — Demandes de Dosage de Béton"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

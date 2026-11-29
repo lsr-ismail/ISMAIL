@@ -67,27 +67,27 @@ Partial Class Normes
         ' 
         ' btnAjouteNorme
         ' 
-        btnAjouteNorme.Location = New Point(35, 41)
+        btnAjouteNorme.Location = New Point(35, 56)
         btnAjouteNorme.Name = "btnAjouteNorme"
-        btnAjouteNorme.Size = New Size(178, 61)
+        btnAjouteNorme.Size = New Size(120, 32)
         btnAjouteNorme.TabIndex = 211
         btnAjouteNorme.Text = "AJOUTER"
         btnAjouteNorme.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimeNorme
         ' 
-        btnSupprimeNorme.Location = New Point(223, 41)
+        btnSupprimeNorme.Location = New Point(163, 56)
         btnSupprimeNorme.Name = "btnSupprimeNorme"
-        btnSupprimeNorme.Size = New Size(178, 61)
+        btnSupprimeNorme.Size = New Size(120, 32)
         btnSupprimeNorme.TabIndex = 212
         btnSupprimeNorme.Text = "SUPRIME"
         btnSupprimeNorme.UseVisualStyleBackColor = True
         ' 
         ' btnEditeNorme
         ' 
-        btnEditeNorme.Location = New Point(594, 41)
+        btnEditeNorme.Location = New Point(291, 56)
         btnEditeNorme.Name = "btnEditeNorme"
-        btnEditeNorme.Size = New Size(178, 61)
+        btnEditeNorme.Size = New Size(120, 32)
         btnEditeNorme.TabIndex = 214
         btnEditeNorme.Text = "EDITE"
         btnEditeNorme.UseVisualStyleBackColor = True
@@ -172,9 +172,9 @@ Partial Class Normes
         ' 
         ' btnImprimerNorme
         ' 
-        btnImprimerNorme.Location = New Point(633, 108)
+        btnImprimerNorme.Location = New Point(662, 122)
         btnImprimerNorme.Name = "btnImprimerNorme"
-        btnImprimerNorme.Size = New Size(178, 61)
+        btnImprimerNorme.Size = New Size(120, 32)
         btnImprimerNorme.TabIndex = 227
         btnImprimerNorme.Text = "Imprimer"
         btnImprimerNorme.UseVisualStyleBackColor = True
@@ -182,7 +182,7 @@ Partial Class Normes
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(35, 125)
+        Label1.Location = New Point(32, 124)
         Label1.Name = "Label1"
         Label1.Size = New Size(136, 20)
         Label1.TabIndex = 228
@@ -191,7 +191,7 @@ Partial Class Normes
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(35, 158)
+        Label2.Location = New Point(35, 160)
         Label2.Name = "Label2"
         Label2.Size = New Size(138, 20)
         Label2.TabIndex = 229
@@ -200,7 +200,7 @@ Partial Class Normes
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(35, 191)
+        Label3.Location = New Point(32, 190)
         Label3.Name = "Label3"
         Label3.Size = New Size(136, 20)
         Label3.TabIndex = 230
@@ -218,7 +218,7 @@ Partial Class Normes
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(35, 257)
+        Label5.Location = New Point(32, 256)
         Label5.Name = "Label5"
         Label5.Size = New Size(68, 20)
         Label5.TabIndex = 232
@@ -227,7 +227,7 @@ Partial Class Normes
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(35, 290)
+        Label4.Location = New Point(32, 290)
         Label4.Name = "Label4"
         Label4.Size = New Size(64, 20)
         Label4.TabIndex = 233
@@ -236,7 +236,7 @@ Partial Class Normes
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(37, 323)
+        Label12.Location = New Point(32, 322)
         Label12.Name = "Label12"
         Label12.Size = New Size(65, 20)
         Label12.TabIndex = 234
@@ -245,7 +245,7 @@ Partial Class Normes
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(35, 356)
+        Label11.Location = New Point(32, 356)
         Label11.Name = "Label11"
         Label11.Size = New Size(67, 20)
         Label11.TabIndex = 235
@@ -254,7 +254,7 @@ Partial Class Normes
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(37, 389)
+        Label10.Location = New Point(32, 388)
         Label10.Name = "Label10"
         Label10.Size = New Size(66, 20)
         Label10.TabIndex = 236
@@ -263,18 +263,18 @@ Partial Class Normes
         ' 
         ' btnNouveauNorme
         ' 
-        btnNouveauNorme.Location = New Point(633, 175)
+        btnNouveauNorme.Location = New Point(633, 190)
         btnNouveauNorme.Name = "btnNouveauNorme"
-        btnNouveauNorme.Size = New Size(178, 61)
+        btnNouveauNorme.Size = New Size(120, 32)
         btnNouveauNorme.TabIndex = 239
         btnNouveauNorme.Text = "Nouveau"
         btnNouveauNorme.UseVisualStyleBackColor = True
         ' 
         ' btnActualiserNormeme
         ' 
-        btnActualiserNormeme.Location = New Point(633, 242)
+        btnActualiserNormeme.Location = New Point(662, 256)
         btnActualiserNormeme.Name = "btnActualiserNormeme"
-        btnActualiserNormeme.Size = New Size(178, 61)
+        btnActualiserNormeme.Size = New Size(120, 32)
         btnActualiserNormeme.TabIndex = 240
         btnActualiserNormeme.Text = "Actualiser"
         btnActualiserNormeme.UseVisualStyleBackColor = True
@@ -283,6 +283,7 @@ Partial Class Normes
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(81, 28)
@@ -291,9 +292,9 @@ Partial Class Normes
         ' 
         ' btnRechercheNorme
         ' 
-        btnRechercheNorme.Location = New Point(845, 175)
+        btnRechercheNorme.Location = New Point(761, 190)
         btnRechercheNorme.Name = "btnRechercheNorme"
-        btnRechercheNorme.Size = New Size(178, 61)
+        btnRechercheNorme.Size = New Size(120, 32)
         btnRechercheNorme.TabIndex = 242
         btnRechercheNorme.Text = "Recherche"
         btnRechercheNorme.UseVisualStyleBackColor = True
@@ -331,7 +332,9 @@ Partial Class Normes
         Controls.Add(btnSupprimeNorme)
         Controls.Add(btnAjouteNorme)
         Name = "Normes"
-        Text = "Normes"
+        Text = "BETONIA — Normes"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridViewNormes, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

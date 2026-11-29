@@ -1593,7 +1593,8 @@ Partial Class Synoptique
         Controls.Add(PictureBox12)
         Controls.Add(lbcmpgacherst)
         Name = "Synoptique"
-        Text = "Accueil"
+        Text = "BETONIA — Accueil"
+        Icon = My.Resources.LogoBetonia
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox3, ComponentModel.ISupportInitialize).EndInit()

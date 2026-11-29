@@ -50,9 +50,9 @@ Partial Class ListedeBL
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(689, 71)
+        btnActualiser.Location = New Point(633, 86)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(178, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 306
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
@@ -60,7 +60,7 @@ Partial Class ListedeBL
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(60, 145)
+        Label1.Location = New Point(60, 142)
         Label1.Name = "Label1"
         Label1.Size = New Size(44, 20)
         Label1.TabIndex = 294
@@ -68,9 +68,9 @@ Partial Class ListedeBL
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(873, 71)
+        Imprimer.Location = New Point(761, 86)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(178, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 293
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -109,27 +109,27 @@ Partial Class ListedeBL
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(505, 71)
+        RECHERCHE.Location = New Point(505, 86)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(178, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 279
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnFinMoins
         ' 
-        btnFinMoins.Location = New Point(311, 101)
+        btnFinMoins.Location = New Point(312, 102)
         btnFinMoins.Name = "btnFinMoins"
-        btnFinMoins.Size = New Size(34, 34)
+        btnFinMoins.Size = New Size(32, 32)
         btnFinMoins.TabIndex = 322
         btnFinMoins.Text = "-"
         btnFinMoins.UseVisualStyleBackColor = True
         ' 
         ' btnFinPlus
         ' 
-        btnFinPlus.Location = New Point(60, 101)
+        btnFinPlus.Location = New Point(61, 102)
         btnFinPlus.Name = "btnFinPlus"
-        btnFinPlus.Size = New Size(34, 34)
+        btnFinPlus.Size = New Size(32, 32)
         btnFinPlus.TabIndex = 321
         btnFinPlus.Text = "+"
         btnFinPlus.UseVisualStyleBackColor = True
@@ -143,18 +143,18 @@ Partial Class ListedeBL
         ' 
         ' btnDebutMoins
         ' 
-        btnDebutMoins.Location = New Point(311, 64)
+        btnDebutMoins.Location = New Point(312, 65)
         btnDebutMoins.Name = "btnDebutMoins"
-        btnDebutMoins.Size = New Size(34, 34)
+        btnDebutMoins.Size = New Size(32, 32)
         btnDebutMoins.TabIndex = 325
         btnDebutMoins.Text = "-"
         btnDebutMoins.UseVisualStyleBackColor = True
         ' 
         ' btnDebutPlus
         ' 
-        btnDebutPlus.Location = New Point(60, 64)
+        btnDebutPlus.Location = New Point(61, 65)
         btnDebutPlus.Name = "btnDebutPlus"
-        btnDebutPlus.Size = New Size(34, 34)
+        btnDebutPlus.Size = New Size(32, 32)
         btnDebutPlus.TabIndex = 324
         btnDebutPlus.Text = "+"
         btnDebutPlus.UseVisualStyleBackColor = True
@@ -185,7 +185,9 @@ Partial Class ListedeBL
         Controls.Add(txtCodeCamion)
         Controls.Add(RECHERCHE)
         Name = "ListedeBL"
-        Text = "ListedeBL"
+        Text = "BETONIA — ListedeBL"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

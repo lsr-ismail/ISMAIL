@@ -97,7 +97,7 @@ Partial Class Factures
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(75, 361)
+        Label7.Location = New Point(75, 360)
         Label7.Name = "Label7"
         Label7.Size = New Size(81, 20)
         Label7.TabIndex = 309
@@ -106,7 +106,7 @@ Partial Class Factures
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(77, 328)
+        Label9.Location = New Point(75, 326)
         Label9.Name = "Label9"
         Label9.Size = New Size(86, 20)
         Label9.TabIndex = 303
@@ -115,7 +115,7 @@ Partial Class Factures
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(80, 295)
+        Label10.Location = New Point(75, 294)
         Label10.Name = "Label10"
         Label10.Size = New Size(103, 20)
         Label10.TabIndex = 302
@@ -124,7 +124,7 @@ Partial Class Factures
         ' AdresseClient
         ' 
         AdresseClient.AutoSize = True
-        AdresseClient.Location = New Point(80, 229)
+        AdresseClient.Location = New Point(80, 214)
         AdresseClient.Name = "AdresseClient"
         AdresseClient.Size = New Size(84, 20)
         AdresseClient.TabIndex = 300
@@ -133,7 +133,7 @@ Partial Class Factures
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(82, 163)
+        Label5.Location = New Point(82, 164)
         Label5.Name = "Label5"
         Label5.Size = New Size(92, 20)
         Label5.TabIndex = 298
@@ -142,7 +142,7 @@ Partial Class Factures
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(88, 97)
+        Label6.Location = New Point(75, 98)
         Label6.Name = "Label6"
         Label6.Size = New Size(73, 20)
         Label6.TabIndex = 297
@@ -186,18 +186,18 @@ Partial Class Factures
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(304, 12)
+        btnSupprimer.Location = New Point(244, 14)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(178, 37)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 278
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(116, 12)
+        btnNouveau.Location = New Point(116, 14)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(178, 37)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 277
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -215,6 +215,7 @@ Partial Class Factures
         ' Label13
         ' 
         Label13.AutoSize = True
+        Label13.Visible = False
         Label13.Location = New Point(48, 9)
         Label13.Name = "Label13"
         Label13.Size = New Size(62, 20)
@@ -224,7 +225,7 @@ Partial Class Factures
         ' DataGridViewLignes
         ' 
         DataGridViewLignes.AllowUserToAddRows = False
-        DataGridViewLignes.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridViewLignes.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Bottom
         DataGridViewLignes.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridViewLignes.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridViewLignes.Location = New Point(117, 566)
@@ -253,7 +254,7 @@ Partial Class Factures
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(80, 262)
+        Label1.Location = New Point(75, 260)
         Label1.Name = "Label1"
         Label1.Size = New Size(47, 20)
         Label1.TabIndex = 316
@@ -262,7 +263,7 @@ Partial Class Factures
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(75, 460)
+        Label2.Location = New Point(75, 456)
         Label2.Name = "Label2"
         Label2.Size = New Size(88, 20)
         Label2.TabIndex = 322
@@ -278,7 +279,7 @@ Partial Class Factures
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(73, 427)
+        Label3.Location = New Point(73, 424)
         Label3.Name = "Label3"
         Label3.Size = New Size(96, 20)
         Label3.TabIndex = 320
@@ -287,7 +288,7 @@ Partial Class Factures
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(75, 394)
+        Label11.Location = New Point(73, 390)
         Label11.Name = "Label11"
         Label11.Size = New Size(84, 20)
         Label11.TabIndex = 319
@@ -310,7 +311,7 @@ Partial Class Factures
         ' Label16
         ' 
         Label16.AutoSize = True
-        Label16.Location = New Point(76, 493)
+        Label16.Location = New Point(75, 490)
         Label16.Name = "Label16"
         Label16.Size = New Size(57, 20)
         Label16.TabIndex = 324
@@ -325,18 +326,18 @@ Partial Class Factures
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(676, 51)
+        btnActualiser.Location = New Point(392, 54)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(178, 37)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 334
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnMarquerRegle
         ' 
-        btnMarquerRegle.Location = New Point(494, 51)
+        btnMarquerRegle.Location = New Point(244, 54)
         btnMarquerRegle.Name = "btnMarquerRegle"
-        btnMarquerRegle.Size = New Size(178, 37)
+        btnMarquerRegle.Size = New Size(140, 32)
         btnMarquerRegle.TabIndex = 333
         btnMarquerRegle.Text = "MarquerRegle"
         btnMarquerRegle.UseVisualStyleBackColor = True
@@ -398,7 +399,7 @@ Partial Class Factures
         ' Label21
         ' 
         Label21.AutoSize = True
-        Label21.Location = New Point(591, 323)
+        Label21.Location = New Point(591, 321)
         Label21.Name = "Label21"
         Label21.Size = New Size(124, 20)
         Label21.TabIndex = 342
@@ -407,7 +408,7 @@ Partial Class Factures
         ' Label22
         ' 
         Label22.AutoSize = True
-        Label22.Location = New Point(591, 159)
+        Label22.Location = New Point(586, 160)
         Label22.Name = "Label22"
         Label22.Size = New Size(93, 20)
         Label22.TabIndex = 341
@@ -416,7 +417,7 @@ Partial Class Factures
         ' Label24
         ' 
         Label24.AutoSize = True
-        Label24.Location = New Point(87, 529)
+        Label24.Location = New Point(73, 522)
         Label24.Name = "Label24"
         Label24.Size = New Size(68, 20)
         Label24.TabIndex = 339
@@ -447,7 +448,7 @@ Partial Class Factures
         ' Label25
         ' 
         Label25.AutoSize = True
-        Label25.Location = New Point(82, 193)
+        Label25.Location = New Point(82, 196)
         Label25.Name = "Label25"
         Label25.Size = New Size(107, 20)
         Label25.TabIndex = 361
@@ -456,7 +457,7 @@ Partial Class Factures
         ' Label15
         ' 
         Label15.AutoSize = True
-        Label15.Location = New Point(86, 126)
+        Label15.Location = New Point(73, 126)
         Label15.Name = "Label15"
         Label15.Size = New Size(114, 20)
         Label15.TabIndex = 363
@@ -500,7 +501,7 @@ Partial Class Factures
         ' Label23
         ' 
         Label23.AutoSize = True
-        Label23.Location = New Point(586, 130)
+        Label23.Location = New Point(586, 126)
         Label23.Name = "Label23"
         Label23.Size = New Size(95, 20)
         Label23.TabIndex = 371
@@ -516,7 +517,7 @@ Partial Class Factures
         ' Label26
         ' 
         Label26.AutoSize = True
-        Label26.Location = New Point(588, 97)
+        Label26.Location = New Point(586, 94)
         Label26.Name = "Label26"
         Label26.Size = New Size(120, 20)
         Label26.TabIndex = 369
@@ -602,7 +603,7 @@ Partial Class Factures
         ' Label19
         ' 
         Label19.AutoSize = True
-        Label19.Location = New Point(587, 196)
+        Label19.Location = New Point(586, 192)
         Label19.Name = "Label19"
         Label19.Size = New Size(107, 20)
         Label19.TabIndex = 383
@@ -618,7 +619,7 @@ Partial Class Factures
         ' Label27
         ' 
         Label27.AutoSize = True
-        Label27.Location = New Point(592, 225)
+        Label27.Location = New Point(592, 226)
         Label27.Name = "Label27"
         Label27.Size = New Size(118, 20)
         Label27.TabIndex = 381
@@ -633,27 +634,27 @@ Partial Class Factures
         ' 
         ' btnEnregistrer
         ' 
-        btnEnregistrer.Location = New Point(116, 51)
+        btnEnregistrer.Location = New Point(116, 54)
         btnEnregistrer.Name = "btnEnregistrer"
-        btnEnregistrer.Size = New Size(178, 37)
+        btnEnregistrer.Size = New Size(120, 32)
         btnEnregistrer.TabIndex = 384
         btnEnregistrer.Text = "Enregistrer"
         btnEnregistrer.UseVisualStyleBackColor = True
         ' 
         ' btnValider
         ' 
-        btnValider.Location = New Point(494, 12)
+        btnValider.Location = New Point(372, 14)
         btnValider.Name = "btnValider"
-        btnValider.Size = New Size(178, 37)
+        btnValider.Size = New Size(120, 32)
         btnValider.TabIndex = 385
         btnValider.Text = "Valider"
         btnValider.UseVisualStyleBackColor = True
         ' 
         ' btnImprimer
         ' 
-        btnImprimer.Location = New Point(676, 12)
+        btnImprimer.Location = New Point(500, 14)
         btnImprimer.Name = "btnImprimer"
-        btnImprimer.Size = New Size(178, 37)
+        btnImprimer.Size = New Size(120, 32)
         btnImprimer.TabIndex = 386
         btnImprimer.Text = "Imprimer"
         btnImprimer.UseVisualStyleBackColor = True
@@ -728,7 +729,9 @@ Partial Class Factures
         Controls.Add(btnSupprimer)
         Controls.Add(btnNouveau)
         Name = "Factures"
-        Text = "Factures"
+        Text = "BETONIA — Factures"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridViewFactures, ComponentModel.ISupportInitialize).EndInit()
         CType(DataGridViewLignes, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)

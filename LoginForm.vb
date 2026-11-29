@@ -26,7 +26,7 @@ Public Class LoginForm
         ChargerUtilisateursCombo()
         ' Afficher nom societe dans le titre
         If SocieteNom <> "" Then
-            Me.Text = "Connexion — " & SocieteNom
+            Me.Text = "BETONIA — Connexion — " & SocieteNom
         End If
     End Sub
     ' ═══════════════════════════════════════════════════════════════

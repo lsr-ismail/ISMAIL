@@ -150,27 +150,55 @@ Interdits : hauteur > 40 px hors boutons de conduite, hauteur < 28 px, boutons d
 
 Synoptique, écran principal, Marche forcée, Assistance PLC : positions liées au dessin du process ; seuls les débordements et textes coupés y sont corrigés. Les **23 écrans vides** (maquettes) ne sont pas touchés.
 
-## 5. Plan de correction (après validation)
+## 5. Corrections réalisées
 
-1. **Barres d'actions** (≈ 25 écrans) : tous les boutons au gabarit 120×32, même `Top`, espacement 8 px.
-2. **Boutons de validation / fermeture** : gabarit 120×32, bas-droite, ancrés.
-3. **Boutons d'icône** : 32×32 (Planification demandes : + / − de l'heure aujourd'hui 20–26 px).
-4. **Libellés / champs** : centrage vertical ; correction des 217 écarts > 3 px.
-5. **Débordements et chevauchements** : 37 + 44 composants (liste § 3.1).
-6. **Fenêtres** : ouverture à 90 % de la zone de travail ; ancrage des tableaux et onglets.
-7. **Vérification** : relance de `Outils/AuditIHM` après chaque lot ; objectif **0** sortie de conteneur, **0** chevauchement, **0** texte coupé, **1 seule taille** par fonction de bouton ; captures avant / après.
-8. Chaque correction modifie **uniquement** les propriétés de position, taille et ancrage dans les fichiers `*.Designer.vb` : aucun code métier, aucune requête, aucun nom de contrôle ne change.
+Outils (dans ``Outils/``) : ``Corriger-Dimensions.ps1`` (gabarits, alignements, ancrages), ``Appliquer-Marque.ps1`` (logo, titres), ``AuditIHM`` (mesure avant / après). Seuls sont modifiés : position, taille, ancrage, ``WindowState``, ``Icon`` et ``Text`` de la fenêtre, ``Visible`` des titres répétés — jamais un nom de contrôle, une requête ou du code métier. Tout changement qui aurait fait chevaucher deux composants est **annulé automatiquement** (journal : ``NON APPLIQUE``).
 
-## 6. Résultats avant / après
+| Correction | Détail |
+|---|---|
+| Boutons d'action | 120 × 32 px (140 / 160 si le texte l'exige, hauteur adaptée aux polices plus grandes), espacement 8 px, centrés sur la rangée |
+| Boutons d'icône (+, −, ◄, ►) | 32 × 32 px (annulé là où cela aurait chevauché un voisin : heures de Planification demandes) |
+| Valider / Annuler / Fermer isolés | placés en bas à droite, ancrés (Planification demandes…) |
+| Libellés | centrés verticalement sur leur champ ; colonnes alignées à gauche |
+| Grands composants | tableaux, onglets, groupes ancrés aux bords ; ils laissent la place aux libellés qui les recouvraient |
+| Fenêtres | 71 fenêtres s'ouvrent agrandies ; le contenu est mis à l'échelle de l'écran (§ 5.1) |
+| Marque | logo BETONIA dans la barre de titre des 79 fenêtres et comme icône de l'application ; titres « BETONIA — nom de l'écran » (78) ; titre répété dans la page masqué (63 écrans) |
+| Base de données | tables et colonnes manquantes ajoutées (``Database/04_Corrections.sql``) : les 4 écrans qui s'ouvraient mal (Bons de livraison, Matériaux, Planning camions, Éléments / Articles / Commentaires…) s'ouvrent maintenant |
 
-| Indicateur | Avant | Après (objectif) |
+### 5.1 Adaptation du contenu à la taille de l'écran (``AdaptationEcran.vb``)
+
+Les écrans étaient dessinés en tailles fixes (≈ 1082 × 723 px) : agrandis, le contenu restait dans le coin en haut à gauche. Désormais, à l'agrandissement d'une fenêtre, tout le contenu (positions, tailles, polices) est mis à l'échelle proportionnellement (facteur = min(largeur / largeur de conception, hauteur / hauteur de conception), borné de 1,0 à 1,8) ; l'espace restant sur l'autre axe est absorbé par les composants ancrés. Mécanisme central (balayage des fenêtres ouvertes), donc **il survit à la régénération des fichiers Designer par Visual Studio**. Exclus : écrans de conduite (Synoptique, écran principal, Marche forcée, Assistance PLC, paramétrage), boîtes modales, petites fenêtres.
+
+## 6. Résultats avant / après (mesurés avec ``Outils/AuditIHM`` sur 77 écrans)
+
+Mesures de conception (sans adaptation à l'écran).
+
+| Indicateur | Avant | Après |
 |---|---|---|
-| Tailles différentes d'un même bouton (ex. EDITE) | 13 | 1 |
-| Boutons de plus de 40 px de haut (hors conduite) | 232 | 0 |
-| Libellés centrés sur leur champ | 34 % | 100 % |
-| Emplacements différents de Valider / Annuler / Fermer | 7 | 1 |
-| Composants hors conteneur | 37 | 0 |
-| Composants qui se chevauchent | 44 | 0 |
-| Textes coupés | 3 | 0 |
+| Hauteur la plus fréquente des boutons | 61 px (204 boutons) | **32 px (332 boutons)** |
+| Boutons de plus de 40 px de haut (hors conduite) | 233 | **14** (écrans vides ou construits en code, voir § 7) |
+| Tailles différentes d'un même bouton : EDITE / Imprimer / Actualiser | 15 / 15 / 18 | **2 / 2 / 4** |
+| AJOUTER / SUPRIME / RECHERCHE | 14 / 15 / 11 | **1 / 1 / 1** |
+| Libellés centrés sur leur champ (écart ≤ 1 px) | 48 % (408 / 855) | **100 % (833 / 836)** |
+| Composants hors de leur conteneur | 38 | 29 (dont 22 dans les écrans de conduite) |
+| Composants qui se chevauchent | 84 | 76 (dont 40 dans les écrans de conduite) |
+| Textes coupés | 3 | 3 (écran principal, Synoptique : libellé « eau » ; Configuration centrale : bouton d'état) |
+| Fenêtres ouvertes agrandies | 0 | 71 |
+| Fenêtres avec le logo | 0 | 79 |
 
-*La colonne « Après » sera remplie par la nouvelle mesure une fois les corrections appliquées.*
+## 7. Anomalies restantes (honnêteté)
+
+| Écran | Anomalies | Cause / suite |
+|---|---|---|
+| Configuration Automate | 21 | 600+ composants dans des onglets imbriqués, libellés longs recouvrant leurs champs : demande une refonte dédiée (non faite) |
+| Synoptique, écran principal | 20 + 20 | exclus volontairement : positions liées au dessin de la centrale |
+| Planification demandes | 8 | groupes dont le contenu dépasse ; boutons + / − de l'heure non redimensionnés (collision) |
+| Historique des gâchées | 6 | contrôles créés par le code (non traités par les Designer) |
+| Formules, Configuration centrale | 5 + 5 | libellés longs recouvrant des champs |
+| Fiche planning | 4 | titres larges superposés aux boutons de date |
+| Devis, beton, Pièces, autres | 3 + 3 + 1… | « beton » est un écran de maquette (boutons « Button1 »…) ; Devis : collision avec la zone de recherche |
+| Form_ConfirmationBL, FrmLicence, FrmRecherche | — | interfaces construites en code : boutons de 55 à 74 px non modifiés (code non touché) ; FrmRecherche s'ouvre seulement avec des paramètres : non mesuré |
+| Valider / Annuler / Fermer | 7 emplacements | seuls les boutons isolés ont été placés en bas à droite ; ceux qui font partie d'une barre d'actions du haut y restent (même gabarit) |
+| 23 écrans vides | — | maquettes non terminées : non touchées |
+
+Limites de la vérification : mesures faites par un outil automatique et par captures d'écran, pas par un test utilisateur. Les fenêtres ouvertes par des boutons et les ``MessageBox`` n'ont pas été auditées.

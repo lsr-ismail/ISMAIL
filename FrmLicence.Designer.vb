@@ -42,9 +42,9 @@ Partial Class FrmLicence
         ' btnActiver
         ' 
         btnActiver.Font = New Font("Segoe UI Historic", 16.2F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnActiver.Location = New Point(12, 227)
+        btnActiver.Location = New Point(12, 242)
         btnActiver.Name = "btnActiver"
-        btnActiver.Size = New Size(161, 74)
+        btnActiver.Size = New Size(120, 43)
         btnActiver.TabIndex = 3
         btnActiver.Text = "Activer"
         btnActiver.UseVisualStyleBackColor = True
@@ -52,9 +52,9 @@ Partial Class FrmLicence
         ' btnQuitter
         ' 
         btnQuitter.Font = New Font("Segoe UI Historic", 16.2F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnQuitter.Location = New Point(241, 227)
+        btnQuitter.Location = New Point(140, 242)
         btnQuitter.Name = "btnQuitter"
-        btnQuitter.Size = New Size(161, 74)
+        btnQuitter.Size = New Size(120, 43)
         btnQuitter.TabIndex = 6
         btnQuitter.Text = "Quitter"
         btnQuitter.UseVisualStyleBackColor = True
@@ -108,7 +108,8 @@ Partial Class FrmLicence
         Controls.Add(txtCodeActivation)
         Controls.Add(btnActiver)
         Name = "FrmLicence"
-        Text = "FrmLicence"
+        Text = "BETONIA — FrmLicence"
+        Icon = My.Resources.LogoBetonia
         ResumeLayout(False)
         PerformLayout()
     End Sub

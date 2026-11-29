@@ -70,6 +70,7 @@ Partial Class Assistance___PLC
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(156, 28)
@@ -477,7 +478,8 @@ Partial Class Assistance___PLC
         Controls.Add(btnConnecter)
         Controls.Add(Label21)
         Name = "Assistance___PLC"
-        Text = "Assistance PLC"
+        Text = "BETONIA — Assistance PLC"
+        Icon = My.Resources.LogoBetonia
         ResumeLayout(False)
         PerformLayout()
     End Sub

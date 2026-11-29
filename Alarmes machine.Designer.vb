@@ -44,9 +44,9 @@ Partial Class Alarmes_machine
         ' btnDebutMoins
         ' 
         btnDebutMoins.Font = New Font("Segoe UI", 13F)
-        btnDebutMoins.Location = New Point(711, 19)
+        btnDebutMoins.Location = New Point(722, 24)
         btnDebutMoins.Name = "btnDebutMoins"
-        btnDebutMoins.Size = New Size(55, 41)
+        btnDebutMoins.Size = New Size(32, 32)
         btnDebutMoins.TabIndex = 342
         btnDebutMoins.Text = "▶"
         btnDebutMoins.UseVisualStyleBackColor = True
@@ -54,9 +54,9 @@ Partial Class Alarmes_machine
         ' btnDebutPlus
         ' 
         btnDebutPlus.Font = New Font("Segoe UI", 13F)
-        btnDebutPlus.Location = New Point(422, 16)
+        btnDebutPlus.Location = New Point(434, 20)
         btnDebutPlus.Name = "btnDebutPlus"
-        btnDebutPlus.Size = New Size(55, 41)
+        btnDebutPlus.Size = New Size(32, 32)
         btnDebutPlus.TabIndex = 341
         btnDebutPlus.Text = "◀"
         btnDebutPlus.UseVisualStyleBackColor = True
@@ -72,9 +72,9 @@ Partial Class Alarmes_machine
         ' btnActualiser
         ' 
         btnActualiser.Font = New Font("Segoe UI", 13F)
-        btnActualiser.Location = New Point(133, 87)
+        btnActualiser.Location = New Point(140, 103)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(115, 61)
+        btnActualiser.Size = New Size(120, 38)
         btnActualiser.TabIndex = 339
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
@@ -113,9 +113,9 @@ Partial Class Alarmes_machine
         ' btnInstantane
         ' 
         btnInstantane.Font = New Font("Segoe UI", 13F)
-        btnInstantane.Location = New Point(254, 87)
+        btnInstantane.Location = New Point(268, 103)
         btnInstantane.Name = "btnInstantane"
-        btnInstantane.Size = New Size(141, 61)
+        btnInstantane.Size = New Size(140, 38)
         btnInstantane.TabIndex = 337
         btnInstantane.Text = " Aujourd'hui"
         btnInstantane.UseVisualStyleBackColor = True
@@ -123,9 +123,9 @@ Partial Class Alarmes_machine
         ' btnFinMoins
         ' 
         btnFinMoins.Font = New Font("Segoe UI", 13F)
-        btnFinMoins.Location = New Point(361, 16)
+        btnFinMoins.Location = New Point(372, 20)
         btnFinMoins.Name = "btnFinMoins"
-        btnFinMoins.Size = New Size(55, 41)
+        btnFinMoins.Size = New Size(32, 32)
         btnFinMoins.TabIndex = 345
         btnFinMoins.Text = "▶"
         btnFinMoins.UseVisualStyleBackColor = True
@@ -133,9 +133,9 @@ Partial Class Alarmes_machine
         ' btnFinPlus
         ' 
         btnFinPlus.Font = New Font("Segoe UI", 13F)
-        btnFinPlus.Location = New Point(72, 16)
+        btnFinPlus.Location = New Point(84, 20)
         btnFinPlus.Name = "btnFinPlus"
-        btnFinPlus.Size = New Size(55, 41)
+        btnFinPlus.Size = New Size(32, 32)
         btnFinPlus.TabIndex = 344
         btnFinPlus.Text = "◀"
         btnFinPlus.UseVisualStyleBackColor = True
@@ -151,9 +151,9 @@ Partial Class Alarmes_machine
         ' btnImprimerTout
         ' 
         btnImprimerTout.Font = New Font("Segoe UI", 13F)
-        btnImprimerTout.Location = New Point(12, 87)
+        btnImprimerTout.Location = New Point(12, 103)
         btnImprimerTout.Name = "btnImprimerTout"
-        btnImprimerTout.Size = New Size(115, 61)
+        btnImprimerTout.Size = New Size(120, 38)
         btnImprimerTout.TabIndex = 346
         btnImprimerTout.Text = "Imprimer"
         btnImprimerTout.UseVisualStyleBackColor = True
@@ -178,9 +178,9 @@ Partial Class Alarmes_machine
         ' btnModifier
         ' 
         btnModifier.Font = New Font("Segoe UI", 13F)
-        btnModifier.Location = New Point(649, 111)
+        btnModifier.Location = New Point(564, 103)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(178, 37)
+        btnModifier.Size = New Size(120, 38)
         btnModifier.TabIndex = 348
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
@@ -188,9 +188,9 @@ Partial Class Alarmes_machine
         ' btexpcsv
         ' 
         btexpcsv.Font = New Font("Segoe UI", 13F)
-        btexpcsv.Location = New Point(410, 111)
+        btexpcsv.Location = New Point(416, 103)
         btexpcsv.Name = "btexpcsv"
-        btexpcsv.Size = New Size(178, 37)
+        btexpcsv.Size = New Size(140, 38)
         btexpcsv.TabIndex = 350
         btexpcsv.Text = "EXPORT CSV"
         btexpcsv.UseVisualStyleBackColor = True
@@ -215,7 +215,9 @@ Partial Class Alarmes_machine
         Controls.Add(DataGridView1)
         Controls.Add(btnInstantane)
         Name = "Alarmes_machine"
-        Text = "Alarmes machine"
+        Text = "BETONIA — Alarmes machine"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

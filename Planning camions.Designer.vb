@@ -65,6 +65,7 @@ Partial Class Planning_camions
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(168, 28)
@@ -82,18 +83,18 @@ Partial Class Planning_camions
         ' 
         ' btnImprimer
         ' 
-        btnImprimer.Location = New Point(575, 28)
+        btnImprimer.Location = New Point(394, 50)
         btnImprimer.Name = "btnImprimer"
-        btnImprimer.Size = New Size(178, 61)
+        btnImprimer.Size = New Size(120, 32)
         btnImprimer.TabIndex = 402
         btnImprimer.Text = "Imprimer"
         btnImprimer.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(773, 28)
+        btnNouveau.Location = New Point(522, 50)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(146, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 401
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -101,7 +102,7 @@ Partial Class Planning_camions
         ' Label19
         ' 
         Label19.AutoSize = True
-        Label19.Location = New Point(141, 313)
+        Label19.Location = New Point(136, 310)
         Label19.Name = "Label19"
         Label19.Size = New Size(96, 20)
         Label19.TabIndex = 400
@@ -117,7 +118,7 @@ Partial Class Planning_camions
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(139, 409)
+        Label11.Location = New Point(136, 408)
         Label11.Name = "Label11"
         Label11.Size = New Size(106, 20)
         Label11.TabIndex = 397
@@ -126,7 +127,7 @@ Partial Class Planning_camions
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(142, 369)
+        Label12.Location = New Point(136, 376)
         Label12.Name = "Label12"
         Label12.Size = New Size(109, 20)
         Label12.TabIndex = 396
@@ -135,7 +136,7 @@ Partial Class Planning_camions
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(139, 343)
+        Label4.Location = New Point(136, 342)
         Label4.Name = "Label4"
         Label4.Size = New Size(104, 20)
         Label4.TabIndex = 395
@@ -144,7 +145,7 @@ Partial Class Planning_camions
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(139, 280)
+        Label5.Location = New Point(136, 280)
         Label5.Name = "Label5"
         Label5.Size = New Size(110, 20)
         Label5.TabIndex = 394
@@ -153,7 +154,7 @@ Partial Class Planning_camions
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(136, 247)
+        Label6.Location = New Point(136, 246)
         Label6.Name = "Label6"
         Label6.Size = New Size(112, 20)
         Label6.TabIndex = 393
@@ -162,7 +163,7 @@ Partial Class Planning_camions
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(139, 214)
+        Label3.Location = New Point(136, 214)
         Label3.Name = "Label3"
         Label3.Size = New Size(90, 20)
         Label3.TabIndex = 392
@@ -171,7 +172,7 @@ Partial Class Planning_camions
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(139, 181)
+        Label2.Location = New Point(136, 180)
         Label2.Name = "Label2"
         Label2.Size = New Size(110, 20)
         Label2.TabIndex = 391
@@ -180,7 +181,7 @@ Partial Class Planning_camions
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(139, 148)
+        Label1.Location = New Point(136, 148)
         Label1.Name = "Label1"
         Label1.Size = New Size(112, 20)
         Label1.TabIndex = 390
@@ -244,9 +245,9 @@ Partial Class Planning_camions
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(1541, 42)
+        btnActualiser.Location = New Point(906, 50)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(178, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 381
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
@@ -267,18 +268,18 @@ Partial Class Planning_camions
         ' 
         ' btnJourMoins
         ' 
-        btnJourMoins.Location = New Point(1510, 55)
+        btnJourMoins.Location = New Point(1506, 56)
         btnJourMoins.Name = "btnJourMoins"
-        btnJourMoins.Size = New Size(25, 34)
+        btnJourMoins.Size = New Size(32, 32)
         btnJourMoins.TabIndex = 378
         btnJourMoins.Text = "-"
         btnJourMoins.UseVisualStyleBackColor = True
         ' 
         ' btnJourPlus
         ' 
-        btnJourPlus.Location = New Point(1259, 53)
+        btnJourPlus.Location = New Point(1256, 54)
         btnJourPlus.Name = "btnJourPlus"
-        btnJourPlus.Size = New Size(25, 34)
+        btnJourPlus.Size = New Size(32, 32)
         btnJourPlus.TabIndex = 377
         btnJourPlus.Text = "+"
         btnJourPlus.UseVisualStyleBackColor = True
@@ -309,27 +310,27 @@ Partial Class Planning_camions
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(194, 42)
+        btnModifier.Location = New Point(138, 50)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(178, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 374
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(378, 42)
+        btnSupprimer.Location = New Point(266, 50)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(178, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 373
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(10, 42)
+        btnAjouter.Location = New Point(10, 50)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(178, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 372
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -345,7 +346,7 @@ Partial Class Planning_camions
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(144, 441)
+        Label7.Location = New Point(136, 442)
         Label7.Name = "Label7"
         Label7.Size = New Size(77, 20)
         Label7.TabIndex = 405
@@ -353,18 +354,18 @@ Partial Class Planning_camions
         ' 
         ' btnEnCours
         ' 
-        btnEnCours.Location = New Point(1077, 28)
+        btnEnCours.Location = New Point(778, 50)
         btnEnCours.Name = "btnEnCours"
-        btnEnCours.Size = New Size(146, 61)
+        btnEnCours.Size = New Size(120, 32)
         btnEnCours.TabIndex = 406
         btnEnCours.Text = "En cours"
         btnEnCours.UseVisualStyleBackColor = True
         ' 
         ' btnTerminer
         ' 
-        btnTerminer.Location = New Point(925, 28)
+        btnTerminer.Location = New Point(650, 50)
         btnTerminer.Name = "btnTerminer"
-        btnTerminer.Size = New Size(146, 61)
+        btnTerminer.Size = New Size(120, 32)
         btnTerminer.TabIndex = 407
         btnTerminer.Text = "Terminer"
         btnTerminer.UseVisualStyleBackColor = True
@@ -411,7 +412,9 @@ Partial Class Planning_camions
         Controls.Add(btnAjouter)
         Controls.Add(Label21)
         Name = "Planning_camions"
-        Text = "Planning camions"
+        Text = "BETONIA — Planning camions"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

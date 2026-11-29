@@ -70,18 +70,18 @@ Partial Class Transporteurs
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(925, 45)
+        btnActualiser.Location = New Point(819, 59)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(140, 60)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 106
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(779, 45)
+        btnNouveau.Location = New Point(691, 59)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(140, 60)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 105
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -98,7 +98,7 @@ Partial Class Transporteurs
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(38, 469)
+        Label9.Location = New Point(36, 468)
         Label9.Name = "Label9"
         Label9.Size = New Size(58, 20)
         Label9.TabIndex = 103
@@ -107,7 +107,7 @@ Partial Class Transporteurs
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(41, 436)
+        Label10.Location = New Point(36, 436)
         Label10.Name = "Label10"
         Label10.Size = New Size(64, 20)
         Label10.TabIndex = 102
@@ -116,7 +116,7 @@ Partial Class Transporteurs
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(39, 403)
+        Label11.Location = New Point(36, 402)
         Label11.Name = "Label11"
         Label11.Size = New Size(64, 20)
         Label11.TabIndex = 101
@@ -125,7 +125,7 @@ Partial Class Transporteurs
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(41, 370)
+        Label12.Location = New Point(36, 370)
         Label12.Name = "Label12"
         Label12.Size = New Size(64, 20)
         Label12.TabIndex = 100
@@ -134,7 +134,7 @@ Partial Class Transporteurs
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(39, 337)
+        Label4.Location = New Point(36, 336)
         Label4.Name = "Label4"
         Label4.Size = New Size(89, 20)
         Label4.TabIndex = 99
@@ -143,7 +143,7 @@ Partial Class Transporteurs
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(39, 304)
+        Label5.Location = New Point(36, 304)
         Label5.Name = "Label5"
         Label5.Size = New Size(56, 20)
         Label5.TabIndex = 98
@@ -152,7 +152,7 @@ Partial Class Transporteurs
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(36, 271)
+        Label6.Location = New Point(36, 270)
         Label6.Name = "Label6"
         Label6.Size = New Size(135, 20)
         Label6.TabIndex = 97
@@ -161,7 +161,7 @@ Partial Class Transporteurs
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(39, 238)
+        Label3.Location = New Point(36, 238)
         Label3.Name = "Label3"
         Label3.Size = New Size(123, 20)
         Label3.TabIndex = 96
@@ -170,7 +170,7 @@ Partial Class Transporteurs
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(39, 205)
+        Label2.Location = New Point(38, 206)
         Label2.Name = "Label2"
         Label2.Size = New Size(137, 20)
         Label2.TabIndex = 95
@@ -179,7 +179,7 @@ Partial Class Transporteurs
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(39, 172)
+        Label1.Location = New Point(36, 172)
         Label1.Name = "Label1"
         Label1.Size = New Size(115, 20)
         Label1.TabIndex = 94
@@ -187,9 +187,9 @@ Partial Class Transporteurs
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(633, 45)
+        Imprimer.Location = New Point(563, 59)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(140, 60)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 93
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -289,36 +289,36 @@ Partial Class Transporteurs
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(487, 45)
+        btnModifier.Location = New Point(435, 59)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(140, 60)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 80
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(342, 45)
+        RECHERCHE.Location = New Point(307, 59)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(140, 60)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 79
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(197, 45)
+        btnSupprimer.Location = New Point(179, 59)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(140, 60)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 78
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(51, 45)
+        btnAjouter.Location = New Point(51, 59)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(140, 60)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 77
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -326,7 +326,7 @@ Partial Class Transporteurs
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(38, 535)
+        Label7.Location = New Point(38, 534)
         Label7.Name = "Label7"
         Label7.Size = New Size(62, 20)
         Label7.TabIndex = 109
@@ -360,6 +360,7 @@ Partial Class Transporteurs
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(130, 28)
@@ -408,7 +409,9 @@ Partial Class Transporteurs
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Transporteurs"
-        Text = "Transporteurs"
+        Text = "BETONIA — Transporteurs"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

@@ -72,7 +72,7 @@ Partial Class Fournisseurs
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(33, 443)
+        Label9.Location = New Point(31, 442)
         Label9.Name = "Label9"
         Label9.Size = New Size(56, 20)
         Label9.TabIndex = 72
@@ -81,7 +81,7 @@ Partial Class Fournisseurs
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(36, 410)
+        Label10.Location = New Point(31, 410)
         Label10.Name = "Label10"
         Label10.Size = New Size(71, 20)
         Label10.TabIndex = 71
@@ -90,7 +90,7 @@ Partial Class Fournisseurs
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(34, 377)
+        Label11.Location = New Point(31, 376)
         Label11.Name = "Label11"
         Label11.Size = New Size(123, 20)
         Label11.TabIndex = 70
@@ -99,7 +99,7 @@ Partial Class Fournisseurs
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(36, 344)
+        Label12.Location = New Point(31, 344)
         Label12.Name = "Label12"
         Label12.Size = New Size(83, 20)
         Label12.TabIndex = 69
@@ -108,7 +108,7 @@ Partial Class Fournisseurs
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(34, 311)
+        Label4.Location = New Point(31, 310)
         Label4.Name = "Label4"
         Label4.Size = New Size(38, 20)
         Label4.TabIndex = 68
@@ -117,7 +117,7 @@ Partial Class Fournisseurs
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(34, 281)
+        Label5.Location = New Point(31, 278)
         Label5.Name = "Label5"
         Label5.Size = New Size(34, 20)
         Label5.TabIndex = 67
@@ -126,7 +126,7 @@ Partial Class Fournisseurs
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(31, 245)
+        Label6.Location = New Point(31, 244)
         Label6.Name = "Label6"
         Label6.Size = New Size(120, 20)
         Label6.TabIndex = 66
@@ -135,7 +135,7 @@ Partial Class Fournisseurs
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(34, 212)
+        Label3.Location = New Point(31, 212)
         Label3.Name = "Label3"
         Label3.Size = New Size(108, 20)
         Label3.TabIndex = 65
@@ -144,7 +144,7 @@ Partial Class Fournisseurs
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(34, 179)
+        Label2.Location = New Point(34, 180)
         Label2.Name = "Label2"
         Label2.Size = New Size(122, 20)
         Label2.TabIndex = 64
@@ -153,7 +153,7 @@ Partial Class Fournisseurs
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(34, 146)
+        Label1.Location = New Point(31, 146)
         Label1.Name = "Label1"
         Label1.Size = New Size(100, 20)
         Label1.TabIndex = 63
@@ -161,9 +161,9 @@ Partial Class Fournisseurs
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(621, 36)
+        Imprimer.Location = New Point(561, 50)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(137, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 62
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -264,54 +264,54 @@ Partial Class Fournisseurs
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(478, 36)
+        btnModifier.Location = New Point(433, 50)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(137, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 44
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(335, 36)
+        RECHERCHE.Location = New Point(305, 50)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(137, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 43
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(192, 36)
+        btnSupprimer.Location = New Point(177, 50)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(137, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 42
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(49, 36)
+        btnAjouter.Location = New Point(49, 50)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(137, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 41
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(764, 36)
+        btnNouveau.Location = New Point(689, 50)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(137, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 74
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(907, 36)
+        btnActualiser.Location = New Point(817, 50)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(137, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 75
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
@@ -340,6 +340,7 @@ Partial Class Fournisseurs
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(120, 28)
@@ -384,7 +385,9 @@ Partial Class Fournisseurs
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Fournisseurs"
-        Text = "Fournisseurs"
+        Text = "BETONIA — Fournisseurs"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

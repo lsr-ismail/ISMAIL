@@ -29,6 +29,7 @@ Partial Class Autorisations_type_machine
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(256, 28)
@@ -42,7 +43,9 @@ Partial Class Autorisations_type_machine
         ClientSize = New Size(1082, 723)
         Controls.Add(Label21)
         Name = "Autorisations_type_machine"
-        Text = "Autorisations type machine"
+        Text = "BETONIA — Autorisations type machine"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

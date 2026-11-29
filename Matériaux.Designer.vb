@@ -110,18 +110,18 @@ Partial Class Matériaux
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(951, 27)
+        btnActualiser.Location = New Point(825, 42)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(143, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 174
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(802, 27)
+        btnNouveau.Location = New Point(697, 42)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(143, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 173
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -129,7 +129,7 @@ Partial Class Matériaux
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(41, 275)
+        Label5.Location = New Point(38, 274)
         Label5.Name = "Label5"
         Label5.Size = New Size(163, 20)
         Label5.TabIndex = 166
@@ -138,7 +138,7 @@ Partial Class Matériaux
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(38, 242)
+        Label6.Location = New Point(38, 238)
         Label6.Name = "Label6"
         Label6.Size = New Size(103, 20)
         Label6.TabIndex = 165
@@ -147,7 +147,7 @@ Partial Class Matériaux
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(41, 209)
+        Label3.Location = New Point(38, 208)
         Label3.Name = "Label3"
         Label3.Size = New Size(105, 20)
         Label3.TabIndex = 164
@@ -156,7 +156,7 @@ Partial Class Matériaux
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(41, 176)
+        Label2.Location = New Point(40, 178)
         Label2.Name = "Label2"
         Label2.Size = New Size(98, 20)
         Label2.TabIndex = 163
@@ -165,7 +165,7 @@ Partial Class Matériaux
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(41, 143)
+        Label1.Location = New Point(38, 142)
         Label1.Name = "Label1"
         Label1.Size = New Size(107, 20)
         Label1.TabIndex = 162
@@ -173,9 +173,9 @@ Partial Class Matériaux
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(653, 27)
+        Imprimer.Location = New Point(569, 42)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(143, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 161
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -204,7 +204,7 @@ Partial Class Matériaux
         ' DataGridView1
         ' 
         DataGridView1.AllowUserToAddRows = False
-        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         DataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridView1.Location = New Point(533, 411)
@@ -225,36 +225,36 @@ Partial Class Matériaux
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(504, 27)
+        btnModifier.Location = New Point(441, 42)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(143, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 148
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(355, 27)
+        RECHERCHE.Location = New Point(313, 42)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(143, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 147
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(206, 27)
+        btnSupprimer.Location = New Point(185, 42)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(143, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 146
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(57, 27)
+        btnAjouter.Location = New Point(57, 42)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(143, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 145
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -297,7 +297,7 @@ Partial Class Matériaux
         ' Label24
         ' 
         Label24.AutoSize = True
-        Label24.Location = New Point(42, 309)
+        Label24.Location = New Point(42, 308)
         Label24.Name = "Label24"
         Label24.Size = New Size(141, 20)
         Label24.TabIndex = 184
@@ -306,7 +306,7 @@ Partial Class Matériaux
         ' Label23
         ' 
         Label23.AutoSize = True
-        Label23.Location = New Point(42, 342)
+        Label23.Location = New Point(42, 344)
         Label23.Name = "Label23"
         Label23.Size = New Size(82, 20)
         Label23.TabIndex = 185
@@ -315,7 +315,7 @@ Partial Class Matériaux
         ' Label22
         ' 
         Label22.AutoSize = True
-        Label22.Location = New Point(42, 375)
+        Label22.Location = New Point(42, 374)
         Label22.Name = "Label22"
         Label22.Size = New Size(59, 20)
         Label22.TabIndex = 186
@@ -324,7 +324,7 @@ Partial Class Matériaux
         ' Label21
         ' 
         Label21.AutoSize = True
-        Label21.Location = New Point(44, 411)
+        Label21.Location = New Point(42, 408)
         Label21.Name = "Label21"
         Label21.Size = New Size(45, 20)
         Label21.TabIndex = 187
@@ -333,7 +333,7 @@ Partial Class Matériaux
         ' Label20
         ' 
         Label20.AutoSize = True
-        Label20.Location = New Point(42, 441)
+        Label20.Location = New Point(42, 440)
         Label20.Name = "Label20"
         Label20.Size = New Size(92, 20)
         Label20.TabIndex = 188
@@ -342,7 +342,7 @@ Partial Class Matériaux
         ' Label25
         ' 
         Label25.AutoSize = True
-        Label25.Location = New Point(43, 610)
+        Label25.Location = New Point(40, 610)
         Label25.Name = "Label25"
         Label25.Size = New Size(148, 20)
         Label25.TabIndex = 198
@@ -351,7 +351,7 @@ Partial Class Matériaux
         ' Label26
         ' 
         Label26.AutoSize = True
-        Label26.Location = New Point(40, 577)
+        Label26.Location = New Point(40, 576)
         Label26.Name = "Label26"
         Label26.Size = New Size(97, 20)
         Label26.TabIndex = 197
@@ -360,7 +360,7 @@ Partial Class Matériaux
         ' Label27
         ' 
         Label27.AutoSize = True
-        Label27.Location = New Point(43, 544)
+        Label27.Location = New Point(40, 544)
         Label27.Name = "Label27"
         Label27.Size = New Size(85, 20)
         Label27.TabIndex = 196
@@ -369,7 +369,7 @@ Partial Class Matériaux
         ' Label28
         ' 
         Label28.AutoSize = True
-        Label28.Location = New Point(43, 511)
+        Label28.Location = New Point(43, 512)
         Label28.Name = "Label28"
         Label28.Size = New Size(96, 20)
         Label28.TabIndex = 195
@@ -378,7 +378,7 @@ Partial Class Matériaux
         ' Label29
         ' 
         Label29.AutoSize = True
-        Label29.Location = New Point(43, 478)
+        Label29.Location = New Point(40, 478)
         Label29.Name = "Label29"
         Label29.Size = New Size(73, 20)
         Label29.TabIndex = 194
@@ -422,7 +422,7 @@ Partial Class Matériaux
         ' Label30
         ' 
         Label30.AutoSize = True
-        Label30.Location = New Point(43, 642)
+        Label30.Location = New Point(37, 642)
         Label30.Name = "Label30"
         Label30.Size = New Size(46, 20)
         Label30.TabIndex = 200
@@ -438,7 +438,7 @@ Partial Class Matériaux
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(552, 337)
+        Label4.Location = New Point(552, 336)
         Label4.Name = "Label4"
         Label4.Size = New Size(113, 20)
         Label4.TabIndex = 222
@@ -454,7 +454,7 @@ Partial Class Matériaux
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(555, 304)
+        Label7.Location = New Point(552, 304)
         Label7.Name = "Label7"
         Label7.Size = New Size(44, 20)
         Label7.TabIndex = 220
@@ -463,7 +463,7 @@ Partial Class Matériaux
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(552, 271)
+        Label8.Location = New Point(552, 270)
         Label8.Name = "Label8"
         Label8.Size = New Size(119, 20)
         Label8.TabIndex = 219
@@ -472,7 +472,7 @@ Partial Class Matériaux
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(555, 238)
+        Label9.Location = New Point(552, 238)
         Label9.Name = "Label9"
         Label9.Size = New Size(49, 20)
         Label9.TabIndex = 218
@@ -481,7 +481,7 @@ Partial Class Matériaux
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(555, 205)
+        Label10.Location = New Point(555, 206)
         Label10.Name = "Label10"
         Label10.Size = New Size(49, 20)
         Label10.TabIndex = 217
@@ -490,7 +490,7 @@ Partial Class Matériaux
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(555, 172)
+        Label11.Location = New Point(552, 172)
         Label11.Name = "Label11"
         Label11.Size = New Size(35, 20)
         Label11.TabIndex = 216
@@ -534,7 +534,7 @@ Partial Class Matériaux
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(554, 135)
+        Label12.Location = New Point(554, 134)
         Label12.Name = "Label12"
         Label12.Size = New Size(95, 20)
         Label12.TabIndex = 210
@@ -543,7 +543,7 @@ Partial Class Matériaux
         ' Label13
         ' 
         Label13.AutoSize = True
-        Label13.Location = New Point(37, 709)
+        Label13.Location = New Point(37, 708)
         Label13.Name = "Label13"
         Label13.Size = New Size(98, 20)
         Label13.TabIndex = 209
@@ -552,7 +552,7 @@ Partial Class Matériaux
         ' Label14
         ' 
         Label14.AutoSize = True
-        Label14.Location = New Point(40, 676)
+        Label14.Location = New Point(37, 676)
         Label14.Name = "Label14"
         Label14.Size = New Size(97, 20)
         Label14.TabIndex = 208
@@ -607,6 +607,7 @@ Partial Class Matériaux
         ' 
         Label16.AutoSize = True
         Label16.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label16.Visible = False
         Label16.Location = New Point(48, -4)
         Label16.Name = "Label16"
         Label16.Size = New Size(99, 28)
@@ -692,7 +693,9 @@ Partial Class Matériaux
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Matériaux"
-        Text = "Matériaux"
+        Text = "BETONIA — Matériaux"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

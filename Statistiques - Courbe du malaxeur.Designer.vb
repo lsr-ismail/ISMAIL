@@ -29,6 +29,7 @@ Partial Class Statistiques___Courbe_du_malaxeur
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(318, 28)
@@ -42,7 +43,9 @@ Partial Class Statistiques___Courbe_du_malaxeur
         ClientSize = New Size(1729, 996)
         Controls.Add(Label21)
         Name = "Statistiques___Courbe_du_malaxeur"
-        Text = "Statistiques - Courbe du malaxeur"
+        Text = "BETONIA — Statistiques - Courbe du malaxeur"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

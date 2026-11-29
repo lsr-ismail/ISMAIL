@@ -94,7 +94,7 @@ Partial Class Références_commerciales
         ' Label13
         ' 
         Label13.AutoSize = True
-        Label13.Location = New Point(81, 547)
+        Label13.Location = New Point(81, 546)
         Label13.Name = "Label13"
         Label13.Size = New Size(73, 20)
         Label13.TabIndex = 146
@@ -132,18 +132,18 @@ Partial Class Références_commerciales
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(1190, 67)
+        btnActualiser.Location = New Point(847, 82)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(178, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 141
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(1006, 67)
+        btnNouveau.Location = New Point(719, 82)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(178, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 140
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -151,7 +151,7 @@ Partial Class Références_commerciales
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(76, 481)
+        Label8.Location = New Point(76, 480)
         Label8.Name = "Label8"
         Label8.Size = New Size(91, 20)
         Label8.TabIndex = 139
@@ -160,7 +160,7 @@ Partial Class Références_commerciales
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(78, 448)
+        Label9.Location = New Point(76, 448)
         Label9.Name = "Label9"
         Label9.Size = New Size(90, 20)
         Label9.TabIndex = 138
@@ -169,7 +169,7 @@ Partial Class Références_commerciales
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(81, 415)
+        Label10.Location = New Point(76, 414)
         Label10.Name = "Label10"
         Label10.Size = New Size(132, 20)
         Label10.TabIndex = 137
@@ -178,7 +178,7 @@ Partial Class Références_commerciales
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(79, 382)
+        Label11.Location = New Point(76, 382)
         Label11.Name = "Label11"
         Label11.Size = New Size(136, 20)
         Label11.TabIndex = 136
@@ -187,7 +187,7 @@ Partial Class Références_commerciales
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(81, 349)
+        Label12.Location = New Point(76, 348)
         Label12.Name = "Label12"
         Label12.Size = New Size(161, 20)
         Label12.TabIndex = 135
@@ -196,7 +196,7 @@ Partial Class Références_commerciales
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(79, 316)
+        Label4.Location = New Point(76, 316)
         Label4.Name = "Label4"
         Label4.Size = New Size(119, 20)
         Label4.TabIndex = 134
@@ -205,7 +205,7 @@ Partial Class Références_commerciales
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(79, 283)
+        Label5.Location = New Point(76, 282)
         Label5.Name = "Label5"
         Label5.Size = New Size(146, 20)
         Label5.TabIndex = 133
@@ -223,7 +223,7 @@ Partial Class Références_commerciales
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(79, 217)
+        Label3.Location = New Point(76, 216)
         Label3.Name = "Label3"
         Label3.Size = New Size(108, 20)
         Label3.TabIndex = 131
@@ -232,7 +232,7 @@ Partial Class Références_commerciales
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(79, 184)
+        Label2.Location = New Point(78, 186)
         Label2.Name = "Label2"
         Label2.Size = New Size(110, 20)
         Label2.TabIndex = 130
@@ -241,7 +241,7 @@ Partial Class Références_commerciales
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(79, 151)
+        Label1.Location = New Point(76, 150)
         Label1.Name = "Label1"
         Label1.Size = New Size(88, 20)
         Label1.TabIndex = 129
@@ -249,9 +249,9 @@ Partial Class Références_commerciales
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(822, 67)
+        Imprimer.Location = New Point(591, 82)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(178, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 128
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -350,36 +350,36 @@ Partial Class Références_commerciales
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(638, 67)
+        btnModifier.Location = New Point(463, 82)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(178, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 115
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(456, 67)
+        RECHERCHE.Location = New Point(335, 82)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(178, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 114
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(267, 67)
+        btnSupprimer.Location = New Point(207, 82)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(178, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 113
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(79, 67)
+        btnAjouter.Location = New Point(79, 82)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(178, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 112
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -403,7 +403,7 @@ Partial Class Références_commerciales
         ' Label15
         ' 
         Label15.AutoSize = True
-        Label15.Location = New Point(78, 907)
+        Label15.Location = New Point(78, 906)
         Label15.Name = "Label15"
         Label15.Size = New Size(114, 20)
         Label15.TabIndex = 170
@@ -428,7 +428,7 @@ Partial Class Références_commerciales
         ' Label17
         ' 
         Label17.AutoSize = True
-        Label17.Location = New Point(78, 841)
+        Label17.Location = New Point(76, 840)
         Label17.Name = "Label17"
         Label17.Size = New Size(114, 20)
         Label17.TabIndex = 167
@@ -437,7 +437,7 @@ Partial Class Références_commerciales
         ' Label18
         ' 
         Label18.AutoSize = True
-        Label18.Location = New Point(81, 808)
+        Label18.Location = New Point(76, 808)
         Label18.Name = "Label18"
         Label18.Size = New Size(92, 20)
         Label18.TabIndex = 166
@@ -455,7 +455,7 @@ Partial Class Références_commerciales
         ' Label20
         ' 
         Label20.AutoSize = True
-        Label20.Location = New Point(81, 742)
+        Label20.Location = New Point(76, 742)
         Label20.Name = "Label20"
         Label20.Size = New Size(100, 20)
         Label20.TabIndex = 164
@@ -464,7 +464,7 @@ Partial Class Références_commerciales
         ' Label21
         ' 
         Label21.AutoSize = True
-        Label21.Location = New Point(79, 709)
+        Label21.Location = New Point(76, 708)
         Label21.Name = "Label21"
         Label21.Size = New Size(119, 20)
         Label21.TabIndex = 163
@@ -473,7 +473,7 @@ Partial Class Références_commerciales
         ' Label22
         ' 
         Label22.AutoSize = True
-        Label22.Location = New Point(79, 676)
+        Label22.Location = New Point(76, 676)
         Label22.Name = "Label22"
         Label22.Size = New Size(145, 20)
         Label22.TabIndex = 162
@@ -482,7 +482,7 @@ Partial Class Références_commerciales
         ' Label23
         ' 
         Label23.AutoSize = True
-        Label23.Location = New Point(76, 643)
+        Label23.Location = New Point(76, 642)
         Label23.Name = "Label23"
         Label23.Size = New Size(127, 20)
         Label23.TabIndex = 161
@@ -491,7 +491,7 @@ Partial Class Références_commerciales
         ' Label24
         ' 
         Label24.AutoSize = True
-        Label24.Location = New Point(79, 610)
+        Label24.Location = New Point(76, 610)
         Label24.Name = "Label24"
         Label24.Size = New Size(72, 20)
         Label24.TabIndex = 160
@@ -500,7 +500,7 @@ Partial Class Références_commerciales
         ' Label25
         ' 
         Label25.AutoSize = True
-        Label25.Location = New Point(79, 577)
+        Label25.Location = New Point(78, 578)
         Label25.Name = "Label25"
         Label25.Size = New Size(138, 20)
         Label25.TabIndex = 159
@@ -579,7 +579,7 @@ Partial Class Références_commerciales
         ' Label26
         ' 
         Label26.AutoSize = True
-        Label26.Location = New Point(78, 973)
+        Label26.Location = New Point(78, 972)
         Label26.Name = "Label26"
         Label26.Size = New Size(168, 20)
         Label26.TabIndex = 174
@@ -619,6 +619,7 @@ Partial Class Références_commerciales
         ' 
         Label27.AutoSize = True
         Label27.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label27.Visible = False
         Label27.Location = New Point(16, 9)
         Label27.Name = "Label27"
         Label27.Size = New Size(231, 28)
@@ -694,7 +695,9 @@ Partial Class Références_commerciales
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Références_commerciales"
-        Text = "Références commerciales"
+        Text = "BETONIA — Références commerciales"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

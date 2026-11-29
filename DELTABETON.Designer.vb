@@ -39,7 +39,7 @@ Partial Class DELTABETON
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(47, 191)
+        Label3.Location = New Point(47, 190)
         Label3.Name = "Label3"
         Label3.Size = New Size(110, 20)
         Label3.TabIndex = 39
@@ -57,7 +57,7 @@ Partial Class DELTABETON
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(47, 125)
+        Label1.Location = New Point(47, 124)
         Label1.Name = "Label1"
         Label1.Size = New Size(113, 20)
         Label1.TabIndex = 37
@@ -79,27 +79,27 @@ Partial Class DELTABETON
         ' 
         ' EDITE
         ' 
-        EDITE.Location = New Point(409, 41)
+        EDITE.Location = New Point(293, 56)
         EDITE.Name = "EDITE"
-        EDITE.Size = New Size(178, 61)
+        EDITE.Size = New Size(120, 32)
         EDITE.TabIndex = 32
         EDITE.Text = "EDITE"
         EDITE.UseVisualStyleBackColor = True
         ' 
         ' SUPRIME
         ' 
-        SUPRIME.Location = New Point(225, 41)
+        SUPRIME.Location = New Point(165, 56)
         SUPRIME.Name = "SUPRIME"
-        SUPRIME.Size = New Size(178, 61)
+        SUPRIME.Size = New Size(120, 32)
         SUPRIME.TabIndex = 31
         SUPRIME.Text = "SUPRIME"
         SUPRIME.UseVisualStyleBackColor = True
         ' 
         ' AJOUTE
         ' 
-        AJOUTE.Location = New Point(37, 41)
+        AJOUTE.Location = New Point(37, 56)
         AJOUTE.Name = "AJOUTE"
-        AJOUTE.Size = New Size(178, 61)
+        AJOUTE.Size = New Size(120, 32)
         AJOUTE.TabIndex = 30
         AJOUTE.Text = "AJOUTER"
         AJOUTE.UseVisualStyleBackColor = True
@@ -123,6 +123,7 @@ Partial Class DELTABETON
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(126, 28)
@@ -156,6 +157,8 @@ Partial Class DELTABETON
         Controls.Add(AJOUTE)
         Name = "DELTABETON"
         Text = "BETONIA"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

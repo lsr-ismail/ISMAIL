@@ -65,18 +65,18 @@ Partial Class Tables
         ' 
         ' btnActualiserTable
         ' 
-        btnActualiserTable.Location = New Point(1152, 38)
+        btnActualiserTable.Location = New Point(809, 52)
         btnActualiserTable.Name = "btnActualiserTable"
-        btnActualiserTable.Size = New Size(178, 61)
+        btnActualiserTable.Size = New Size(120, 32)
         btnActualiserTable.TabIndex = 207
         btnActualiserTable.Text = "Actualiser"
         btnActualiserTable.UseVisualStyleBackColor = True
         ' 
         ' btnNouveauTable
         ' 
-        btnNouveauTable.Location = New Point(968, 38)
+        btnNouveauTable.Location = New Point(681, 52)
         btnNouveauTable.Name = "btnNouveauTable"
-        btnNouveauTable.Size = New Size(178, 61)
+        btnNouveauTable.Size = New Size(120, 32)
         btnNouveauTable.TabIndex = 206
         btnNouveauTable.Text = "Nouveau"
         btnNouveauTable.UseVisualStyleBackColor = True
@@ -93,7 +93,7 @@ Partial Class Tables
         ' lblCodeExport
         ' 
         lblCodeExport.AutoSize = True
-        lblCodeExport.Location = New Point(43, 320)
+        lblCodeExport.Location = New Point(38, 318)
         lblCodeExport.Name = "lblCodeExport"
         lblCodeExport.Size = New Size(91, 20)
         lblCodeExport.TabIndex = 201
@@ -102,7 +102,7 @@ Partial Class Tables
         ' lblServiceAssocie3
         ' 
         lblServiceAssocie3.AutoSize = True
-        lblServiceAssocie3.Location = New Point(41, 287)
+        lblServiceAssocie3.Location = New Point(38, 286)
         lblServiceAssocie3.Name = "lblServiceAssocie3"
         lblServiceAssocie3.Size = New Size(122, 20)
         lblServiceAssocie3.TabIndex = 200
@@ -111,7 +111,7 @@ Partial Class Tables
         ' lblServiceAssocie2
         ' 
         lblServiceAssocie2.AutoSize = True
-        lblServiceAssocie2.Location = New Point(41, 254)
+        lblServiceAssocie2.Location = New Point(38, 254)
         lblServiceAssocie2.Name = "lblServiceAssocie2"
         lblServiceAssocie2.Size = New Size(122, 20)
         lblServiceAssocie2.TabIndex = 199
@@ -120,7 +120,7 @@ Partial Class Tables
         ' lblServiceAssocie1
         ' 
         lblServiceAssocie1.AutoSize = True
-        lblServiceAssocie1.Location = New Point(38, 221)
+        lblServiceAssocie1.Location = New Point(38, 220)
         lblServiceAssocie1.Name = "lblServiceAssocie1"
         lblServiceAssocie1.Size = New Size(122, 20)
         lblServiceAssocie1.TabIndex = 198
@@ -129,7 +129,7 @@ Partial Class Tables
         ' lblNomElement
         ' 
         lblNomElement.AutoSize = True
-        lblNomElement.Location = New Point(41, 188)
+        lblNomElement.Location = New Point(38, 188)
         lblNomElement.Name = "lblNomElement"
         lblNomElement.Size = New Size(100, 20)
         lblNomElement.TabIndex = 197
@@ -138,7 +138,7 @@ Partial Class Tables
         ' lblCodeElement
         ' 
         lblCodeElement.AutoSize = True
-        lblCodeElement.Location = New Point(41, 155)
+        lblCodeElement.Location = New Point(41, 156)
         lblCodeElement.Name = "lblCodeElement"
         lblCodeElement.Size = New Size(102, 20)
         lblCodeElement.TabIndex = 196
@@ -147,7 +147,7 @@ Partial Class Tables
         ' lblNomTable
         ' 
         lblNomTable.AutoSize = True
-        lblNomTable.Location = New Point(41, 122)
+        lblNomTable.Location = New Point(38, 123)
         lblNomTable.Name = "lblNomTable"
         lblNomTable.Size = New Size(79, 20)
         lblNomTable.TabIndex = 195
@@ -155,9 +155,9 @@ Partial Class Tables
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(784, 38)
+        Imprimer.Location = New Point(553, 52)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(178, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 194
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -221,36 +221,36 @@ Partial Class Tables
         ' 
         ' btnEditeTable
         ' 
-        btnEditeTable.Location = New Point(600, 38)
+        btnEditeTable.Location = New Point(425, 52)
         btnEditeTable.Name = "btnEditeTable"
-        btnEditeTable.Size = New Size(178, 61)
+        btnEditeTable.Size = New Size(120, 32)
         btnEditeTable.TabIndex = 181
         btnEditeTable.Text = "EDITE"
         btnEditeTable.UseVisualStyleBackColor = True
         ' 
         ' btnRechercheTable
         ' 
-        btnRechercheTable.Location = New Point(418, 38)
+        btnRechercheTable.Location = New Point(297, 52)
         btnRechercheTable.Name = "btnRechercheTable"
-        btnRechercheTable.Size = New Size(178, 61)
+        btnRechercheTable.Size = New Size(120, 32)
         btnRechercheTable.TabIndex = 180
         btnRechercheTable.Text = "RECHERCHE"
         btnRechercheTable.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimeTable
         ' 
-        btnSupprimeTable.Location = New Point(229, 38)
+        btnSupprimeTable.Location = New Point(169, 52)
         btnSupprimeTable.Name = "btnSupprimeTable"
-        btnSupprimeTable.Size = New Size(178, 61)
+        btnSupprimeTable.Size = New Size(120, 32)
         btnSupprimeTable.TabIndex = 179
         btnSupprimeTable.Text = "SUPRIME"
         btnSupprimeTable.UseVisualStyleBackColor = True
         ' 
         ' btnAjouteTable
         ' 
-        btnAjouteTable.Location = New Point(41, 38)
+        btnAjouteTable.Location = New Point(41, 52)
         btnAjouteTable.Name = "btnAjouteTable"
-        btnAjouteTable.Size = New Size(178, 61)
+        btnAjouteTable.Size = New Size(120, 32)
         btnAjouteTable.TabIndex = 178
         btnAjouteTable.Text = "AJOUTER"
         btnAjouteTable.UseVisualStyleBackColor = True
@@ -292,7 +292,7 @@ Partial Class Tables
         ' lblImpression
         ' 
         lblImpression.AutoSize = True
-        lblImpression.Location = New Point(41, 382)
+        lblImpression.Location = New Point(38, 378)
         lblImpression.Name = "lblImpression"
         lblImpression.Size = New Size(81, 20)
         lblImpression.TabIndex = 253
@@ -302,6 +302,7 @@ Partial Class Tables
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 7)
         Label21.Name = "Label21"
         Label21.Size = New Size(65, 28)
@@ -342,7 +343,9 @@ Partial Class Tables
         Controls.Add(btnSupprimeTable)
         Controls.Add(btnAjouteTable)
         Name = "Tables"
-        Text = "Tables"
+        Text = "BETONIA — Tables"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridViewTables, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

@@ -53,6 +53,7 @@ Partial Class Planification_Production
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(224, 28)
@@ -61,9 +62,9 @@ Partial Class Planification_Production
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(927, 42)
+        btnActualiser.Location = New Point(797, 56)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(147, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 336
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
@@ -93,27 +94,27 @@ Partial Class Planification_Production
         ' 
         ' btnTerminer
         ' 
-        btnTerminer.Location = New Point(621, 42)
+        btnTerminer.Location = New Point(541, 56)
         btnTerminer.Name = "btnTerminer"
-        btnTerminer.Size = New Size(147, 61)
+        btnTerminer.Size = New Size(120, 32)
         btnTerminer.TabIndex = 330
         btnTerminer.Text = "→ Terminé"
         btnTerminer.UseVisualStyleBackColor = True
         ' 
         ' btnNouveauPlanning
         ' 
-        btnNouveauPlanning.Location = New Point(774, 42)
+        btnNouveauPlanning.Location = New Point(669, 56)
         btnNouveauPlanning.Name = "btnNouveauPlanning"
-        btnNouveauPlanning.Size = New Size(147, 61)
+        btnNouveauPlanning.Size = New Size(120, 32)
         btnNouveauPlanning.TabIndex = 329
         btnNouveauPlanning.Text = "Nouveau"
         btnNouveauPlanning.UseVisualStyleBackColor = True
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(468, 42)
+        Imprimer.Location = New Point(413, 56)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(147, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 328
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -126,39 +127,39 @@ Partial Class Planification_Production
         DataGridViewProduction.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridViewProduction.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None
         DataGridViewProduction.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridViewProduction.Location = New Point(446, 126)
+        DataGridViewProduction.Location = New Point(460, 126)
         DataGridViewProduction.MultiSelect = False
         DataGridViewProduction.Name = "DataGridViewProduction"
         DataGridViewProduction.ReadOnly = True
         DataGridViewProduction.RowHeadersVisible = False
         DataGridViewProduction.RowHeadersWidth = 51
         DataGridViewProduction.SelectionMode = DataGridViewSelectionMode.FullRowSelect
-        DataGridViewProduction.Size = New Size(600, 570)
+        DataGridViewProduction.Size = New Size(586, 570)
         DataGridViewProduction.TabIndex = 327
         ' 
         ' btnOuvrir
         ' 
-        btnOuvrir.Location = New Point(162, 42)
+        btnOuvrir.Location = New Point(137, 56)
         btnOuvrir.Name = "btnOuvrir"
-        btnOuvrir.Size = New Size(147, 61)
+        btnOuvrir.Size = New Size(140, 32)
         btnOuvrir.TabIndex = 326
         btnOuvrir.Text = "Ouvrir planning"
         btnOuvrir.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(315, 42)
+        btnSupprimer.Location = New Point(285, 56)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(147, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 325
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnDemarrer
         ' 
-        btnDemarrer.Location = New Point(9, 42)
+        btnDemarrer.Location = New Point(9, 56)
         btnDemarrer.Name = "btnDemarrer"
-        btnDemarrer.Size = New Size(147, 61)
+        btnDemarrer.Size = New Size(120, 32)
         btnDemarrer.TabIndex = 324
         btnDemarrer.Text = "→ En cours"
         btnDemarrer.UseVisualStyleBackColor = True
@@ -180,9 +181,9 @@ Partial Class Planification_Production
         ' 
         ' btnAujourdhui
         ' 
-        btnAujourdhui.Location = New Point(30, 126)
+        btnAujourdhui.Location = New Point(30, 127)
         btnAujourdhui.Name = "btnAujourdhui"
-        btnAujourdhui.Size = New Size(126, 34)
+        btnAujourdhui.Size = New Size(120, 32)
         btnAujourdhui.TabIndex = 339
         btnAujourdhui.Text = "Aujourd'hui"
         btnAujourdhui.UseVisualStyleBackColor = True
@@ -306,7 +307,9 @@ Partial Class Planification_Production
         Controls.Add(btnDemarrer)
         Controls.Add(Label21)
         Name = "Planification_Production"
-        Text = "Planification Production"
+        Text = "BETONIA — Planification Production"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridViewProduction, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

@@ -78,6 +78,7 @@ Partial Class Bons_de_Pompage
         ' 
         Label13.AutoSize = True
         Label13.Font = New Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label13.Visible = False
         Label13.Location = New Point(12, 9)
         Label13.Name = "Label13"
         Label13.Size = New Size(206, 31)
@@ -86,9 +87,9 @@ Partial Class Bons_de_Pompage
         ' 
         ' btnEnregistrer
         ' 
-        btnEnregistrer.Location = New Point(764, 42)
+        btnEnregistrer.Location = New Point(592, 44)
         btnEnregistrer.Name = "btnEnregistrer"
-        btnEnregistrer.Size = New Size(178, 37)
+        btnEnregistrer.Size = New Size(120, 32)
         btnEnregistrer.TabIndex = 449
         btnEnregistrer.Text = "Enregistrer"
         btnEnregistrer.UseVisualStyleBackColor = True
@@ -96,7 +97,7 @@ Partial Class Bons_de_Pompage
         ' Label19
         ' 
         Label19.AutoSize = True
-        Label19.Location = New Point(531, 298)
+        Label19.Location = New Point(530, 294)
         Label19.Name = "Label19"
         Label19.Size = New Size(93, 20)
         Label19.TabIndex = 448
@@ -120,7 +121,7 @@ Partial Class Bons_de_Pompage
         ' Label23
         ' 
         Label23.AutoSize = True
-        Label23.Location = New Point(530, 232)
+        Label23.Location = New Point(530, 228)
         Label23.Name = "Label23"
         Label23.Size = New Size(88, 20)
         Label23.TabIndex = 436
@@ -136,7 +137,7 @@ Partial Class Bons_de_Pompage
         ' Label26
         ' 
         Label26.AutoSize = True
-        Label26.Location = New Point(532, 199)
+        Label26.Location = New Point(530, 196)
         Label26.Name = "Label26"
         Label26.Size = New Size(49, 20)
         Label26.TabIndex = 434
@@ -203,7 +204,7 @@ Partial Class Bons_de_Pompage
         ' Label21
         ' 
         Label21.AutoSize = True
-        Label21.Location = New Point(535, 425)
+        Label21.Location = New Point(535, 428)
         Label21.Name = "Label21"
         Label21.Size = New Size(48, 20)
         Label21.TabIndex = 419
@@ -212,7 +213,7 @@ Partial Class Bons_de_Pompage
         ' Label22
         ' 
         Label22.AutoSize = True
-        Label22.Location = New Point(535, 261)
+        Label22.Location = New Point(530, 262)
         Label22.Name = "Label22"
         Label22.Size = New Size(68, 20)
         Label22.TabIndex = 418
@@ -221,7 +222,7 @@ Partial Class Bons_de_Pompage
         ' Label24
         ' 
         Label24.AutoSize = True
-        Label24.Location = New Point(546, 155)
+        Label24.Location = New Point(546, 148)
         Label24.Name = "Label24"
         Label24.Size = New Size(72, 20)
         Label24.TabIndex = 417
@@ -251,9 +252,9 @@ Partial Class Bons_de_Pompage
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(580, 42)
+        btnActualiser.Location = New Point(464, 44)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(178, 37)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 413
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
@@ -261,7 +262,7 @@ Partial Class Bons_de_Pompage
         ' Label16
         ' 
         Label16.AutoSize = True
-        Label16.Location = New Point(535, 119)
+        Label16.Location = New Point(535, 116)
         Label16.Name = "Label16"
         Label16.Size = New Size(94, 20)
         Label16.TabIndex = 411
@@ -277,7 +278,7 @@ Partial Class Bons_de_Pompage
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(24, 456)
+        Label2.Location = New Point(24, 452)
         Label2.Name = "Label2"
         Label2.Size = New Size(46, 20)
         Label2.TabIndex = 409
@@ -293,7 +294,7 @@ Partial Class Bons_de_Pompage
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(22, 423)
+        Label3.Location = New Point(22, 420)
         Label3.Name = "Label3"
         Label3.Size = New Size(84, 20)
         Label3.TabIndex = 407
@@ -302,7 +303,7 @@ Partial Class Bons_de_Pompage
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(24, 390)
+        Label11.Location = New Point(22, 386)
         Label11.Name = "Label11"
         Label11.Size = New Size(73, 20)
         Label11.TabIndex = 406
@@ -325,7 +326,7 @@ Partial Class Bons_de_Pompage
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(29, 258)
+        Label1.Location = New Point(24, 256)
         Label1.Name = "Label1"
         Label1.Size = New Size(84, 20)
         Label1.TabIndex = 403
@@ -341,7 +342,7 @@ Partial Class Bons_de_Pompage
         ' DataGridView1
         ' 
         DataGridView1.AllowUserToAddRows = False
-        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        DataGridView1.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Bottom
         DataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DataGridView1.Location = New Point(66, 502)
@@ -356,7 +357,7 @@ Partial Class Bons_de_Pompage
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(24, 357)
+        Label7.Location = New Point(24, 356)
         Label7.Name = "Label7"
         Label7.Size = New Size(92, 20)
         Label7.TabIndex = 398
@@ -365,7 +366,7 @@ Partial Class Bons_de_Pompage
         ' Label9
         ' 
         Label9.AutoSize = True
-        Label9.Location = New Point(26, 324)
+        Label9.Location = New Point(24, 322)
         Label9.Name = "Label9"
         Label9.Size = New Size(94, 20)
         Label9.TabIndex = 397
@@ -374,7 +375,7 @@ Partial Class Bons_de_Pompage
         ' Label10
         ' 
         Label10.AutoSize = True
-        Label10.Location = New Point(29, 291)
+        Label10.Location = New Point(24, 290)
         Label10.Name = "Label10"
         Label10.Size = New Size(101, 20)
         Label10.TabIndex = 396
@@ -383,7 +384,7 @@ Partial Class Bons_de_Pompage
         ' AdresseClient
         ' 
         AdresseClient.AutoSize = True
-        AdresseClient.Location = New Point(29, 195)
+        AdresseClient.Location = New Point(24, 196)
         AdresseClient.Name = "AdresseClient"
         AdresseClient.Size = New Size(43, 20)
         AdresseClient.TabIndex = 395
@@ -392,7 +393,7 @@ Partial Class Bons_de_Pompage
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(31, 159)
+        Label6.Location = New Point(31, 160)
         Label6.Name = "Label6"
         Label6.Size = New Size(92, 20)
         Label6.TabIndex = 394
@@ -407,36 +408,36 @@ Partial Class Bons_de_Pompage
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(396, 42)
+        btnSupprimer.Location = New Point(336, 44)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(178, 37)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 388
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(208, 42)
+        btnNouveau.Location = New Point(208, 44)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(178, 37)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 387
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
         ' 
         ' btnJourMoins
         ' 
-        btnJourMoins.Location = New Point(225, 119)
+        btnJourMoins.Location = New Point(250, 122)
         btnJourMoins.Name = "btnJourMoins"
-        btnJourMoins.Size = New Size(82, 37)
+        btnJourMoins.Size = New Size(32, 32)
         btnJourMoins.TabIndex = 451
         btnJourMoins.Text = "-"
         btnJourMoins.UseVisualStyleBackColor = True
         ' 
         ' btnJourPlus
         ' 
-        btnJourPlus.Location = New Point(379, 119)
+        btnJourPlus.Location = New Point(411, 122)
         btnJourPlus.Name = "btnJourPlus"
-        btnJourPlus.Size = New Size(96, 37)
+        btnJourPlus.Size = New Size(32, 32)
         btnJourPlus.TabIndex = 452
         btnJourPlus.Text = "+"
         btnJourPlus.UseVisualStyleBackColor = True
@@ -465,7 +466,7 @@ Partial Class Bons_de_Pompage
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(29, 227)
+        Label5.Location = New Point(24, 226)
         Label5.Name = "Label5"
         Label5.Size = New Size(84, 20)
         Label5.TabIndex = 455
@@ -523,7 +524,9 @@ Partial Class Bons_de_Pompage
         Controls.Add(btnNouveau)
         Controls.Add(Label13)
         Name = "Bons_de_Pompage"
-        Text = "Bons de Pompage"
+        Text = "BETONIA — Bons de Pompage"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

@@ -50,7 +50,7 @@ Partial Class Éléments_à_bétonner
         ' Label13
         ' 
         Label13.AutoSize = True
-        Label13.Location = New Point(72, 321)
+        Label13.Location = New Point(72, 324)
         Label13.Name = "Label13"
         Label13.Size = New Size(155, 20)
         Label13.TabIndex = 146
@@ -65,18 +65,18 @@ Partial Class Éléments_à_bétonner
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(744, 40)
+        btnActualiser.Location = New Point(669, 54)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(137, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 141
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
         ' 
         ' btnNouveau
         ' 
-        btnNouveau.Location = New Point(887, 40)
+        btnNouveau.Location = New Point(797, 54)
         btnNouveau.Name = "btnNouveau"
-        btnNouveau.Size = New Size(137, 61)
+        btnNouveau.Size = New Size(120, 32)
         btnNouveau.TabIndex = 140
         btnNouveau.Text = "Nouveau"
         btnNouveau.UseVisualStyleBackColor = True
@@ -84,7 +84,7 @@ Partial Class Éléments_à_bétonner
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(72, 288)
+        Label5.Location = New Point(72, 292)
         Label5.Name = "Label5"
         Label5.Size = New Size(151, 20)
         Label5.TabIndex = 133
@@ -93,7 +93,7 @@ Partial Class Éléments_à_bétonner
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(72, 255)
+        Label6.Location = New Point(72, 258)
         Label6.Name = "Label6"
         Label6.Size = New Size(143, 20)
         Label6.TabIndex = 132
@@ -102,7 +102,7 @@ Partial Class Éléments_à_bétonner
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(72, 222)
+        Label3.Location = New Point(72, 226)
         Label3.Name = "Label3"
         Label3.Size = New Size(100, 20)
         Label3.TabIndex = 131
@@ -111,7 +111,7 @@ Partial Class Éléments_à_bétonner
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(72, 191)
+        Label2.Location = New Point(72, 194)
         Label2.Name = "Label2"
         Label2.Size = New Size(102, 20)
         Label2.TabIndex = 130
@@ -120,7 +120,7 @@ Partial Class Éléments_à_bétonner
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(72, 156)
+        Label1.Location = New Point(72, 160)
         Label1.Name = "Label1"
         Label1.Size = New Size(84, 20)
         Label1.TabIndex = 129
@@ -128,9 +128,9 @@ Partial Class Éléments_à_bétonner
         ' 
         ' Imprimer
         ' 
-        Imprimer.Location = New Point(601, 40)
+        Imprimer.Location = New Point(541, 54)
         Imprimer.Name = "Imprimer"
-        Imprimer.Size = New Size(137, 61)
+        Imprimer.Size = New Size(120, 32)
         Imprimer.TabIndex = 128
         Imprimer.Text = "Imprimer"
         Imprimer.UseVisualStyleBackColor = True
@@ -187,36 +187,36 @@ Partial Class Éléments_à_bétonner
         ' 
         ' btnModifier
         ' 
-        btnModifier.Location = New Point(458, 40)
+        btnModifier.Location = New Point(413, 54)
         btnModifier.Name = "btnModifier"
-        btnModifier.Size = New Size(137, 61)
+        btnModifier.Size = New Size(120, 32)
         btnModifier.TabIndex = 115
         btnModifier.Text = "EDITE"
         btnModifier.UseVisualStyleBackColor = True
         ' 
         ' RECHERCHE
         ' 
-        RECHERCHE.Location = New Point(315, 40)
+        RECHERCHE.Location = New Point(285, 54)
         RECHERCHE.Name = "RECHERCHE"
-        RECHERCHE.Size = New Size(137, 61)
+        RECHERCHE.Size = New Size(120, 32)
         RECHERCHE.TabIndex = 114
         RECHERCHE.Text = "RECHERCHE"
         RECHERCHE.UseVisualStyleBackColor = True
         ' 
         ' btnSupprimer
         ' 
-        btnSupprimer.Location = New Point(172, 40)
+        btnSupprimer.Location = New Point(157, 54)
         btnSupprimer.Name = "btnSupprimer"
-        btnSupprimer.Size = New Size(137, 61)
+        btnSupprimer.Size = New Size(120, 32)
         btnSupprimer.TabIndex = 113
         btnSupprimer.Text = "SUPRIME"
         btnSupprimer.UseVisualStyleBackColor = True
         ' 
         ' btnAjouter
         ' 
-        btnAjouter.Location = New Point(29, 40)
+        btnAjouter.Location = New Point(29, 54)
         btnAjouter.Name = "btnAjouter"
-        btnAjouter.Size = New Size(137, 61)
+        btnAjouter.Size = New Size(120, 32)
         btnAjouter.TabIndex = 112
         btnAjouter.Text = "AJOUTER"
         btnAjouter.UseVisualStyleBackColor = True
@@ -232,6 +232,7 @@ Partial Class Éléments_à_bétonner
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(196, 28)
@@ -266,7 +267,9 @@ Partial Class Éléments_à_bétonner
         Controls.Add(btnSupprimer)
         Controls.Add(btnAjouter)
         Name = "Éléments_à_bétonner"
-        Text = "Éléments à bétonner"
+        Text = "BETONIA — Éléments à bétonner"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

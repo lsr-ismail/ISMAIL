@@ -35,18 +35,19 @@ Partial Class FrmRecherche
         ' 
         ' btnSelectionner
         ' 
-        btnSelectionner.Location = New Point(393, 78)
+        btnSelectionner.Location = New Point(393, 80)
         btnSelectionner.Name = "btnSelectionner"
-        btnSelectionner.Size = New Size(137, 36)
+        btnSelectionner.Size = New Size(120, 32)
         btnSelectionner.TabIndex = 0
         btnSelectionner.Text = "Sélectionner"
         btnSelectionner.UseVisualStyleBackColor = True
         ' 
         ' btnAnnuler
         ' 
-        btnAnnuler.Location = New Point(536, 78)
+        btnAnnuler.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+        btnAnnuler.Location = New Point(946, 675)
         btnAnnuler.Name = "btnAnnuler"
-        btnAnnuler.Size = New Size(137, 36)
+        btnAnnuler.Size = New Size(120, 32)
         btnAnnuler.TabIndex = 1
         btnAnnuler.Text = "Annuler"
         btnAnnuler.UseVisualStyleBackColor = True
@@ -70,7 +71,7 @@ Partial Class FrmRecherche
         ' code
         ' 
         code.AutoSize = True
-        code.Location = New Point(206, 22)
+        code.Location = New Point(206, 26)
         code.Name = "code"
         code.Size = New Size(42, 20)
         code.TabIndex = 4
@@ -115,7 +116,8 @@ Partial Class FrmRecherche
         Controls.Add(btnAnnuler)
         Controls.Add(btnSelectionner)
         Name = "FrmRecherche"
-        Text = "FrmRecherche"
+        Text = "BETONIA — FrmRecherche"
+        Icon = My.Resources.LogoBetonia
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

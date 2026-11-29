@@ -61,6 +61,7 @@ Partial Class Stocks
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(68, 28)
@@ -140,9 +141,9 @@ Partial Class Stocks
         ' 
         ' btnCorrection
         ' 
-        btnCorrection.Location = New Point(476, 36)
+        btnCorrection.Location = New Point(364, 50)
         btnCorrection.Name = "btnCorrection"
-        btnCorrection.Size = New Size(178, 61)
+        btnCorrection.Size = New Size(120, 32)
         btnCorrection.TabIndex = 214
         btnCorrection.Text = "Correction"
         btnCorrection.UseVisualStyleBackColor = True
@@ -166,9 +167,9 @@ Partial Class Stocks
         ' 
         ' btnEntree
         ' 
-        btnEntree.Location = New Point(292, 36)
+        btnEntree.Location = New Point(236, 50)
         btnEntree.Name = "btnEntree"
-        btnEntree.Size = New Size(178, 61)
+        btnEntree.Size = New Size(120, 32)
         btnEntree.TabIndex = 241
         btnEntree.Text = "Entrée"
         btnEntree.UseVisualStyleBackColor = True
@@ -185,7 +186,7 @@ Partial Class Stocks
         ' Label11
         ' 
         Label11.AutoSize = True
-        Label11.Location = New Point(26, 441)
+        Label11.Location = New Point(23, 440)
         Label11.Name = "Label11"
         Label11.Size = New Size(79, 20)
         Label11.TabIndex = 236
@@ -194,7 +195,7 @@ Partial Class Stocks
         ' Label12
         ' 
         Label12.AutoSize = True
-        Label12.Location = New Point(28, 408)
+        Label12.Location = New Point(23, 408)
         Label12.Name = "Label12"
         Label12.Size = New Size(75, 20)
         Label12.TabIndex = 235
@@ -203,7 +204,7 @@ Partial Class Stocks
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(26, 375)
+        Label4.Location = New Point(23, 374)
         Label4.Name = "Label4"
         Label4.Size = New Size(169, 20)
         Label4.TabIndex = 234
@@ -212,7 +213,7 @@ Partial Class Stocks
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(26, 342)
+        Label5.Location = New Point(23, 342)
         Label5.Name = "Label5"
         Label5.Size = New Size(131, 20)
         Label5.TabIndex = 233
@@ -221,7 +222,7 @@ Partial Class Stocks
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(23, 309)
+        Label6.Location = New Point(23, 308)
         Label6.Name = "Label6"
         Label6.Size = New Size(142, 20)
         Label6.TabIndex = 232
@@ -230,7 +231,7 @@ Partial Class Stocks
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(26, 276)
+        Label3.Location = New Point(23, 276)
         Label3.Name = "Label3"
         Label3.Size = New Size(116, 20)
         Label3.TabIndex = 231
@@ -239,7 +240,7 @@ Partial Class Stocks
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(22, 208)
+        Label2.Location = New Point(22, 210)
         Label2.Name = "Label2"
         Label2.Size = New Size(76, 20)
         Label2.TabIndex = 230
@@ -248,7 +249,7 @@ Partial Class Stocks
         ' Label13
         ' 
         Label13.AutoSize = True
-        Label13.Location = New Point(24, 177)
+        Label13.Location = New Point(22, 176)
         Label13.Name = "Label13"
         Label13.Size = New Size(78, 20)
         Label13.TabIndex = 229
@@ -256,9 +257,9 @@ Partial Class Stocks
         ' 
         ' btnActualiser
         ' 
-        btnActualiser.Location = New Point(108, 36)
+        btnActualiser.Location = New Point(108, 50)
         btnActualiser.Name = "btnActualiser"
-        btnActualiser.Size = New Size(178, 61)
+        btnActualiser.Size = New Size(120, 32)
         btnActualiser.TabIndex = 212
         btnActualiser.Text = "Actualiser"
         btnActualiser.UseVisualStyleBackColor = True
@@ -266,7 +267,7 @@ Partial Class Stocks
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(28, 479)
+        Label8.Location = New Point(28, 478)
         Label8.Name = "Label8"
         Label8.Size = New Size(121, 20)
         Label8.TabIndex = 239
@@ -289,7 +290,7 @@ Partial Class Stocks
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(24, 241)
+        Label1.Location = New Point(23, 242)
         Label1.Name = "Label1"
         Label1.Size = New Size(74, 20)
         Label1.TabIndex = 245
@@ -297,18 +298,18 @@ Partial Class Stocks
         ' 
         ' btnMiseAJour
         ' 
-        btnMiseAJour.Location = New Point(660, 36)
+        btnMiseAJour.Location = New Point(492, 50)
         btnMiseAJour.Name = "btnMiseAJour"
-        btnMiseAJour.Size = New Size(178, 61)
+        btnMiseAJour.Size = New Size(120, 32)
         btnMiseAJour.TabIndex = 246
         btnMiseAJour.Text = "Mise A Jour"
         btnMiseAJour.UseVisualStyleBackColor = True
         ' 
         ' btnImprimer
         ' 
-        btnImprimer.Location = New Point(844, 36)
+        btnImprimer.Location = New Point(620, 50)
         btnImprimer.Name = "btnImprimer"
-        btnImprimer.Size = New Size(178, 61)
+        btnImprimer.Size = New Size(120, 32)
         btnImprimer.TabIndex = 247
         btnImprimer.Text = "Imprimer"
         btnImprimer.UseVisualStyleBackColor = True
@@ -348,7 +349,9 @@ Partial Class Stocks
         Controls.Add(btnActualiser)
         Controls.Add(Label21)
         Name = "Stocks"
-        Text = "Stocks"
+        Text = "BETONIA — Stocks"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

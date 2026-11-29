@@ -29,6 +29,7 @@ Partial Class Raisons
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(78, 28)
@@ -42,7 +43,9 @@ Partial Class Raisons
         ClientSize = New Size(1729, 996)
         Controls.Add(Label21)
         Name = "Raisons"
-        Text = "Raisons"
+        Text = "BETONIA — Raisons"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
         PerformLayout()
     End Sub

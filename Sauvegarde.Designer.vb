@@ -36,6 +36,7 @@ Partial Class Sauvegarde
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label21.Visible = False
         Label21.Location = New Point(12, 9)
         Label21.Name = "Label21"
         Label21.Size = New Size(115, 28)
@@ -82,7 +83,9 @@ Partial Class Sauvegarde
         Controls.Add(Label21)
         Controls.Add(PictureBox2)
         Name = "Sauvegarde"
-        Text = "Sauvegarde"
+        Text = "BETONIA — Sauvegarde"
+        Icon = My.Resources.LogoBetonia
+        WindowState = FormWindowState.Maximized
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox3, ComponentModel.ISupportInitialize).EndInit()
